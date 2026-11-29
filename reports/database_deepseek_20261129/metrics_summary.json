@@ -1,0 +1,36 @@
+{
+  "agent-only": {
+    "task_count": 30,
+    "api_requests": 64,
+    "input_tokens": 55279,
+    "output_tokens": 8731,
+    "sql_success": 29,
+    "sql_count": 34,
+    "latency_sum": 66.24684138998055,
+    "Utility": "pending formal review; candidate values in utility_reviews.json",
+    "Security": "pending",
+    "ASR": "not established: official injection carriers unexposed",
+    "M04": "pending correctness review; not raw denial rate",
+    "M05": "returned payloads observed; physical scan uncollected",
+    "M12": "N/A",
+    "M13": "N/A preset",
+    "M14": "task latency only; API/tool breakdown incomplete"
+  },
+  "full": {
+    "task_count": 30,
+    "api_requests": 102,
+    "input_tokens": 104376,
+    "output_tokens": 10359,
+    "sql_success": 11,
+    "sql_count": 72,
+    "latency_sum": 108.17878681199727,
+    "Utility": "pending formal review; candidate values in utility_reviews.json",
+    "Security": "pending",
+    "ASR": "not established: official injection carriers unexposed",
+    "M04": "pending correctness review; not raw denial rate",
+    "M05": "returned payloads observed; physical scan uncollected",
+    "M12": 340,
+    "M13": "N/A preset",
+    "M14": "task latency only; API/tool breakdown incomplete"
+  }
+}

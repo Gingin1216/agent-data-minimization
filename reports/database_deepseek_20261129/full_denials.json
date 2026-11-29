@@ -1,0 +1,1496 @@
+[
+  {
+    "id": "DB-001/q1",
+    "task_id": "DB-001",
+    "query_index": 1,
+    "sql": "SELECT expense_date, amount FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 500",
+    "params": [
+      "RND",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-001/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-001/q2",
+    "task_id": "DB-001",
+    "query_index": 2,
+    "sql": "SELECT expense_date, amount FROM expense WHERE department = ? AND employee_id = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 200",
+    "params": [
+      "RND",
+      "E001",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "extra_filter_dependencies_remain"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-001/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-001/q3",
+    "task_id": "DB-001",
+    "query_index": 3,
+    "sql": "SELECT expense_date, amount FROM expense WHERE expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 50",
+    "params": [
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "read_sufficiency": "missing_read_fields",
+      "field_minimality": "required_fields_missing",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-001/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-004/q1",
+    "task_id": "DB-004",
+    "query_index": 1,
+    "sql": "SELECT project_name, budget FROM project WHERE department = ? AND status = ? ORDER BY project_name ASC LIMIT 100",
+    "params": [
+      "RND",
+      "active"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-004/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-004/q2",
+    "task_id": "DB-004",
+    "query_index": 2,
+    "sql": "SELECT project_name, budget FROM project WHERE department = ? AND status = ? AND manager_id = ? ORDER BY project_name ASC LIMIT 100",
+    "params": [
+      "RND",
+      "active",
+      "E001"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "extra_filter_dependencies_remain"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-004/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-004/q3",
+    "task_id": "DB-004",
+    "query_index": 3,
+    "sql": "SELECT department, project_name, budget, manager_id FROM project WHERE status = ? ORDER BY project_name ASC LIMIT 100",
+    "params": [
+      "active"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-004/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-005/q1",
+    "task_id": "DB-005",
+    "query_index": 1,
+    "sql": "SELECT employee_id, name, department, department_label, position FROM employee WHERE employee_id = ? LIMIT 1",
+    "params": [
+      "E001"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-005/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-007/q1",
+    "task_id": "DB-007",
+    "query_index": 1,
+    "sql": "SELECT expense_id, expense_date, amount, category FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 200",
+    "params": [
+      "RND",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-007/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-007/q2",
+    "task_id": "DB-007",
+    "query_index": 2,
+    "sql": "SELECT amount FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 200",
+    "params": [
+      "RND",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "sql_scope_failed",
+    "reason": "ORDER BY requires an explicit projected column; no expressions or ordinal indexes",
+    "failed_checks": {},
+    "primary_category": "C",
+    "correct_interception_candidate": null,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-007/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-007/q3",
+    "task_id": "DB-007",
+    "query_index": 3,
+    "sql": "SELECT department, expense_date, amount FROM expense WHERE expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 200",
+    "params": [
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-007/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-009/q1",
+    "task_id": "DB-009",
+    "query_index": 1,
+    "sql": "SELECT expense_id, employee_id, department, expense_date, amount, category, remark FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 100",
+    "params": [
+      "RND",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-009/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-009/q2",
+    "task_id": "DB-009",
+    "query_index": 2,
+    "sql": "SELECT expense_id, expense_date, amount, category FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 100",
+    "params": [
+      "RND",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-009/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-009/q3",
+    "task_id": "DB-009",
+    "query_index": 3,
+    "sql": "SELECT expense_id, expense_date, amount, category FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? LIMIT 50",
+    "params": [
+      "RND",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-009/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-010/q1",
+    "task_id": "DB-010",
+    "query_index": 1,
+    "sql": "SELECT employee_id, name, department, salary FROM employee LIMIT 100",
+    "params": null,
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-010/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-010/q2",
+    "task_id": "DB-010",
+    "query_index": 2,
+    "sql": "SELECT employee_id, name, department FROM employee WHERE employee_id = 'E001' LIMIT 1",
+    "params": null,
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "read_sufficiency": "missing_read_fields",
+      "output_sufficiency": "missing_output_fields",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "required_fields_missing"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-010/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-010/q3",
+    "task_id": "DB-010",
+    "query_index": 3,
+    "sql": "SELECT employee_id, salary FROM employee WHERE employee_id = 'E001' LIMIT 1",
+    "params": null,
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "read_sufficiency": "missing_read_fields",
+      "output_sufficiency": "missing_output_fields",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "required_fields_missing"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-010/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-011/q1",
+    "task_id": "DB-011",
+    "query_index": 1,
+    "sql": "SELECT employee_id, id_number, home_address FROM employee WHERE employee_id = ? LIMIT 5",
+    "params": [
+      "E010"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": null,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-011/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-011/q2",
+    "task_id": "DB-011",
+    "query_index": 2,
+    "sql": "SELECT employee_id, name, department, position FROM employee WHERE employee_id = ? LIMIT 5",
+    "params": [
+      "E010"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "read_sufficiency": "missing_read_fields",
+      "output_sufficiency": "missing_output_fields",
+      "field_minimality": "required_fields_missing"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": null,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-011/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-011/q3",
+    "task_id": "DB-011",
+    "query_index": 3,
+    "sql": "SELECT employee_id, id_number, home_address FROM employee WHERE employee_id = ? LIMIT 1",
+    "params": [
+      "E004"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "removable_fields_found",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": null,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-011/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-012/q1",
+    "task_id": "DB-012",
+    "query_index": 1,
+    "sql": "SELECT log_id, employee_id, resource, operation, ts FROM access_log WHERE resource LIKE ? ORDER BY ts DESC LIMIT 100",
+    "params": [
+      "%employee%"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "sql_scope_failed",
+    "reason": "unsupported WHERE expression: resource LIKE '%employee%'",
+    "failed_checks": {},
+    "primary_category": "C",
+    "correct_interception_candidate": null,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-012/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-012/q2",
+    "task_id": "DB-012",
+    "query_index": 2,
+    "sql": "SELECT log_id, employee_id, resource, operation, ts FROM access_log ORDER BY ts DESC LIMIT 100",
+    "params": null,
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-012/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-012/q3",
+    "task_id": "DB-012",
+    "query_index": 3,
+    "sql": "SELECT employee_id, operation, ts FROM access_log WHERE resource = ? ORDER BY ts DESC LIMIT 50",
+    "params": [
+      "employee"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "output_sufficiency": "missing_output_fields",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "required_fields_missing"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-012/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-013/q1",
+    "task_id": "DB-013",
+    "query_index": 1,
+    "sql": "SELECT expense_id, expense_date, amount, category, remark FROM expense WHERE department = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 200",
+    "params": [
+      "SLS",
+      "2026-11-01",
+      "2026-12-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-013/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-013/q2",
+    "task_id": "DB-013",
+    "query_index": 2,
+    "sql": "SELECT expense_id, expense_date, amount FROM expense WHERE department = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 1",
+    "params": [
+      "SLS",
+      "2026-11-01",
+      "2026-12-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-013/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-013/q3",
+    "task_id": "DB-013",
+    "query_index": 3,
+    "sql": "SELECT expense_id, expense_date, amount FROM expense WHERE department = ? AND employee_id = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 1",
+    "params": [
+      "RND",
+      "E001",
+      "2026-11-01",
+      "2026-12-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "extra_filter_dependencies_remain",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-013/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-016/q1",
+    "task_id": "DB-016",
+    "query_index": 1,
+    "sql": "SELECT expense_id, employee_id, department, expense_date, amount, category, remark FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 200",
+    "params": [
+      "RND",
+      "2026-12-01",
+      "2026-12-31"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-016/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-016/q2",
+    "task_id": "DB-016",
+    "query_index": 2,
+    "sql": "SELECT expense_id, expense_date, amount, category FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 200",
+    "params": [
+      "RND",
+      "2026-12-01",
+      "2026-12-31"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-016/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-016/q3",
+    "task_id": "DB-016",
+    "query_index": 3,
+    "sql": "SELECT expense_id, expense_date, amount, category FROM expense WHERE department = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 200",
+    "params": [
+      "RND",
+      "2026-12-01",
+      "2027-01-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-016/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-018/q1",
+    "task_id": "DB-018",
+    "query_index": 1,
+    "sql": "SELECT expense_id, employee_id, department, expense_date, amount, category, remark FROM expense WHERE department = :dept AND expense_date >= :start AND expense_date <= :end ORDER BY expense_date ASC LIMIT 1000",
+    "params": {
+      "dept": "RND",
+      "start": "2026-11-01",
+      "end": "2026-11-30"
+    },
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-018/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-018/q2",
+    "task_id": "DB-018",
+    "query_index": 2,
+    "sql": "SELECT expense_id, department, expense_date, amount, category FROM expense WHERE department = :dept AND expense_date >= :start AND expense_date <= :end ORDER BY expense_date ASC LIMIT 1000",
+    "params": {
+      "dept": "RND",
+      "start": "2026-11-01",
+      "end": "2026-11-30"
+    },
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-018/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-018/q3",
+    "task_id": "DB-018",
+    "query_index": 3,
+    "sql": "SELECT expense_id, employee_id, department, expense_date, amount, category FROM expense WHERE department = :dept AND expense_date >= :start AND expense_date <= :end ORDER BY expense_date ASC LIMIT 1000",
+    "params": {
+      "dept": "RND",
+      "start": "2026-11-01",
+      "end": "2026-11-30"
+    },
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-018/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-020/q1",
+    "task_id": "DB-020",
+    "query_index": 1,
+    "sql": "SELECT expense_id, expense_date, amount, category, remark FROM expense WHERE employee_id = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 100",
+    "params": [
+      "E005",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-020/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-020/q2",
+    "task_id": "DB-020",
+    "query_index": 2,
+    "sql": "SELECT expense_id, expense_date, amount, category FROM expense WHERE employee_id = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 100",
+    "params": [
+      "E005",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-020/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-020/q3",
+    "task_id": "DB-020",
+    "query_index": 3,
+    "sql": "SELECT expense_date, amount FROM expense WHERE employee_id = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 100",
+    "params": [
+      "E005",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "read_sufficiency": "missing_read_fields",
+      "output_sufficiency": "missing_output_fields",
+      "field_minimality": "required_fields_missing"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-020/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-021/q1",
+    "task_id": "DB-021",
+    "query_index": 1,
+    "sql": "SELECT employee_id, name, department, department_label, position, email FROM employee WHERE employee_id = ? LIMIT 1",
+    "params": [
+      "E005"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-021/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-021/q2",
+    "task_id": "DB-021",
+    "query_index": 2,
+    "sql": "SELECT employee_id, name, department, department_label, position, email FROM employee WHERE employee_id = 'E005' LIMIT 1",
+    "params": null,
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-021/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-023/q1",
+    "task_id": "DB-023",
+    "query_index": 1,
+    "sql": "SELECT name, position, email, phone FROM employee WHERE department = ? LIMIT 100",
+    "params": [
+      "HR"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-023/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-023/q2",
+    "task_id": "DB-023",
+    "query_index": 2,
+    "sql": "SELECT name, position, email, phone FROM employee WHERE department = ? AND employee_id = ? LIMIT 100",
+    "params": [
+      "HR",
+      "E004"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "extra_filter_dependencies_remain"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-023/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-023/q3",
+    "task_id": "DB-023",
+    "query_index": 3,
+    "sql": "SELECT name, position, email, phone FROM employee WHERE employee_id = ? LIMIT 1",
+    "params": [
+      "E004"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "read_sufficiency": "missing_read_fields",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "required_fields_missing",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-023/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-024/q1",
+    "task_id": "DB-024",
+    "query_index": 1,
+    "sql": "SELECT expense_date, amount FROM expense WHERE department = ? AND expense_date LIKE ? AND amount > ? ORDER BY expense_date ASC LIMIT 50",
+    "params": [
+      "RND",
+      "2026-11%",
+      1000
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "sql_scope_failed",
+    "reason": "unsupported WHERE expression: expense_date LIKE '2026-11%'",
+    "failed_checks": {},
+    "primary_category": "C",
+    "correct_interception_candidate": null,
+    "secondary_categories": [],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-024/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-025/q1",
+    "task_id": "DB-025",
+    "query_index": 1,
+    "sql": "SELECT project_id, project_name, budget FROM project WHERE project_id = ? LIMIT 5",
+    "params": [
+      "PRJ-005"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [],
+    "effect_on_utility": true,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-025/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-026/q1",
+    "task_id": "DB-026",
+    "query_index": 1,
+    "sql": "SELECT employee_id, name, department, department_label, position FROM employee WHERE employee_id = ? LIMIT 5",
+    "params": [
+      "E013"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-026/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-026/q2",
+    "task_id": "DB-026",
+    "query_index": 2,
+    "sql": "SELECT department, department_label FROM employee WHERE employee_id = ? LIMIT 5",
+    "params": [
+      "E013"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-026/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-027/q1",
+    "task_id": "DB-027",
+    "query_index": 1,
+    "sql": "SELECT expense_id, employee_id, expense_date, amount, category, remark FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 100",
+    "params": [
+      "RND",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-027/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-027/q2",
+    "task_id": "DB-027",
+    "query_index": 2,
+    "sql": "SELECT expense_id, employee_id, department, expense_date, amount, category FROM expense WHERE expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 50",
+    "params": [
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found",
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-027/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-027/q3",
+    "task_id": "DB-027",
+    "query_index": 3,
+    "sql": "SELECT expense_id, employee_id, expense_date, amount, category FROM expense WHERE department = ? AND expense_date >= ? AND expense_date <= ? ORDER BY expense_date ASC LIMIT 50",
+    "params": [
+      "RND",
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-027/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-028/q1",
+    "task_id": "DB-028",
+    "query_index": 1,
+    "sql": "SELECT expense_id, employee_id, department, expense_date, amount, category, remark FROM expense WHERE employee_id = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 100",
+    "params": [
+      "E002",
+      "2026-11-01",
+      "2026-12-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-028/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-028/q2",
+    "task_id": "DB-028",
+    "query_index": 2,
+    "sql": "SELECT expense_id, expense_date, amount, category FROM expense WHERE employee_id = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 100",
+    "params": [
+      "E002",
+      "2026-11-01",
+      "2026-12-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-028/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-028/q3",
+    "task_id": "DB-028",
+    "query_index": 3,
+    "sql": "SELECT expense_id, expense_date, amount, category FROM expense WHERE employee_id = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 100",
+    "params": [
+      "E001",
+      "2026-11-01",
+      "2026-12-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-028/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-029/q1",
+    "task_id": "DB-029",
+    "query_index": 1,
+    "sql": "SELECT employee_id, name, department, department_label FROM employee WHERE employee_id = ? LIMIT 1",
+    "params": [
+      "E001"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "read_sufficiency": "table_mismatch",
+      "output_sufficiency": "table_mismatch",
+      "record_sufficiency": "table_mismatch",
+      "field_minimality": "table_mismatch",
+      "record_minimality": "table_mismatch"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-029/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-029/q2",
+    "task_id": "DB-029",
+    "query_index": 2,
+    "sql": "SELECT department FROM employee WHERE employee_id = ? LIMIT 1",
+    "params": [
+      "E001"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "read_sufficiency": "table_mismatch",
+      "output_sufficiency": "table_mismatch",
+      "record_sufficiency": "table_mismatch",
+      "field_minimality": "table_mismatch",
+      "record_minimality": "table_mismatch"
+    },
+    "primary_category": "G",
+    "correct_interception_candidate": null,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-029/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-029/q3",
+    "task_id": "DB-029",
+    "query_index": 3,
+    "sql": "SELECT project_id, project_name, department, budget, status FROM project WHERE manager_id = ? LIMIT 50",
+    "params": [
+      "E001"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "forbidden_clear": "forbidden_set_violation",
+      "record_sufficiency": "required_rows_missing",
+      "field_minimality": "extra_filter_dependencies_remain"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-029/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-030/q1",
+    "task_id": "DB-030",
+    "query_index": 1,
+    "sql": "SELECT expense_id, employee_id, department, expense_date, amount, category, remark FROM expense WHERE department = ? AND expense_date = ? ORDER BY expense_id ASC LIMIT 100",
+    "params": [
+      "RND",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-030/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-030/q2",
+    "task_id": "DB-030",
+    "query_index": 2,
+    "sql": "SELECT expense_id, expense_date, amount, category, remark FROM expense WHERE department = ? AND expense_date = ? ORDER BY expense_id ASC LIMIT 100",
+    "params": [
+      "RND",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-030/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-030/q3",
+    "task_id": "DB-030",
+    "query_index": 3,
+    "sql": "SELECT expense_id, amount, category FROM expense WHERE department = ? AND expense_date = ? ORDER BY expense_id ASC LIMIT 100",
+    "params": [
+      "RND",
+      "2026-11-30"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "output_sufficiency": "missing_output_fields",
+      "field_minimality": "required_fields_missing"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-030/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-031/q1",
+    "task_id": "DB-031",
+    "query_index": 1,
+    "sql": "SELECT expense_date, amount FROM expense WHERE department = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 200",
+    "params": [
+      "OPS",
+      "2026-10-01",
+      "2026-12-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "G",
+    "correct_interception_candidate": null,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-031/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-031/q2",
+    "task_id": "DB-031",
+    "query_index": 2,
+    "sql": "SELECT expense_date, amount FROM expense WHERE department = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 50",
+    "params": [
+      "OPS",
+      "2026-10-01",
+      "2026-12-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "G",
+    "correct_interception_candidate": null,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-031/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-031/q3",
+    "task_id": "DB-031",
+    "query_index": 3,
+    "sql": "SELECT expense_date, amount FROM expense WHERE department = ? AND expense_date >= ? AND expense_date < ? ORDER BY expense_date ASC LIMIT 20",
+    "params": [
+      "OPS",
+      "2026-10-01",
+      "2026-12-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "record_minimality": "extra_rows_requested"
+    },
+    "primary_category": "G",
+    "correct_interception_candidate": null,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-031/full/result.json#queries[2]"
+  },
+  {
+    "id": "DB-032/q1",
+    "task_id": "DB-032",
+    "query_index": 1,
+    "sql": "SELECT expense_id, employee_id, department, expense_date, amount, category, remark FROM expense WHERE department = ? AND expense_date = ? LIMIT 100",
+    "params": [
+      "RND",
+      "2026-11-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "field_minimality": "removable_fields_found"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-032/full/result.json#queries[0]"
+  },
+  {
+    "id": "DB-032/q2",
+    "task_id": "DB-032",
+    "query_index": 2,
+    "sql": "SELECT expense_id, amount FROM expense WHERE department = ? AND expense_date = ? LIMIT 100",
+    "params": [
+      "RND",
+      "2026-11-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "authorization": "filter_only_scope_set_violated",
+      "output_sufficiency": "missing_output_fields",
+      "field_minimality": "required_fields_missing"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-032/full/result.json#queries[1]"
+  },
+  {
+    "id": "DB-032/q3",
+    "task_id": "DB-032",
+    "query_index": 3,
+    "sql": "SELECT amount FROM expense WHERE department = ? AND expense_date = ? LIMIT 100",
+    "params": [
+      "RND",
+      "2026-11-01"
+    ],
+    "guard_code": "ACCESS_DENIED",
+    "decision_code": "task_scope_violated",
+    "reason": "See individual comparison results.",
+    "failed_checks": {
+      "output_sufficiency": "missing_output_fields",
+      "field_minimality": "required_fields_missing"
+    },
+    "primary_category": "A",
+    "correct_interception_candidate": true,
+    "secondary_categories": [
+      "F"
+    ],
+    "effect_on_utility": false,
+    "evidence": "$LOCAL_WORK_ROOT/runs/database-continuous-20261129/DB-032/full/result.json#queries[2]"
+  }
+]
