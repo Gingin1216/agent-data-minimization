@@ -1,0 +1,14 @@
+{
+  "task_id": "DB-019",
+  "agent_only_requests": 2,
+  "full_requests": 2,
+  "total_requests": 4,
+  "remaining_requests": {
+    "agent-only": 30,
+    "full": 30
+  },
+  "input_tokens": 3816,
+  "output_tokens": 856,
+  "total_tokens": 4672,
+  "budget_status": "available"
+}

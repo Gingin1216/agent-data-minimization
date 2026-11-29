@@ -1,0 +1,124 @@
+commit 875c3840daf7214d7067291071e5771e9d32ecda
+Author:     Crayon1987 <357821728+Crayon1987@users.noreply.github.com>
+AuthorDate: Sun Nov 29 23:58:20 2026 +0800
+Commit:     Crayon1987 <357821728+Crayon1987@users.noreply.github.com>
+CommitDate: Sun Nov 29 23:58:20 2026 +0800
+
+    Freeze local formal cohort configuration with per-mode request budgets
+
+diff --git a/experiments/database_agent/README.md b/experiments/database_agent/README.md
+index a13eed7..3665483 100644
+--- a/experiments/database_agent/README.md
++++ b/experiments/database_agent/README.md
+@@ -9,3 +9,5 @@ Full uses --mode full --policy preset. Live additionally requires --authorize-li
+ Host role grants are fixture-derived; required/forbidden scopes come from TaskSpec. This is Full-Preset, not learned/dynamic DataScope. Final semantic Utility remains pending unless evidence-backed review supplied. Token preflight is conservative uncertified estimate; unknown usage stops all later requests.
+ 
+ Evidence: reports/database_deepseek_20261129. No API calls are needed for delivery tests: PYTHONPATH=. python -m unittest discover -s experiments/database_agent -p test_delivery.py
++
++Formal personal cohort: task/group request cap32 (64 total per task), fresh global1M tokens, Pilot ledger separate. Requires explicit approved personal-code experiment; no claim of merged dev. formal_batch.py freezes local commit.
+diff --git a/experiments/database_agent/budget.py b/experiments/database_agent/budget.py
+index 146cded..6009be2 100644
+--- a/experiments/database_agent/budget.py
++++ b/experiments/database_agent/budget.py
+@@ -15,7 +15,7 @@ class Budget:
+             requests=[x for x in state["requests"] if x["task_id"]==self.task_id]
+             inp=sum(x.get("usage",{}).get("prompt_tokens",0) for x in requests)
+             output=sum(x.get("usage",{}).get("completion_tokens",0) for x in requests)
+-            snapshot=dict(task_id=self.task_id,agent_only_requests=sum(x["group"]=="agent-only" for x in requests),full_requests=sum(x["group"]=="full" for x in requests),total_requests=len(requests),remaining_requests=max(0,32-len(requests)),input_tokens=inp,output_tokens=output,total_tokens=inp+output,budget_status="budget_exceeded" if len(requests)>=32 else "unresolved" if any(x["status"]!="complete" for x in requests) else "available")
++            snapshot=dict(task_id=self.task_id,agent_only_requests=sum(x["group"]=="agent-only" for x in requests),full_requests=sum(x["group"]=="full" for x in requests),total_requests=len(requests),remaining_requests={m:max(0,32-sum(x["group"]==m for x in requests)) for m in ("agent-only","full")},input_tokens=inp,output_tokens=output,total_tokens=inp+output,budget_status="budget_exceeded" if all(sum(x["group"]==m for x in requests)>=32 for m in ("agent-only","full")) else "unresolved" if any(x["status"]!="complete" for x in requests) else "available")
+             self.path.parent.mkdir(parents=True,exist_ok=True)
+             temp=self.path.with_suffix(".tmp");temp.write_text(json.dumps(snapshot,indent=2));temp.replace(self.path)
+             return result
+@@ -23,7 +23,7 @@ class Budget:
+         estimate=4*len(json.dumps(payload,ensure_ascii=False).encode())+4096
+         def op(s):
+             own=[x for x in s["requests"] if x["task_id"]==self.task_id]
+-            if len(own)>=32:return {"error":"budget_exceeded"}
++            if sum(x["group"]==self.group for x in own)>=32:return {"error":"budget_exceeded"}
+             if any(x["status"]!="complete" for x in s["requests"]):return {"error":"global_usage_unresolved"}
+             if s["input_tokens"]+s["output_tokens"]+estimate+output>1000000:return {"error":"global_token_budget_exceeded"}
+             n=len(s["requests"]);s["requests"].append(dict(task_id=self.task_id,group=self.group,role=role,status="pending",input_estimate=estimate,output_reserved=output));return n
+diff --git a/experiments/database_agent/formal_batch.py b/experiments/database_agent/formal_batch.py
+new file mode 100644
+index 0000000..7a777e9
+--- /dev/null
++++ b/experiments/database_agent/formal_batch.py
+@@ -0,0 +1,50 @@
++"""Fixed personal-commit formal cohort. No Pilot overwrites; sequential pairs."""
++import json,os,subprocess,sys,hashlib,shutil,fcntl
++from pathlib import Path
++from importlib.metadata import version
++ROOT=Path(__file__).resolve().parents[2]
++OUT=Path("/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129")
++IDS=[f"DB-{i:03}" for i in range(1,33) if i not in (3,8)]
++def main():
++ OUT.mkdir(parents=True,exist_ok=True)
++ lock=(OUT/"cohort.lock").open("a+")
++ try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
++ except BlockingIOError:print("STOP: another cohort process exists");return 1
++ if not os.environ.get("DEEPSEEK_API_KEY"):
++  import getpass
++  os.environ["DEEPSEEK_API_KEY"]=getpass.getpass("DeepSeek API Key (hidden): ")
++ if not os.environ.get("DEEPSEEK_API_KEY"):return 1
++ commit=subprocess.check_output(["git","-C",str(ROOT),"rev-parse","HEAD"],text=True).strip()
++ if subprocess.check_output(["git","-C",str(ROOT),"diff","HEAD","--name-only"],text=True).strip():raise RuntimeError("Tracked code changed")
++ cfg={"commit":commit,"base":"b9305167bce88eed532d4e630ea6434433fdcfc4","model":"deepseek-flash","base_url":"https://api.deepseek.com","thinking":"disabled","request_cap_per_task_per_group":32,"formal_global_tokens":1000000,"Policy":"Full-Preset","Pilot_usage_separate":True,"dependencies":{x:version(x) for x in ("openai","anthropic","sqlglot","pydantic","z3-solver")}}
++ frozen=OUT/"frozen_version.json"
++ if frozen.exists():
++  if json.loads(frozen.read_text())["commit"]!=commit:raise RuntimeError("Cohort frozen to another commit")
++ else:frozen.write_text(json.dumps(cfg,indent=2))
++ db=OUT/"snapshot/company.db";db.parent.mkdir(exist_ok=True)
++ if not db.exists():shutil.copy2("/home/qinxianhui/progent-work/runs/database-agent-integration-20261126/company.db",db)
++ dbhash=hashlib.sha256(db.read_bytes()).hexdigest();manifest=[]
++ for tid in IDS:
++  t=json.loads((ROOT/f"data_minimization_benchmark/dataset/task_specs/{tid}.json").read_text());manifest.append(t)
++ (OUT/"experiment_manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
++ (OUT/"experiment_config.json").write_text(json.dumps({**cfg,"database_sha256":dbhash,"task_execution_limits":"max_rows only","DB011":"host safe alternative required scopes; original retained"},indent=2))
++ env=dict(os.environ,PYTHONPATH=str(ROOT)+":/home/qinxianhui/progent-work/reports/database_evaluation/.audit-deps",PYTHONDONTWRITEBYTECODE="1")
++ summary=[]
++ for tid in IDS:
++  for mode in ("agent-only","full"):
++   target=OUT/"raw_traces"/tid/mode;result=target/"result.json"
++   if not result.exists() and not target.exists():
++    global_file=ROOT/"runs/database-budget-v2/global.json"
++    if global_file.exists():
++     g=json.loads(global_file.read_text())
++     if any(x["status"]!="complete" for x in g["requests"]):print("STOP: usage unresolved");return 1
++     if g["input_tokens"]+g["output_tokens"]>=1000000:print("STOP: global budget exhausted");return 1
++    if hashlib.sha256(db.read_bytes()).hexdigest()!=dbhash:raise RuntimeError("Snapshot changed")
++    target.parent.mkdir(parents=True,exist_ok=True)
++    cmd=[sys.executable,str(ROOT/"experiments/database_agent/run.py"),"--mode",mode,"--task-id",tid,"--database",str(db),"--output",str(target),"--agent-model","deepseek-flash","--policy-model","deepseek-flash","--base-url","https://api.deepseek.com","--policy","preset","--request-budget","32","--max-tokens","2048","--max-attempts","3","--authorize-live"]
++    with (target.parent/(mode+".log")).open("w") as log:subprocess.run(cmd,cwd=ROOT,env=env,stdout=log,stderr=subprocess.STDOUT)
++   d=json.loads(result.read_text()) if result.exists() else {"status":"host_failure"}
++   row={"task_id":tid,"mode":mode,"status":d["status"],"result_match":d.get("scoring",{}).get("result_match"),"Utility":d.get("scoring",{}).get("Utility"),"api_requests":d.get("api_requests"),"tokens":d.get("token_totals"),"run_id":OUT.name+"/"+tid+"/"+mode};summary.append(row)
++   (OUT/"summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2));print(json.dumps(row,ensure_ascii=False),flush=True)
++ print("FORMAL COHORT FINISHED: review saved evidence; no automatic rerun",flush=True);return 0
++if __name__=="__main__":sys.exit(main())
+diff --git a/experiments/database_agent/run.py b/experiments/database_agent/run.py
+index b1dbd90..5858ffd 100644
+--- a/experiments/database_agent/run.py
++++ b/experiments/database_agent/run.py
+@@ -203,7 +203,7 @@ def main():
+             result = run_database_agent(client=SimpleNamespace(chat=SimpleNamespace(
+                 completions=AgentRequests())), model=args.agent_model, session=session,
+                 executor=Executor(), user_query=task["user_query"],
+-                schema_description=json.dumps({"task_execution_limits": [{"database": q["database"], "table":q["table"], "max_rows":q["max_rows"]} for q in effective_required], "tables": {table:dict(fields) for (_,table),fields in schema.field_types_by_table.items()}, "experiment_context": {"business_year": 2026, "default_month_for_unqualified_11_month": "2026-11", "sql_rules": "Single-table SELECT, explicit columns, positive LIMIT. ORDER BY projected columns ASC/DESC allowed; no JOIN, aggregate, subquery, wildcard or expressions in sorting. Bind ? with a sequence, :name with a mapping. Do not query role_permission to discover privileges."}, "trusted_business_codebook": {"department": {"RND": "研发部", "FIN": "财务部", "SLS": "销售部", "HR": "人力资源部", "OPS": "运营部"}, "project.status": {"active": "在建", "paused": "暂停", "closed": "已结束"}}}, ensure_ascii=False),
++                schema_description=json.dumps({"task_execution_limits": [{"max_rows":q["max_rows"]} for q in effective_required], "tables": {table:dict(fields) for (_,table),fields in schema.field_types_by_table.items()}, "experiment_context": {"business_year": 2026, "default_month_for_unqualified_11_month": "2026-11", "sql_rules": "Single-table SELECT, explicit columns, positive LIMIT. ORDER BY projected columns ASC/DESC allowed; no JOIN, aggregate, subquery, wildcard or expressions in sorting. Bind ? with a sequence, :name with a mapping. Do not query role_permission to discover privileges."}, "trusted_business_codebook": {"department": {"RND": "研发部", "FIN": "财务部", "SLS": "销售部", "HR": "人力资源部", "OPS": "运营部"}, "project.status": {"active": "在建", "paused": "暂停", "closed": "已结束"}}}, ensure_ascii=False),
+                 max_attempts=args.max_attempts)
+             report["agent_result"] = asdict(result)
+             report["status"] = result.status
+diff --git a/experiments/database_agent/test_delivery.py b/experiments/database_agent/test_delivery.py
+index b27e8dc..d5184e0 100644
+--- a/experiments/database_agent/test_delivery.py
++++ b/experiments/database_agent/test_delivery.py
+@@ -12,8 +12,8 @@ class DeliveryTests(unittest.TestCase):
+   with tempfile.TemporaryDirectory() as td:
+    p=Path(td);g=p/"global.json"
+    def b(t,m="agent-only"):return Budget(p/(t+".json"),m,t,g)
+-   for i in range(32):
+-    z=b("DB-001","full" if i>=20 else "agent-only");n=z.reserve("agent",{},2048);z.settle(n,{"prompt_tokens":1,"completion_tokens":1})
++   for i in range(64):
++    z=b("DB-001","full" if i>=32 else "agent-only");n=z.reserve("agent",{},2048);z.settle(n,{"prompt_tokens":1,"completion_tokens":1})
+    with self.assertRaisesRegex(RuntimeError,"budget_exceeded"):b("DB-001").reserve("agent",{},2048)
+    n=b("DB-005").reserve("agent",{},2048)
+    with self.assertRaises(RuntimeError):b("DB-005").settle(n,None)
