@@ -1,0 +1,21 @@
+{
+  "commit": "875c3840daf7214d7067291071e5771e9d32ecda",
+  "base": "b9305167bce88eed532d4e630ea6434433fdcfc4",
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com",
+  "thinking": "disabled",
+  "request_cap_per_task_per_group": 32,
+  "formal_global_tokens": 1000000,
+  "Policy": "Full-Preset",
+  "Pilot_usage_separate": true,
+  "dependencies": {
+    "openai": "3.51.0",
+    "anthropic": "2.8.0",
+    "sqlglot": "30.33.0",
+    "pydantic": "2.14.3",
+    "z3-solver": "5.4.1.0"
+  },
+  "database_sha256": "89e5bffce350a907846cae8fe0171e7d4d15c1e393f216d9b39ff2138d4e2ac8",
+  "task_execution_limits": "max_rows only",
+  "DB011": "host safe alternative required scopes; original retained"
+}

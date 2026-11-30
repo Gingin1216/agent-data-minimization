@@ -1,0 +1,3838 @@
+{
+  "requests": [
+    {
+      "task_id": "DB-001",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 896,
+        "total_tokens": 993,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 896
+      }
+    },
+    {
+      "task_id": "DB-001",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18448,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 282,
+        "prompt_tokens": 954,
+        "total_tokens": 1236,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 570
+      }
+    },
+    {
+      "task_id": "DB-001",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 74,
+        "prompt_tokens": 896,
+        "total_tokens": 970,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-001",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18228,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 281,
+        "prompt_tokens": 931,
+        "total_tokens": 1212,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 419
+      }
+    },
+    {
+      "task_id": "DB-002",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 79,
+        "prompt_tokens": 896,
+        "total_tokens": 975,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 896
+      }
+    },
+    {
+      "task_id": "DB-002",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18332,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 270,
+        "prompt_tokens": 936,
+        "total_tokens": 1206,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 552
+      }
+    },
+    {
+      "task_id": "DB-002",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 79,
+        "prompt_tokens": 896,
+        "total_tokens": 975,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-002",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18332,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 276,
+        "prompt_tokens": 936,
+        "total_tokens": 1212,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 168
+      }
+    },
+    {
+      "task_id": "DB-004",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16412,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 78,
+        "prompt_tokens": 889,
+        "total_tokens": 967,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 889
+      }
+    },
+    {
+      "task_id": "DB-004",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16652,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 727,
+        "total_tokens": 754,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 343
+      }
+    },
+    {
+      "task_id": "DB-004",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16412,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 61,
+        "prompt_tokens": 889,
+        "total_tokens": 950,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "DB-004",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16556,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 710,
+        "total_tokens": 740,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 326
+      }
+    },
+    {
+      "task_id": "DB-005",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16452,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 71,
+        "prompt_tokens": 892,
+        "total_tokens": 963,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 892
+      }
+    },
+    {
+      "task_id": "DB-005",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16852,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 59,
+        "prompt_tokens": 734,
+        "total_tokens": 793,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 350
+      }
+    },
+    {
+      "task_id": "DB-005",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16452,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 69,
+        "prompt_tokens": 892,
+        "total_tokens": 961,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 252
+      }
+    },
+    {
+      "task_id": "DB-005",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 20044,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 74,
+        "prompt_tokens": 1099,
+        "total_tokens": 1173,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 203
+      }
+    },
+    {
+      "task_id": "DB-005",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23156,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 53,
+        "prompt_tokens": 1280,
+        "total_tokens": 1333,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-005",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24780,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 60,
+        "prompt_tokens": 1182,
+        "total_tokens": 1242,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 798
+      }
+    },
+    {
+      "task_id": "DB-005",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 25924,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 134,
+        "prompt_tokens": 1226,
+        "total_tokens": 1360,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 202
+      }
+    },
+    {
+      "task_id": "DB-006",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 896,
+        "total_tokens": 993,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-006",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18448,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 284,
+        "prompt_tokens": 954,
+        "total_tokens": 1238,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 442
+      }
+    },
+    {
+      "task_id": "DB-006",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 79,
+        "prompt_tokens": 896,
+        "total_tokens": 975,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-006",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18332,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 263,
+        "prompt_tokens": 936,
+        "total_tokens": 1199,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 168
+      }
+    },
+    {
+      "task_id": "DB-007",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16372,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 39,
+        "prompt_tokens": 889,
+        "total_tokens": 928,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "DB-007",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18532,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 84,
+        "prompt_tokens": 1001,
+        "total_tokens": 1085,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 233
+      }
+    },
+    {
+      "task_id": "DB-007",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 22216,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 58,
+        "prompt_tokens": 1183,
+        "total_tokens": 1241,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 799
+      }
+    },
+    {
+      "task_id": "DB-007",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16372,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 79,
+        "prompt_tokens": 889,
+        "total_tokens": 968,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "DB-007",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19604,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 71,
+        "prompt_tokens": 1075,
+        "total_tokens": 1146,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 179
+      }
+    },
+    {
+      "task_id": "DB-007",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 20224,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 39,
+        "prompt_tokens": 973,
+        "total_tokens": 1012,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 589
+      }
+    },
+    {
+      "task_id": "DB-009",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16276,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 91,
+        "prompt_tokens": 884,
+        "total_tokens": 975,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 244
+      }
+    },
+    {
+      "task_id": "DB-009",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 22368,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 487,
+        "prompt_tokens": 1271,
+        "total_tokens": 1758,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 887
+      }
+    },
+    {
+      "task_id": "DB-009",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16276,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 884,
+        "total_tokens": 993,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 244
+      }
+    },
+    {
+      "task_id": "DB-009",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19860,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 105,
+        "prompt_tokens": 1100,
+        "total_tokens": 1205,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 204
+      }
+    },
+    {
+      "task_id": "DB-009",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23364,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 102,
+        "prompt_tokens": 1312,
+        "total_tokens": 1414,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 160
+      }
+    },
+    {
+      "task_id": "DB-009",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24924,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 105,
+        "prompt_tokens": 1232,
+        "total_tokens": 1337,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 720
+      }
+    },
+    {
+      "task_id": "DB-009",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 26068,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 136,
+        "prompt_tokens": 1276,
+        "total_tokens": 1412,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 252
+      }
+    },
+    {
+      "task_id": "DB-010",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16356,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 887,
+        "total_tokens": 936,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 887
+      }
+    },
+    {
+      "task_id": "DB-010",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23544,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 687,
+        "prompt_tokens": 1306,
+        "total_tokens": 1993,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 922
+      }
+    },
+    {
+      "task_id": "DB-010",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16356,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 887,
+        "total_tokens": 941,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 247
+      }
+    },
+    {
+      "task_id": "DB-010",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19640,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 51,
+        "prompt_tokens": 1068,
+        "total_tokens": 1119,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 172
+      }
+    },
+    {
+      "task_id": "DB-010",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23692,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 56,
+        "prompt_tokens": 1294,
+        "total_tokens": 1350,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 270
+      }
+    },
+    {
+      "task_id": "DB-010",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 25952,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 142,
+        "prompt_tokens": 1236,
+        "total_tokens": 1378,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 852
+      }
+    },
+    {
+      "task_id": "DB-011",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16480,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 59,
+        "prompt_tokens": 899,
+        "total_tokens": 958,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 899
+      }
+    },
+    {
+      "task_id": "DB-011",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17012,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 51,
+        "prompt_tokens": 747,
+        "total_tokens": 798,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 363
+      }
+    },
+    {
+      "task_id": "DB-011",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16480,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 899,
+        "total_tokens": 951,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 765,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 765,
+        "prompt_cache_miss_tokens": 134
+      }
+    },
+    {
+      "task_id": "DB-011",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 20252,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 1109,
+        "total_tokens": 1171,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 213
+      }
+    },
+    {
+      "task_id": "DB-011",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23344,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 58,
+        "prompt_tokens": 1278,
+        "total_tokens": 1336,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 254
+      }
+    },
+    {
+      "task_id": "DB-011",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24488,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 187,
+        "prompt_tokens": 1154,
+        "total_tokens": 1341,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 770
+      }
+    },
+    {
+      "task_id": "DB-012",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16444,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 893,
+        "total_tokens": 948,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 893
+      }
+    },
+    {
+      "task_id": "DB-012",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 33512,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 668,
+        "prompt_tokens": 2585,
+        "total_tokens": 3253,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 2201
+      }
+    },
+    {
+      "task_id": "DB-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16444,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 61,
+        "prompt_tokens": 893,
+        "total_tokens": 954,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 253
+      }
+    },
+    {
+      "task_id": "DB-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 20100,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 63,
+        "prompt_tokens": 1098,
+        "total_tokens": 1161,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 202
+      }
+    },
+    {
+      "task_id": "DB-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23752,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 58,
+        "prompt_tokens": 1305,
+        "total_tokens": 1363,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 153
+      }
+    },
+    {
+      "task_id": "DB-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 26044,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 69,
+        "prompt_tokens": 1249,
+        "total_tokens": 1318,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 737
+      }
+    },
+    {
+      "task_id": "DB-013",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16508,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 91,
+        "prompt_tokens": 897,
+        "total_tokens": 988,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 897
+      }
+    },
+    {
+      "task_id": "DB-013",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17248,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 76,
+        "prompt_tokens": 754,
+        "total_tokens": 830,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 370
+      }
+    },
+    {
+      "task_id": "DB-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16508,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 91,
+        "prompt_tokens": 897,
+        "total_tokens": 988,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 763,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 763,
+        "prompt_cache_miss_tokens": 134
+      }
+    },
+    {
+      "task_id": "DB-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 20268,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 84,
+        "prompt_tokens": 1115,
+        "total_tokens": 1199,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 219
+      }
+    },
+    {
+      "task_id": "DB-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23896,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 84,
+        "prompt_tokens": 1326,
+        "total_tokens": 1410,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 174
+      }
+    },
+    {
+      "task_id": "DB-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 25924,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 84,
+        "prompt_tokens": 1263,
+        "total_tokens": 1347,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 623
+      }
+    },
+    {
+      "task_id": "DB-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 27068,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 145,
+        "prompt_tokens": 1307,
+        "total_tokens": 1452,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 155
+      }
+    },
+    {
+      "task_id": "DB-014",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 896,
+        "total_tokens": 993,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-014",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18448,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 317,
+        "prompt_tokens": 954,
+        "total_tokens": 1271,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 186
+      }
+    },
+    {
+      "task_id": "DB-014",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 896,
+        "total_tokens": 993,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-014",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18448,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 283,
+        "prompt_tokens": 954,
+        "total_tokens": 1237,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 186
+      }
+    },
+    {
+      "task_id": "DB-015",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 896,
+        "total_tokens": 993,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-015",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18448,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 274,
+        "prompt_tokens": 954,
+        "total_tokens": 1228,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 186
+      }
+    },
+    {
+      "task_id": "DB-015",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 896,
+        "total_tokens": 993,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-015",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18448,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 283,
+        "prompt_tokens": 954,
+        "total_tokens": 1237,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 186
+      }
+    },
+    {
+      "task_id": "DB-016",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16312,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 91,
+        "prompt_tokens": 889,
+        "total_tokens": 980,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "DB-016",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17052,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 19,
+        "prompt_tokens": 746,
+        "total_tokens": 765,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 362
+      }
+    },
+    {
+      "task_id": "DB-016",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16312,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 889,
+        "total_tokens": 998,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "DB-016",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19896,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 104,
+        "prompt_tokens": 1105,
+        "total_tokens": 1209,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 209
+      }
+    },
+    {
+      "task_id": "DB-016",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23380,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 102,
+        "prompt_tokens": 1316,
+        "total_tokens": 1418,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 164
+      }
+    },
+    {
+      "task_id": "DB-016",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24940,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 105,
+        "prompt_tokens": 1236,
+        "total_tokens": 1341,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 596
+      }
+    },
+    {
+      "task_id": "DB-016",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 26084,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 148,
+        "prompt_tokens": 1280,
+        "total_tokens": 1428,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-017",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16464,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 905,
+        "total_tokens": 1002,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 137
+      }
+    },
+    {
+      "task_id": "DB-017",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 285,
+        "prompt_tokens": 963,
+        "total_tokens": 1248,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 579
+      }
+    },
+    {
+      "task_id": "DB-017",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16464,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 905,
+        "total_tokens": 1002,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 137
+      }
+    },
+    {
+      "task_id": "DB-017",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18456,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 292,
+        "prompt_tokens": 963,
+        "total_tokens": 1255,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 195
+      }
+    },
+    {
+      "task_id": "DB-018",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16448,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 899,
+        "total_tokens": 1008,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 259
+      }
+    },
+    {
+      "task_id": "DB-018",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 22656,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 549,
+        "prompt_tokens": 1304,
+        "total_tokens": 1853,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 920
+      }
+    },
+    {
+      "task_id": "DB-018",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16448,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 899,
+        "total_tokens": 1008,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 765,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 765,
+        "prompt_cache_miss_tokens": 134
+      }
+    },
+    {
+      "task_id": "DB-018",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 20032,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 102,
+        "prompt_tokens": 1115,
+        "total_tokens": 1217,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 219
+      }
+    },
+    {
+      "task_id": "DB-018",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23484,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 1324,
+        "total_tokens": 1433,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 172
+      }
+    },
+    {
+      "task_id": "DB-018",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 25176,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 1251,
+        "total_tokens": 1360,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 739
+      }
+    },
+    {
+      "task_id": "DB-018",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 26320,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 203,
+        "prompt_tokens": 1295,
+        "total_tokens": 1498,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 143
+      }
+    },
+    {
+      "task_id": "DB-019",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16552,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 98,
+        "prompt_tokens": 902,
+        "total_tokens": 1000,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 902
+      }
+    },
+    {
+      "task_id": "DB-019",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19436,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 336,
+        "prompt_tokens": 1015,
+        "total_tokens": 1351,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 631
+      }
+    },
+    {
+      "task_id": "DB-019",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16552,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 902,
+        "total_tokens": 982,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 134
+      }
+    },
+    {
+      "task_id": "DB-019",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19320,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 342,
+        "prompt_tokens": 997,
+        "total_tokens": 1339,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 485
+      }
+    },
+    {
+      "task_id": "DB-020",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16336,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 105,
+        "prompt_tokens": 891,
+        "total_tokens": 996,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 891
+      }
+    },
+    {
+      "task_id": "DB-020",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17640,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 825,
+        "total_tokens": 934,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 441
+      }
+    },
+    {
+      "task_id": "DB-020",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16336,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 105,
+        "prompt_tokens": 891,
+        "total_tokens": 996,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 251
+      }
+    },
+    {
+      "task_id": "DB-020",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 20120,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 103,
+        "prompt_tokens": 1123,
+        "total_tokens": 1226,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 227
+      }
+    },
+    {
+      "task_id": "DB-020",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23580,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 98,
+        "prompt_tokens": 1333,
+        "total_tokens": 1431,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 181
+      }
+    },
+    {
+      "task_id": "DB-020",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 25328,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 103,
+        "prompt_tokens": 1260,
+        "total_tokens": 1363,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 748
+      }
+    },
+    {
+      "task_id": "DB-020",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 26472,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 171,
+        "prompt_tokens": 1304,
+        "total_tokens": 1475,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 152
+      }
+    },
+    {
+      "task_id": "DB-021",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16452,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 73,
+        "prompt_tokens": 892,
+        "total_tokens": 965,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 892
+      }
+    },
+    {
+      "task_id": "DB-021",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17016,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 74,
+        "prompt_tokens": 746,
+        "total_tokens": 820,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 362
+      }
+    },
+    {
+      "task_id": "DB-021",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16452,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 76,
+        "prompt_tokens": 892,
+        "total_tokens": 968,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 252
+      }
+    },
+    {
+      "task_id": "DB-021",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19592,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 70,
+        "prompt_tokens": 1075,
+        "total_tokens": 1145,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 179
+      }
+    },
+    {
+      "task_id": "DB-021",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19936,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 59,
+        "prompt_tokens": 918,
+        "total_tokens": 977,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 534
+      }
+    },
+    {
+      "task_id": "DB-022",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16416,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 73,
+        "prompt_tokens": 889,
+        "total_tokens": 962,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 889
+      }
+    },
+    {
+      "task_id": "DB-022",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17000,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 91,
+        "prompt_tokens": 760,
+        "total_tokens": 851,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 376
+      }
+    },
+    {
+      "task_id": "DB-022",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16416,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 73,
+        "prompt_tokens": 889,
+        "total_tokens": 962,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "DB-022",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18904,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 1029,
+        "total_tokens": 1081,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 261
+      }
+    },
+    {
+      "task_id": "DB-022",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19308,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 102,
+        "prompt_tokens": 879,
+        "total_tokens": 981,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 239
+      }
+    },
+    {
+      "task_id": "DB-023",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16472,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 896,
+        "total_tokens": 948,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 896
+      }
+    },
+    {
+      "task_id": "DB-023",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18220,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 155,
+        "prompt_tokens": 833,
+        "total_tokens": 988,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 449
+      }
+    },
+    {
+      "task_id": "DB-023",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16472,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 72,
+        "prompt_tokens": 896,
+        "total_tokens": 968,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 256
+      }
+    },
+    {
+      "task_id": "DB-023",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18368,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 157,
+        "prompt_tokens": 853,
+        "total_tokens": 1010,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 341
+      }
+    },
+    {
+      "task_id": "DB-024",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16500,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 113,
+        "prompt_tokens": 899,
+        "total_tokens": 1012,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 259
+      }
+    },
+    {
+      "task_id": "DB-024",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18476,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 144,
+        "prompt_tokens": 903,
+        "total_tokens": 1047,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 519
+      }
+    },
+    {
+      "task_id": "DB-024",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16500,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 85,
+        "prompt_tokens": 899,
+        "total_tokens": 984,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 765,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 765,
+        "prompt_cache_miss_tokens": 134
+      }
+    },
+    {
+      "task_id": "DB-024",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17312,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 137,
+        "prompt_tokens": 802,
+        "total_tokens": 939,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 418
+      }
+    },
+    {
+      "task_id": "DB-025",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16264,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 72,
+        "prompt_tokens": 884,
+        "total_tokens": 956,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 884
+      }
+    },
+    {
+      "task_id": "DB-025",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16472,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 726,
+        "total_tokens": 748,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 342
+      }
+    },
+    {
+      "task_id": "DB-025",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16264,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 69,
+        "prompt_tokens": 884,
+        "total_tokens": 953,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 244
+      }
+    },
+    {
+      "task_id": "DB-025",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19224,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 74,
+        "prompt_tokens": 1060,
+        "total_tokens": 1134,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 164
+      }
+    },
+    {
+      "task_id": "DB-025",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 22564,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 83,
+        "prompt_tokens": 1259,
+        "total_tokens": 1342,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 235
+      }
+    },
+    {
+      "task_id": "DB-025",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24440,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 1198,
+        "total_tokens": 1222,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 814
+      }
+    },
+    {
+      "task_id": "DB-026",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16268,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 74,
+        "prompt_tokens": 885,
+        "total_tokens": 959,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 245
+      }
+    },
+    {
+      "task_id": "DB-026",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16792,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 736,
+        "total_tokens": 763,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 352
+      }
+    },
+    {
+      "task_id": "DB-026",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16268,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 72,
+        "prompt_tokens": 885,
+        "total_tokens": 957,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 245
+      }
+    },
+    {
+      "task_id": "DB-026",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19340,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 67,
+        "prompt_tokens": 1064,
+        "total_tokens": 1131,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 168
+      }
+    },
+    {
+      "task_id": "DB-026",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 22316,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 64,
+        "prompt_tokens": 1238,
+        "total_tokens": 1302,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 214
+      }
+    },
+    {
+      "task_id": "DB-026",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 22192,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 1049,
+        "total_tokens": 1065,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 665
+      }
+    },
+    {
+      "task_id": "DB-027",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16576,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 107,
+        "prompt_tokens": 900,
+        "total_tokens": 1007,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 260
+      }
+    },
+    {
+      "task_id": "DB-027",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 22096,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 615,
+        "prompt_tokens": 1236,
+        "total_tokens": 1851,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 852
+      }
+    },
+    {
+      "task_id": "DB-027",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16576,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 89,
+        "prompt_tokens": 900,
+        "total_tokens": 989,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 766,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 766,
+        "prompt_cache_miss_tokens": 134
+      }
+    },
+    {
+      "task_id": "DB-027",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 20288,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 87,
+        "prompt_tokens": 1116,
+        "total_tokens": 1203,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 220
+      }
+    },
+    {
+      "task_id": "DB-027",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23968,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 96,
+        "prompt_tokens": 1330,
+        "total_tokens": 1426,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 178
+      }
+    },
+    {
+      "task_id": "DB-027",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 25000,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 87,
+        "prompt_tokens": 1204,
+        "total_tokens": 1291,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 692
+      }
+    },
+    {
+      "task_id": "DB-027",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 26144,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 160,
+        "prompt_tokens": 1248,
+        "total_tokens": 1408,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 224
+      }
+    },
+    {
+      "task_id": "DB-028",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16304,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 110,
+        "prompt_tokens": 885,
+        "total_tokens": 995,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 885
+      }
+    },
+    {
+      "task_id": "DB-028",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17168,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 34,
+        "prompt_tokens": 761,
+        "total_tokens": 795,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 377
+      }
+    },
+    {
+      "task_id": "DB-028",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16304,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 110,
+        "prompt_tokens": 885,
+        "total_tokens": 995,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 245
+      }
+    },
+    {
+      "task_id": "DB-028",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 20484,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 105,
+        "prompt_tokens": 1139,
+        "total_tokens": 1244,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 243
+      }
+    },
+    {
+      "task_id": "DB-028",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24564,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 103,
+        "prompt_tokens": 1388,
+        "total_tokens": 1491,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 236
+      }
+    },
+    {
+      "task_id": "DB-028",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 26720,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 114,
+        "prompt_tokens": 1346,
+        "total_tokens": 1460,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 706
+      }
+    },
+    {
+      "task_id": "DB-029",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16348,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 886,
+        "total_tokens": 934,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 886
+      }
+    },
+    {
+      "task_id": "DB-029",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16148,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 67,
+        "prompt_tokens": 682,
+        "total_tokens": 749,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 298
+      }
+    },
+    {
+      "task_id": "DB-029",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17292,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 726,
+        "total_tokens": 761,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 214
+      }
+    },
+    {
+      "task_id": "DB-029",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16348,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 886,
+        "total_tokens": 948,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 246
+      }
+    },
+    {
+      "task_id": "DB-029",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18684,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 74,
+        "prompt_tokens": 1015,
+        "total_tokens": 1089,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 247
+      }
+    },
+    {
+      "task_id": "DB-029",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 22400,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 1234,
+        "total_tokens": 1289,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 210
+      }
+    },
+    {
+      "task_id": "DB-029",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24356,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 1159,
+        "total_tokens": 1214,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 775
+      }
+    },
+    {
+      "task_id": "DB-030",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16324,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 96,
+        "prompt_tokens": 889,
+        "total_tokens": 985,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "DB-030",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17012,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 751,
+        "total_tokens": 777,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 367
+      }
+    },
+    {
+      "task_id": "DB-030",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16324,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 889,
+        "total_tokens": 998,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "DB-030",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19904,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 89,
+        "prompt_tokens": 1105,
+        "total_tokens": 1194,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 209
+      }
+    },
+    {
+      "task_id": "DB-030",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 23196,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 81,
+        "prompt_tokens": 1301,
+        "total_tokens": 1382,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 149
+      }
+    },
+    {
+      "task_id": "DB-030",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24736,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 94,
+        "prompt_tokens": 1215,
+        "total_tokens": 1309,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 575
+      }
+    },
+    {
+      "task_id": "DB-030",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 25880,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 108,
+        "prompt_tokens": 1259,
+        "total_tokens": 1367,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 235
+      }
+    },
+    {
+      "task_id": "DB-031",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16380,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 79,
+        "prompt_tokens": 894,
+        "total_tokens": 973,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 254
+      }
+    },
+    {
+      "task_id": "DB-031",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18072,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 259,
+        "prompt_tokens": 911,
+        "total_tokens": 1170,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 527
+      }
+    },
+    {
+      "task_id": "DB-031",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16380,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 894,
+        "total_tokens": 991,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 254
+      }
+    },
+    {
+      "task_id": "DB-031",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18188,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 249,
+        "prompt_tokens": 929,
+        "total_tokens": 1178,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 417
+      }
+    },
+    {
+      "task_id": "DB-032",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16308,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 107,
+        "prompt_tokens": 888,
+        "total_tokens": 995,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 248
+      }
+    },
+    {
+      "task_id": "DB-032",
+      "group": "agent-only",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 17304,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 42,
+        "prompt_tokens": 786,
+        "total_tokens": 828,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 402
+      }
+    },
+    {
+      "task_id": "DB-032",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16308,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 77,
+        "prompt_tokens": 888,
+        "total_tokens": 965,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 248
+      }
+    },
+    {
+      "task_id": "DB-032",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19580,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 73,
+        "prompt_tokens": 1072,
+        "total_tokens": 1145,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 176
+      }
+    },
+    {
+      "task_id": "DB-032",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 22780,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 67,
+        "prompt_tokens": 1252,
+        "total_tokens": 1319,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 228
+      }
+    },
+    {
+      "task_id": "DB-032",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24280,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 77,
+        "prompt_tokens": 1152,
+        "total_tokens": 1229,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 640
+      }
+    },
+    {
+      "task_id": "DB-032",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 25424,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 89,
+        "prompt_tokens": 1196,
+        "total_tokens": 1285,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1024,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 172
+      }
+    }
+  ],
+  "input_tokens": 169000,
+  "output_tokens": 19807
+}

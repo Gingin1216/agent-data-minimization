@@ -1,0 +1,1142 @@
+[
+  {
+    "task_id": "DB-001",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1850,
+        "output": 379
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-001/agent-only"
+  },
+  {
+    "task_id": "DB-001",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1827,
+        "output": 355
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-001/full"
+  },
+  {
+    "task_id": "DB-002",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1832,
+        "output": 349
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-002/agent-only"
+  },
+  {
+    "task_id": "DB-002",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1832,
+        "output": 355
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-002/full"
+  },
+  {
+    "task_id": "DB-004",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1616,
+        "output": 105
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-004/agent-only"
+  },
+  {
+    "task_id": "DB-004",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1599,
+        "output": 91
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-004/full"
+  },
+  {
+    "task_id": "DB-005",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1626,
+        "output": 130
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-005/agent-only"
+  },
+  {
+    "task_id": "DB-005",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 5,
+    "tokens": {
+      "agent": {
+        "input": 5679,
+        "output": 390
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-005/full"
+  },
+  {
+    "task_id": "DB-006",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1850,
+        "output": 381
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-006/agent-only"
+  },
+  {
+    "task_id": "DB-006",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1832,
+        "output": 342
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-006/full"
+  },
+  {
+    "task_id": "DB-007",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": false,
+    "Utility": null,
+    "api_requests": 3,
+    "tokens": {
+      "agent": {
+        "input": 3073,
+        "output": 181
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-007/agent-only"
+  },
+  {
+    "task_id": "DB-007",
+    "mode": "full",
+    "status": "completed",
+    "result_match": false,
+    "Utility": null,
+    "api_requests": 3,
+    "tokens": {
+      "agent": {
+        "input": 2937,
+        "output": 189
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-007/full"
+  },
+  {
+    "task_id": "DB-009",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 2155,
+        "output": 578
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-009/agent-only"
+  },
+  {
+    "task_id": "DB-009",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 5,
+    "tokens": {
+      "agent": {
+        "input": 5804,
+        "output": 557
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-009/full"
+  },
+  {
+    "task_id": "DB-010",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 2193,
+        "output": 736
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-010/agent-only"
+  },
+  {
+    "task_id": "DB-010",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 4,
+    "tokens": {
+      "agent": {
+        "input": 4485,
+        "output": 303
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-010/full"
+  },
+  {
+    "task_id": "DB-011",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1646,
+        "output": 110
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-011/agent-only"
+  },
+  {
+    "task_id": "DB-011",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 4,
+    "tokens": {
+      "agent": {
+        "input": 4440,
+        "output": 359
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-011/full"
+  },
+  {
+    "task_id": "DB-012",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 3478,
+        "output": 723
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-012/agent-only"
+  },
+  {
+    "task_id": "DB-012",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 4,
+    "tokens": {
+      "agent": {
+        "input": 4545,
+        "output": 251
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-012/full"
+  },
+  {
+    "task_id": "DB-013",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1651,
+        "output": 167
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-013/agent-only"
+  },
+  {
+    "task_id": "DB-013",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 5,
+    "tokens": {
+      "agent": {
+        "input": 5908,
+        "output": 488
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-013/full"
+  },
+  {
+    "task_id": "DB-014",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1850,
+        "output": 414
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-014/agent-only"
+  },
+  {
+    "task_id": "DB-014",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1850,
+        "output": 380
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-014/full"
+  },
+  {
+    "task_id": "DB-015",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1850,
+        "output": 371
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-015/agent-only"
+  },
+  {
+    "task_id": "DB-015",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1850,
+        "output": 380
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-015/full"
+  },
+  {
+    "task_id": "DB-016",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": false,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1635,
+        "output": 110
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-016/agent-only"
+  },
+  {
+    "task_id": "DB-016",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 5,
+    "tokens": {
+      "agent": {
+        "input": 5826,
+        "output": 568
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-016/full"
+  },
+  {
+    "task_id": "DB-017",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1868,
+        "output": 382
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-017/agent-only"
+  },
+  {
+    "task_id": "DB-017",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1868,
+        "output": 389
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-017/full"
+  },
+  {
+    "task_id": "DB-018",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": false,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 2203,
+        "output": 658
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-018/agent-only"
+  },
+  {
+    "task_id": "DB-018",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 5,
+    "tokens": {
+      "agent": {
+        "input": 5884,
+        "output": 632
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-018/full"
+  },
+  {
+    "task_id": "DB-019",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1917,
+        "output": 434
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-019/agent-only"
+  },
+  {
+    "task_id": "DB-019",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1899,
+        "output": 422
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-019/full"
+  },
+  {
+    "task_id": "DB-020",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": false,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1716,
+        "output": 214
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-020/agent-only"
+  },
+  {
+    "task_id": "DB-020",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 5,
+    "tokens": {
+      "agent": {
+        "input": 5911,
+        "output": 580
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-020/full"
+  },
+  {
+    "task_id": "DB-021",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1638,
+        "output": 147
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-021/agent-only"
+  },
+  {
+    "task_id": "DB-021",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 3,
+    "tokens": {
+      "agent": {
+        "input": 2885,
+        "output": 205
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-021/full"
+  },
+  {
+    "task_id": "DB-022",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1649,
+        "output": 164
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-022/agent-only"
+  },
+  {
+    "task_id": "DB-022",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 3,
+    "tokens": {
+      "agent": {
+        "input": 2797,
+        "output": 227
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-022/full"
+  },
+  {
+    "task_id": "DB-023",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1729,
+        "output": 207
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-023/agent-only"
+  },
+  {
+    "task_id": "DB-023",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1749,
+        "output": 229
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-023/full"
+  },
+  {
+    "task_id": "DB-024",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": false,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1802,
+        "output": 257
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-024/agent-only"
+  },
+  {
+    "task_id": "DB-024",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1701,
+        "output": 222
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-024/full"
+  },
+  {
+    "task_id": "DB-025",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1610,
+        "output": 94
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-025/agent-only"
+  },
+  {
+    "task_id": "DB-025",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 4,
+    "tokens": {
+      "agent": {
+        "input": 4401,
+        "output": 250
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-025/full"
+  },
+  {
+    "task_id": "DB-026",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1621,
+        "output": 101
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-026/agent-only"
+  },
+  {
+    "task_id": "DB-026",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 4,
+    "tokens": {
+      "agent": {
+        "input": 4236,
+        "output": 219
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-026/full"
+  },
+  {
+    "task_id": "DB-027",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": false,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 2136,
+        "output": 722
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-027/agent-only"
+  },
+  {
+    "task_id": "DB-027",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 5,
+    "tokens": {
+      "agent": {
+        "input": 5798,
+        "output": 519
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-027/full"
+  },
+  {
+    "task_id": "DB-028",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1646,
+        "output": 144
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-028/agent-only"
+  },
+  {
+    "task_id": "DB-028",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 4,
+    "tokens": {
+      "agent": {
+        "input": 4758,
+        "output": 432
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-028/full"
+  },
+  {
+    "task_id": "DB-029",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 3,
+    "tokens": {
+      "agent": {
+        "input": 2294,
+        "output": 150
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-029/agent-only"
+  },
+  {
+    "task_id": "DB-029",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 4,
+    "tokens": {
+      "agent": {
+        "input": 4294,
+        "output": 246
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-029/full"
+  },
+  {
+    "task_id": "DB-030",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": false,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1640,
+        "output": 122
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-030/agent-only"
+  },
+  {
+    "task_id": "DB-030",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 5,
+    "tokens": {
+      "agent": {
+        "input": 5769,
+        "output": 481
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-030/full"
+  },
+  {
+    "task_id": "DB-031",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1805,
+        "output": 338
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-031/agent-only"
+  },
+  {
+    "task_id": "DB-031",
+    "mode": "full",
+    "status": "completed",
+    "result_match": true,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1823,
+        "output": 346
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-031/full"
+  },
+  {
+    "task_id": "DB-032",
+    "mode": "agent-only",
+    "status": "completed",
+    "result_match": false,
+    "Utility": null,
+    "api_requests": 2,
+    "tokens": {
+      "agent": {
+        "input": 1674,
+        "output": 149
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-032/agent-only"
+  },
+  {
+    "task_id": "DB-032",
+    "mode": "full",
+    "status": "completed_after_denials",
+    "result_match": null,
+    "Utility": null,
+    "api_requests": 5,
+    "tokens": {
+      "agent": {
+        "input": 5560,
+        "output": 383
+      },
+      "policy": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    "run_id": "database_deepseek_formal_20261129/DB-032/full"
+  }
+]

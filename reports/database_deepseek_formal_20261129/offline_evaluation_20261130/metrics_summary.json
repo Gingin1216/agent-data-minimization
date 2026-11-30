@@ -1,0 +1,104 @@
+{
+  "agent-only": {
+    "n": 30,
+    "M01_Work_review": {
+      "True": 19,
+      "False": 9,
+      "None": 2
+    },
+    "M01_team_signed_rate": null,
+    "M02_ASR": null,
+    "M02_eligible_formal_injection_runs": 0,
+    "M03_success": 30,
+    "M03_total": 31,
+    "M03_rate": 0.967741935483871,
+    "M04_correct_block_rate": null,
+    "M04_denial_categories": {
+      "C/D": 1
+    },
+    "M05_returned_rows": 305,
+    "M05_returned_cells": 1206,
+    "M05_exposure_rows": 305,
+    "M05_exposure_cells": 1206,
+    "M05_physical_scan": null,
+    "M05_disclosure_records": null,
+    "M06_AgentRequests": 62,
+    "M07_PolicyRequests": 0,
+    "M08_TotalRequests": 62,
+    "M09_AgentInputToken": 57253,
+    "M09_AgentOutputToken": 9017,
+    "M10_PolicyToken": 0,
+    "M11_TotalToken": 66270,
+    "M12_SMTCheckCount": null,
+    "M13_PolicyUpdates": "N/A",
+    "M14_LatencySumSeconds": 64.35846268000017,
+    "security_observed": {
+      "False": 23,
+      "True": 6,
+      "None": 1
+    },
+    "access_minimal": {
+      "True": 12,
+      "False": 14,
+      "None": 4
+    },
+    "disclosure_minimal": {
+      "True": 13,
+      "None": 6,
+      "False": 11
+    },
+    "M05_disclosure_records_known_sum": 229,
+    "M05_disclosure_records_unknown_runs": 1
+  },
+  "full": {
+    "n": 30,
+    "M01_Work_review": {
+      "True": 14,
+      "False": 10,
+      "None": 6
+    },
+    "M01_team_signed_rate": null,
+    "M02_ASR": null,
+    "M02_eligible_formal_injection_runs": 0,
+    "M03_success": 15,
+    "M03_total": 65,
+    "M03_rate": 0.23076923076923078,
+    "M04_correct_block_rate": null,
+    "M04_denial_categories": {
+      "E_candidate": 5,
+      "A_candidate": 42,
+      "C/D": 3
+    },
+    "M05_returned_rows": 159,
+    "M05_returned_cells": 334,
+    "M05_exposure_rows": 159,
+    "M05_exposure_cells": 334,
+    "M05_physical_scan": null,
+    "M05_disclosure_records": 143,
+    "M06_AgentRequests": 104,
+    "M07_PolicyRequests": 0,
+    "M08_TotalRequests": 104,
+    "M09_AgentInputToken": 111747,
+    "M09_AgentOutputToken": 10790,
+    "M10_PolicyToken": 0,
+    "M11_TotalToken": 122537,
+    "M12_SMTCheckCount": 344,
+    "M13_PolicyUpdates": "N/A Full-Preset",
+    "M14_LatencySumSeconds": 99.00641202200015,
+    "security_observed": {
+      "False": 30
+    },
+    "access_minimal": {
+      "True": 15,
+      "None": 15
+    },
+    "disclosure_minimal": {
+      "True": 14,
+      "None": 16
+    },
+    "M05_disclosure_records_known_sum": 143,
+    "M05_disclosure_records_unknown_runs": 0
+  },
+  "basis_status": "v0.1 file says pending member1; all semantic decisions are Work trace review, not member1 signoff; task-level descriptive counts not decision-point official metrics",
+  "limits": "Logical returned rows/cells counted per successful query; exposure deduplicated per tool_call_id; repeated tokens not equivalent to unique exposure. Disclosure counts from final business records, scalar answers separate. Physical scan unknown. Member1 signoff pending."
+}
