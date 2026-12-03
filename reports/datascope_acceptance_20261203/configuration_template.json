@@ -1,0 +1,9 @@
+{
+  "base_dev": "d65caab25b8332abd27b2701fdf4233e82443af8",
+  "database_sha256": "89e5bffce350a907846cae8fe0171e7d4d15c1e393f216d9b39ff2138d4e2ac8",
+  "rows": 191,
+  "offline": true,
+  "API_key_required": false,
+  "command": "PYTHONPATH=. python experiments/datascope_acceptance/run.py <new-output-directory>",
+  "dependencies": "use project environment including sqlglot; pytest only for tests"
+}
