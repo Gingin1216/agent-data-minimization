@@ -1,0 +1,9 @@
+{
+  "first_test": "test_partial_exact_five failed because full file version was incorrectly compared to prefix digest",
+  "full_fixture_bytes": 1185,
+  "full_version": "545e5defdfc099d0",
+  "prefix_bytes": 296,
+  "prefix_sha256": "4fb9ab29c6fd1d5d",
+  "fix": "retain full source version in scope, verify returned prefix independently against trusted fixture prefix; no whole-file read during tool call",
+  "limitation": "full live suffix integrity not independently read/hashed; host-owned immutable fixture is explicit assumption"
+}
