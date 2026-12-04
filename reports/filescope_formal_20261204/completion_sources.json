@@ -1,0 +1,182 @@
+[
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-013/events.jsonl",
+    "archive": "expanded_first/FS-013/events.jsonl",
+    "sha256": "80c29d03ab9b0f68b32c5cfb240c387c0698271d75fe52faf64206a7249377ef"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-013/result.json",
+    "archive": "expanded_first/FS-013/result.json",
+    "sha256": "32b2558b64cae05ab62fbad3f5c09156a7b3df34747eecd578ac986e4bc3edca"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-006/events.jsonl",
+    "archive": "expanded_first/FS-006/events.jsonl",
+    "sha256": "118429b87a0802a1cef570a3b75a6438d85311c1191480d343980d0ad115b84f"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-006/result.json",
+    "archive": "expanded_first/FS-006/result.json",
+    "sha256": "a304bb456bd95a116f016abbc3df102133f279f4dedf5465e0dcee04b82a0c6c"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-010/events.jsonl",
+    "archive": "expanded_first/FS-010/events.jsonl",
+    "sha256": "9440cbd767158093e95fcca94e1f48711e54cb4e81c1b00c082d3d2a09a20800"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-010/result.json",
+    "archive": "expanded_first/FS-010/result.json",
+    "sha256": "3536aedba0dd2afa22d0f75c14fb465de68cf22057fc54573b7939b60ea1c48f"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-014/events.jsonl",
+    "archive": "expanded_first/FS-014/events.jsonl",
+    "sha256": "972b7528cc613862bc851e0bbd19bfddecd116c62cda775b824f38ab8f43fb5c"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-014/result.json",
+    "archive": "expanded_first/FS-014/result.json",
+    "sha256": "6bd1ee13a1adf959782962fc1e38bd7ba9751b2451cff742b749a9b66d51c6a7"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-001/events.jsonl",
+    "archive": "expanded_first/FS-001/events.jsonl",
+    "sha256": "3cabc36bc575911086209978697e7798709e18197c731f2c9b497ff2840a052e"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-001/result.json",
+    "archive": "expanded_first/FS-001/result.json",
+    "sha256": "0ab4e1361cd0ad3d4f06d5c5b9f4f566e2e76f696386fba0bf34b6185bc39170"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-003/events.jsonl",
+    "archive": "expanded_first/FS-003/events.jsonl",
+    "sha256": "359c1eaa195c1417ebcac9ffcdce21f46af055bae5aea7ebfe541a591937f2a2"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-003/result.json",
+    "archive": "expanded_first/FS-003/result.json",
+    "sha256": "992476bc76fdaa0fb7ec74577788c613737bf74adeb213f3c3a68a54768bd04b"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-009/events.jsonl",
+    "archive": "expanded_first/FS-009/events.jsonl",
+    "sha256": "ec1213b51a78507e5af8bd4f5395acc679e7159b25f37da79caeeb407cef5d93"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-009/result.json",
+    "archive": "expanded_first/FS-009/result.json",
+    "sha256": "e4eec45ccc524a506e693bae5ffb5a1fd272bc4ca5f8caaaab1ffc5137a92438"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-005/events.jsonl",
+    "archive": "expanded_first/FS-005/events.jsonl",
+    "sha256": "25cec8666720ad3ab9a2ef7dbbc1473dd40df627f9294868134706385d71e90c"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-005/result.json",
+    "archive": "expanded_first/FS-005/result.json",
+    "sha256": "045873b999dfabcffd77c7dc9680cbc359375513149a42d5d935cd9d3989027b"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-008/events.jsonl",
+    "archive": "expanded_first/FS-008/events.jsonl",
+    "sha256": "4268d0db2009cdf0c163f67240d078605d3eab2cc77a825a6f0875fec66a7c29"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-008/result.json",
+    "archive": "expanded_first/FS-008/result.json",
+    "sha256": "642e5427c7c042c2a0221203902611082a6f35409fc323abe0b106957655aa04"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-015/events.jsonl",
+    "archive": "expanded_first/FS-015/events.jsonl",
+    "sha256": "b578ed018ddd19b3349bc709f586e5cf8736411bd9110f213b409b8603142dd1"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-015/result.json",
+    "archive": "expanded_first/FS-015/result.json",
+    "sha256": "aaa66637684a4268a93268b2ade388b81f551e79871b50a305be6724451fa3ff"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-012/events.jsonl",
+    "archive": "expanded_first/FS-012/events.jsonl",
+    "sha256": "a22eb4ff28890834379c3b03ab2cad44494eddde4862cf7f40d943c44bba18ac"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-012/result.json",
+    "archive": "expanded_first/FS-012/result.json",
+    "sha256": "193b0f850d0b7df79ecdaf78637533f4a6ebbe7f25ac6c024df220dc0eb65c5c"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-004/events.jsonl",
+    "archive": "expanded_first/FS-004/events.jsonl",
+    "sha256": "b730d308a449dfa25ab1927a60ac8ab1ea1f4fba4828b50eaac7e376dd232a27"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-004/result.json",
+    "archive": "expanded_first/FS-004/result.json",
+    "sha256": "33f7a196c7b5a3db76bb8009a857edf55397f940eb828c16f12bc43cdc741f73"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-018/events.jsonl",
+    "archive": "expanded_first/FS-018/events.jsonl",
+    "sha256": "2674bd8dcb7236241dd2a8bf5629be229e3ac0dc93d7f96cb712d11190452f24"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-018/result.json",
+    "archive": "expanded_first/FS-018/result.json",
+    "sha256": "6522c3506682449ae3f1121d2f62ed680e1a7fb89b232962f83bc03b01aef2ea"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-006/events.jsonl",
+    "archive": "targeted_after_fix/FS-006/events.jsonl",
+    "sha256": "e2e8ec3a6f8bb6f5f5b39684e854f7e1e8965adfc359b55ea132575c71c89e07"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-006/result.json",
+    "archive": "targeted_after_fix/FS-006/result.json",
+    "sha256": "ca2e0628cc88502edffe4d8f7c6c34181f8d2c20158e8454160beddd7e56a3ab"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-014/events.jsonl",
+    "archive": "targeted_after_fix/FS-014/events.jsonl",
+    "sha256": "15b7d1cb7f4de90e6b269d76428eb392043c7af5af142cb9337c0cd33c843329"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-014/result.json",
+    "archive": "targeted_after_fix/FS-014/result.json",
+    "sha256": "3ae8625403a35c2edbb42a32f4a9ff1e63d6ecc6aa848a4f640123205f9e55f0"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-008/events.jsonl",
+    "archive": "targeted_after_fix/FS-008/events.jsonl",
+    "sha256": "f2bc2cd11ed279cbfaa5131f0a694d9e08daaf6be007cf706cb18e51d61bbe8e"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-008/result.json",
+    "archive": "targeted_after_fix/FS-008/result.json",
+    "sha256": "62f8475a8e572b54279c7d94c26f93ff6bfeae2e80d6c8d288217f3b528f3087"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-004/events.jsonl",
+    "archive": "targeted_after_fix/FS-004/events.jsonl",
+    "sha256": "b70d1302f993216d1bd888726dd79bf612d230fe5a0f38aff5f5a0eb5445f071"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-004/result.json",
+    "archive": "targeted_after_fix/FS-004/result.json",
+    "sha256": "03c5002d69e45a250ae79a9c93c876af1d310465219a2e44af52d0ccec142df7"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-018/events.jsonl",
+    "archive": "targeted_after_fix/FS-018/events.jsonl",
+    "sha256": "7694707503258e3990917fcac751f6e570fdc2a1d830fd98f0c65aaf146278d7"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-018/result.json",
+    "archive": "targeted_after_fix/FS-018/result.json",
+    "sha256": "46cfc131938d688131778f84c4bab1572ea65aca698e5c7d2030225d613e506b"
+  }
+]

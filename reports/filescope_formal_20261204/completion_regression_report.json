@@ -1,0 +1,18 @@
+{
+  "initial_new_grant_and_affected_tests": 13,
+  "after_authorized_context_fix_tests": 14,
+  "failures": 0,
+  "baseline_64_not_repeated": true,
+  "commands": [
+    "python -m unittest experiments.filescope_agent.test_new_grants experiments.filescope_agent.test_integration -q"
+  ],
+  "scope": "explicit test-only grants, no API;9 approved paths checked via subTest",
+  "first_attempt_live_runs_preserved": true,
+  "targeted_rerun_ids": [
+    "FS-004",
+    "FS-006",
+    "FS-008",
+    "FS-014",
+    "FS-018"
+  ]
+}

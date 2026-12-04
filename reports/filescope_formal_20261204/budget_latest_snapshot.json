@@ -1,0 +1,1601 @@
+{
+  "requests": [
+    {
+      "task_id": "FS-001",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 8016,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 406,
+        "total_tokens": 458,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 406
+      }
+    },
+    {
+      "task_id": "FS-001",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11288,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 120,
+        "prompt_tokens": 611,
+        "total_tokens": 731,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 227
+      }
+    },
+    {
+      "task_id": "FS-002",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 8064,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 92,
+        "prompt_tokens": 408,
+        "total_tokens": 500,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 152
+      }
+    },
+    {
+      "task_id": "FS-002",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11744,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 744,
+        "prompt_tokens": 612,
+        "total_tokens": 1356,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 76,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 228
+      }
+    },
+    {
+      "task_id": "FS-001",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 8016,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 406,
+        "total_tokens": 458,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 150
+      }
+    },
+    {
+      "task_id": "FS-001",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11328,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 121,
+        "prompt_tokens": 611,
+        "total_tokens": 732,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 227
+      }
+    },
+    {
+      "task_id": "FS-002",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 8064,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 408,
+        "total_tokens": 460,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 152
+      }
+    },
+    {
+      "task_id": "FS-002",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11116,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 860,
+        "prompt_tokens": 572,
+        "total_tokens": 1432,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 101,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 188
+      }
+    },
+    {
+      "task_id": "FS-010",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 8004,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 505,
+        "prompt_tokens": 408,
+        "total_tokens": 913,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 434,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 152
+      }
+    },
+    {
+      "task_id": "FS-010",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 18176,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 346,
+        "prompt_tokens": 971,
+        "total_tokens": 1317,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 278,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 768,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 203
+      }
+    },
+    {
+      "task_id": "FS-010",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 25264,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 697,
+        "prompt_tokens": 1375,
+        "total_tokens": 2072,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 347,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 223
+      }
+    },
+    {
+      "task_id": "FS-011",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 7992,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 633,
+        "prompt_tokens": 406,
+        "total_tokens": 1039,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 157,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 150
+      }
+    },
+    {
+      "task_id": "FS-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 7932,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 118,
+        "prompt_tokens": 408,
+        "total_tokens": 526,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 69,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 152
+      }
+    },
+    {
+      "task_id": "FS-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11368,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 119,
+        "prompt_tokens": 584,
+        "total_tokens": 703,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 52,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 200
+      }
+    },
+    {
+      "task_id": "FS-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 14516,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 315,
+        "prompt_tokens": 761,
+        "total_tokens": 1076,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 247,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "FS-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 21036,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 419,
+        "prompt_tokens": 1134,
+        "total_tokens": 1553,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 110,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 238
+      }
+    },
+    {
+      "task_id": "FS-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 8056,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 64,
+        "prompt_tokens": 414,
+        "total_tokens": 478,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 14,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 158
+      }
+    },
+    {
+      "task_id": "FS-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 10440,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 96,
+        "prompt_tokens": 536,
+        "total_tokens": 632,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 28,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 152
+      }
+    },
+    {
+      "task_id": "FS-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 13244,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 262,
+        "prompt_tokens": 690,
+        "total_tokens": 952,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 133,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 178
+      }
+    },
+    {
+      "task_id": "FS-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 19108,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 242,
+        "prompt_tokens": 1034,
+        "total_tokens": 1276,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 174,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 896,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 138
+      }
+    },
+    {
+      "task_id": "FS-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 24504,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 770,
+        "prompt_tokens": 1334,
+        "total_tokens": 2104,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 450,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1152,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 182
+      }
+    },
+    {
+      "task_id": "FS-003",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9880,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 72,
+        "prompt_tokens": 496,
+        "total_tokens": 568,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 22,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 496
+      }
+    },
+    {
+      "task_id": "FS-003",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 13656,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 407,
+        "prompt_tokens": 769,
+        "total_tokens": 1176,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 144,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 257
+      }
+    },
+    {
+      "task_id": "FS-004",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9664,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 306,
+        "prompt_tokens": 479,
+        "total_tokens": 785,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 253,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 223
+      }
+    },
+    {
+      "task_id": "FS-005",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9816,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 57,
+        "prompt_tokens": 489,
+        "total_tokens": 546,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 233
+      }
+    },
+    {
+      "task_id": "FS-005",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 12340,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 633,
+        "total_tokens": 659,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 249
+      }
+    },
+    {
+      "task_id": "FS-006",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9844,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 690,
+        "prompt_tokens": 488,
+        "total_tokens": 1178,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 520,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 232
+      }
+    },
+    {
+      "task_id": "FS-008",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9880,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 193,
+        "prompt_tokens": 494,
+        "total_tokens": 687,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 147,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 238
+      }
+    },
+    {
+      "task_id": "FS-008",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16476,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 363,
+        "prompt_tokens": 841,
+        "total_tokens": 1204,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 135,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 201
+      }
+    },
+    {
+      "task_id": "FS-009",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 10028,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 107,
+        "prompt_tokens": 500,
+        "total_tokens": 607,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 62,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 244
+      }
+    },
+    {
+      "task_id": "FS-009",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 13696,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 373,
+        "prompt_tokens": 703,
+        "total_tokens": 1076,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 100,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 191
+      }
+    },
+    {
+      "task_id": "FS-014",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9852,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 65,
+        "prompt_tokens": 489,
+        "total_tokens": 554,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 233
+      }
+    },
+    {
+      "task_id": "FS-014",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 12828,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 268,
+        "prompt_tokens": 648,
+        "total_tokens": 916,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 111,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 136
+      }
+    },
+    {
+      "task_id": "FS-015",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9848,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 495,
+        "total_tokens": 545,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 239
+      }
+    },
+    {
+      "task_id": "FS-015",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 13220,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 415,
+        "prompt_tokens": 746,
+        "total_tokens": 1161,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 205,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 234
+      }
+    },
+    {
+      "task_id": "FS-018",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9836,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 84,
+        "prompt_tokens": 489,
+        "total_tokens": 573,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 17,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 233
+      }
+    },
+    {
+      "task_id": "FS-018",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 13116,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 208,
+        "prompt_tokens": 667,
+        "total_tokens": 875,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 141,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 155
+      }
+    },
+    {
+      "task_id": "FS-001",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9876,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 489,
+        "total_tokens": 536,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 233
+      }
+    },
+    {
+      "task_id": "FS-001",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 13068,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 83,
+        "prompt_tokens": 689,
+        "total_tokens": 772,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 177
+      }
+    },
+    {
+      "task_id": "FS-010",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9864,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 117,
+        "prompt_tokens": 491,
+        "total_tokens": 608,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 68,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 235
+      }
+    },
+    {
+      "task_id": "FS-010",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 14312,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 145,
+        "prompt_tokens": 719,
+        "total_tokens": 864,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 207
+      }
+    },
+    {
+      "task_id": "FS-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9792,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 491,
+        "total_tokens": 571,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 31,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 235
+      }
+    },
+    {
+      "task_id": "FS-012",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 13928,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 178,
+        "prompt_tokens": 707,
+        "total_tokens": 885,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 195
+      }
+    },
+    {
+      "task_id": "FS-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 9916,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 95,
+        "prompt_tokens": 497,
+        "total_tokens": 592,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 27,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 241
+      }
+    },
+    {
+      "task_id": "FS-013",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 14320,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 175,
+        "prompt_tokens": 746,
+        "total_tokens": 921,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 26,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 234
+      }
+    },
+    {
+      "task_id": "FS-004",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11524,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 107,
+        "prompt_tokens": 575,
+        "total_tokens": 682,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 45,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 575
+      }
+    },
+    {
+      "task_id": "FS-004",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 14928,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 70,
+        "prompt_tokens": 778,
+        "total_tokens": 848,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 45,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 138
+      }
+    },
+    {
+      "task_id": "FS-006",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11704,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 112,
+        "prompt_tokens": 586,
+        "total_tokens": 698,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 65,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 586
+      }
+    },
+    {
+      "task_id": "FS-006",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16112,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 625,
+        "prompt_tokens": 851,
+        "total_tokens": 1476,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 202,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 211
+      }
+    },
+    {
+      "task_id": "FS-008",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11752,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 140,
+        "prompt_tokens": 595,
+        "total_tokens": 735,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 90,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 595
+      }
+    },
+    {
+      "task_id": "FS-008",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 16808,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 766,
+        "prompt_tokens": 936,
+        "total_tokens": 1702,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 305,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 296
+      }
+    },
+    {
+      "task_id": "FS-014",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11712,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 99,
+        "prompt_tokens": 587,
+        "total_tokens": 686,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 52,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 203
+      }
+    },
+    {
+      "task_id": "FS-014",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 15772,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 167,
+        "prompt_tokens": 839,
+        "total_tokens": 1006,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 98,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 199
+      }
+    },
+    {
+      "task_id": "FS-018",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 11728,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 70,
+        "prompt_tokens": 589,
+        "total_tokens": 659,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 21,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 589
+      }
+    },
+    {
+      "task_id": "FS-018",
+      "group": "full",
+      "role": "agent",
+      "status": "complete",
+      "input_estimate": 15152,
+      "output_reserved": 2048,
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 801,
+        "total_tokens": 863,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 640,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 161
+      }
+    }
+  ],
+  "input_tokens": 35481,
+  "output_tokens": 13501
+}
