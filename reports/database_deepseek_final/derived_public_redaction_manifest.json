@@ -55,16 +55,6 @@
     "public_sha256": "c5b9b53cce2156f5dda3202ce51b17ef63ac934b76cef0d81e1158fc06524781"
   },
   {
-    "file": "security_scan.json",
-    "protected_derived_sha256": "7a57838380092c52c2c8680795869df9d0341cf96275d81a153c32da655957bc",
-    "public_sha256": "7a57838380092c52c2c8680795869df9d0341cf96275d81a153c32da655957bc"
-  },
-  {
-    "file": "version_manifest.json",
-    "protected_derived_sha256": "09ce62a91a2673061ce0825b643400ee53b6c73332365c7ffe5e2c7b18f45279",
-    "public_sha256": "09ce62a91a2673061ce0825b643400ee53b6c73332365c7ffe5e2c7b18f45279"
-  },
-  {
     "file": "targeted_preflight.json",
     "protected_derived_sha256": "0527f38115a9ee1de3faa03b613927682a568b8b81dfd2b36f7d1b88cc38a143",
     "public_sha256": "0527f38115a9ee1de3faa03b613927682a568b8b81dfd2b36f7d1b88cc38a143"
