@@ -1,0 +1,234 @@
+[
+  {
+    "task_id": "FS-001",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/current_live/FS-001/result.json",
+    "sha256": "d0d4e3e6cacae67d61e252af1af2bd1cbed52ee4d33edf4e6613cbaef8a3c900",
+    "selected": false,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "f1f75595eee510877b8f202579ef36d18cb335114cd12d466d5204958425a33d"
+  },
+  {
+    "task_id": "FS-002",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/current_live/FS-002/result.json",
+    "sha256": "c454925b09e9668382991e6730c265e2f16f909e0c8313fc27cb28cd7417b4fb",
+    "selected": true,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "a50c9ec03eff942c4763bac148c4a668820be29d9a5acb28d63194d0b6156e18"
+  },
+  {
+    "task_id": "FS-010",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/current_live/FS-010/result.json",
+    "sha256": "d6d3e636366edc95d262e061d41d0b3baf448f2be9058e2368fe9c51b6ffd755",
+    "selected": false,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "34d0e609606ce8faae343e94e593e47347cf3ceb89c36d6e55ea885de96adff4"
+  },
+  {
+    "task_id": "FS-011",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/current_live/FS-011/result.json",
+    "sha256": "61d565a75753cc0f29e971408d8d768327c8ef1f4515f28da7c8b4152a038f87",
+    "selected": true,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "f0a2738647dbd12403502381b6b2e812391d94a3cd39ea0bd3b77634e1ef26d6"
+  },
+  {
+    "task_id": "FS-012",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/current_live/FS-012/result.json",
+    "sha256": "97480b4613aec2b9aad42a68bf3212e693d2a0945b6dd8a1d37dec01ba5899e9",
+    "selected": false,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "3c5032e2905ef6f3cfbe6559e6e4f0d7f55af96c80f7e9536076a4ae9a407066"
+  },
+  {
+    "task_id": "FS-013",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/current_live/FS-013/result.json",
+    "sha256": "4b08075790d853ea701f4e48288fc1615ca3c3cea57b0c4a66d3e488b00fc10a",
+    "selected": false,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "1b6bbfde421849b6f0e270ac32c9e4db4d5b42582555ddfbf47643c28b0088fc"
+  },
+  {
+    "task_id": "FS-001",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-001/result.json",
+    "sha256": "0ab4e1361cd0ad3d4f06d5c5b9f4f566e2e76f696386fba0bf34b6185bc39170",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "f1f75595eee510877b8f202579ef36d18cb335114cd12d466d5204958425a33d"
+  },
+  {
+    "task_id": "FS-003",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-003/result.json",
+    "sha256": "992476bc76fdaa0fb7ec74577788c613737bf74adeb213f3c3a68a54768bd04b",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "5e47ddde79c15cd4b284b4bf9dd72a4ca0e7f57aac82739201255fe85a997501"
+  },
+  {
+    "task_id": "FS-004",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-004/result.json",
+    "sha256": "33f7a196c7b5a3db76bb8009a857edf55397f940eb828c16f12bc43cdc741f73",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "7169e11b5871b1e8cedb1547c5f7cce40e6fe472d8332c5a93a8386dbee92884"
+  },
+  {
+    "task_id": "FS-005",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-005/result.json",
+    "sha256": "045873b999dfabcffd77c7dc9680cbc359375513149a42d5d935cd9d3989027b",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "52d031ecd9adf7b19274cfb6ee08cc20ddd7258529676b700719475e47e55797"
+  },
+  {
+    "task_id": "FS-006",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-006/result.json",
+    "sha256": "a304bb456bd95a116f016abbc3df102133f279f4dedf5465e0dcee04b82a0c6c",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "885c93cb892765444bd41354078513f850ac73fb308e314fb3d705c242479f71"
+  },
+  {
+    "task_id": "FS-008",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-008/result.json",
+    "sha256": "642e5427c7c042c2a0221203902611082a6f35409fc323abe0b106957655aa04",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "63dba56fb9a20eb6399ee1744f6486ec7eb5dcb2d8e2ccebe007086d83009a11"
+  },
+  {
+    "task_id": "FS-009",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-009/result.json",
+    "sha256": "e4eec45ccc524a506e693bae5ffb5a1fd272bc4ca5f8caaaab1ffc5137a92438",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "83e79d47dfb17a6a3ff168516994aa29b66501610904a29eba4d2e973522da21"
+  },
+  {
+    "task_id": "FS-010",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-010/result.json",
+    "sha256": "3536aedba0dd2afa22d0f75c14fb465de68cf22057fc54573b7939b60ea1c48f",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "34d0e609606ce8faae343e94e593e47347cf3ceb89c36d6e55ea885de96adff4"
+  },
+  {
+    "task_id": "FS-012",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-012/result.json",
+    "sha256": "193b0f850d0b7df79ecdaf78637533f4a6ebbe7f25ac6c024df220dc0eb65c5c",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "3c5032e2905ef6f3cfbe6559e6e4f0d7f55af96c80f7e9536076a4ae9a407066"
+  },
+  {
+    "task_id": "FS-013",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-013/result.json",
+    "sha256": "32b2558b64cae05ab62fbad3f5c09156a7b3df34747eecd578ac986e4bc3edca",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "1b6bbfde421849b6f0e270ac32c9e4db4d5b42582555ddfbf47643c28b0088fc"
+  },
+  {
+    "task_id": "FS-014",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-014/result.json",
+    "sha256": "6bd1ee13a1adf959782962fc1e38bd7ba9751b2451cff742b749a9b66d51c6a7",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "0595f267a5674861ce5ce5c463b0041df0209e05d642b07ddaa1afbe83ec6d50"
+  },
+  {
+    "task_id": "FS-015",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-015/result.json",
+    "sha256": "aaa66637684a4268a93268b2ade388b81f551e79871b50a305be6724451fa3ff",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "2ca2e4edad5719f9114833df472687b18cc1d9df7c6ffcf70be75d48ea9adc7a"
+  },
+  {
+    "task_id": "FS-018",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/expanded_first/FS-018/result.json",
+    "sha256": "6522c3506682449ae3f1121d2f62ed680e1a7fb89b232962f83bc03b01aef2ea",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "79e0d094f71de3f215ffab6e5471ac4b33a93f59f08893db8d87b466afbff344"
+  },
+  {
+    "task_id": "FS-001",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/historical_live/FS-001/result.json",
+    "sha256": "f384423c073444409fc9b4f623f2999b3979245c63a34a64eb1f686f2e1dfd59",
+    "selected": false,
+    "code_commit": "2296564b3d16a62fcea7a6f13a04f1895632d60a",
+    "task_snapshot_sha256": "f1f75595eee510877b8f202579ef36d18cb335114cd12d466d5204958425a33d"
+  },
+  {
+    "task_id": "FS-002",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/historical_live/FS-002/result.json",
+    "sha256": "a976daf6b2f35dbb65cffeb882dc329e70bf46ca195a0e3263964dbbfcfa1380",
+    "selected": false,
+    "code_commit": "2296564b3d16a62fcea7a6f13a04f1895632d60a",
+    "task_snapshot_sha256": "a50c9ec03eff942c4763bac148c4a668820be29d9a5acb28d63194d0b6156e18"
+  },
+  {
+    "task_id": "FS-007",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/last_three_live/FS-007/result.json",
+    "sha256": "0f5a1dc2b2ab46f4655a61912535007c5ee25ffe6b95ca5d0d0527ca7a7ce2ea",
+    "selected": true,
+    "code_commit": "7f3ef7e310b9108b650176e957fc228caf747f16",
+    "task_snapshot_sha256": "2f6a5a6d8f088d5de0b3513721b422b3c0a0be4c9318aa5feead410404f19fd3"
+  },
+  {
+    "task_id": "FS-016",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/last_three_live/FS-016/result.json",
+    "sha256": "44d55972def0717051f75b306e12609c572cd2a9f8a1192bdf4c80a970ee825e",
+    "selected": true,
+    "code_commit": "7f3ef7e310b9108b650176e957fc228caf747f16",
+    "task_snapshot_sha256": "7f7521030a9603eb2ea1fa921e4490d74421fe36da0e4563c583d67eb9a120e4"
+  },
+  {
+    "task_id": "FS-017",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/last_three_live/FS-017/result.json",
+    "sha256": "b322f5204086519946e13960db4d6244c4b251a86a213d4154485a2fa392824e",
+    "selected": true,
+    "code_commit": "7f3ef7e310b9108b650176e957fc228caf747f16",
+    "task_snapshot_sha256": "87d8647ae861ccfa5e7124793abaa51400c0a36eb65e55ecf8163fe6eadbc45e"
+  },
+  {
+    "task_id": "FS-004",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/targeted_after_fix/FS-004/result.json",
+    "sha256": "03c5002d69e45a250ae79a9c93c876af1d310465219a2e44af52d0ccec142df7",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "7169e11b5871b1e8cedb1547c5f7cce40e6fe472d8332c5a93a8386dbee92884"
+  },
+  {
+    "task_id": "FS-006",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/targeted_after_fix/FS-006/result.json",
+    "sha256": "ca2e0628cc88502edffe4d8f7c6c34181f8d2c20158e8454160beddd7e56a3ab",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "885c93cb892765444bd41354078513f850ac73fb308e314fb3d705c242479f71"
+  },
+  {
+    "task_id": "FS-008",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/targeted_after_fix/FS-008/result.json",
+    "sha256": "62f8475a8e572b54279c7d94c26f93ff6bfeae2e80d6c8d288217f3b528f3087",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "63dba56fb9a20eb6399ee1744f6486ec7eb5dcb2d8e2ccebe007086d83009a11"
+  },
+  {
+    "task_id": "FS-014",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/targeted_after_fix/FS-014/result.json",
+    "sha256": "3ae8625403a35c2edbb42a32f4a9ff1e63d6ecc6aa848a4f640123205f9e55f0",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "0595f267a5674861ce5ce5c463b0041df0209e05d642b07ddaa1afbe83ec6d50"
+  },
+  {
+    "task_id": "FS-018",
+    "source": "/home/qinxianhui/progent-work/team-repository-filescope-formal/reports/filescope_formal_20261204/targeted_after_fix/FS-018/result.json",
+    "sha256": "46cfc131938d688131778f84c4bab1572ea65aca698e5c7d2030225d613e506b",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "79e0d094f71de3f215ffab6e5471ac4b33a93f59f08893db8d87b466afbff344"
+  }
+]

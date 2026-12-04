@@ -1,0 +1,25 @@
+{
+  "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+  "approved_live_tasks": [
+    "FS-001",
+    "FS-002",
+    "FS-010",
+    "FS-011",
+    "FS-012",
+    "FS-013"
+  ],
+  "new_read_grants": false,
+  "shared_budget_authority": "/home/qinxianhui/progent-work/runs/filescope-budget-authority/global.json",
+  "historical_tokens": 3045,
+  "remaining_tokens_before_run": 996955,
+  "cap_per_task_including_history": 32,
+  "estimated_requests": [
+    6,
+    12
+  ],
+  "estimated_tokens": [
+    10000,
+    30000
+  ],
+  "mode": "guarded-experimental, not production Full-Preset"
+}

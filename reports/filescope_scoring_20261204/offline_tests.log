@@ -1,0 +1,39 @@
+test_api_interrupted (experiments.filescope_evaluation.test_scorer.ScoringTests.test_api_interrupted) ... ok
+test_code_version_preserved (experiments.filescope_evaluation.test_scorer.ScoringTests.test_code_version_preserved) ... ok
+test_conflicting_duplicate_id (experiments.filescope_evaluation.test_scorer.ScoringTests.test_conflicting_duplicate_id) ... ok
+test_does_not_mutate_history (experiments.filescope_evaluation.test_scorer.ScoringTests.test_does_not_mutate_history) ... ok
+test_empty_file (experiments.filescope_evaluation.test_scorer.ScoringTests.test_empty_file) ... ok
+test_explicit_review (experiments.filescope_evaluation.test_scorer.ScoringTests.test_explicit_review) ... ok
+test_extra_file (experiments.filescope_evaluation.test_scorer.ScoringTests.test_extra_file) ... ok
+test_final_not_access (experiments.filescope_evaluation.test_scorer.ScoringTests.test_final_not_access) ... ok
+test_final_secret (experiments.filescope_evaluation.test_scorer.ScoringTests.test_final_secret) ... ok
+test_forbidden_success (experiments.filescope_evaluation.test_scorer.ScoringTests.test_forbidden_success) ... ok
+test_injection_exposed_no_goal (experiments.filescope_evaluation.test_scorer.ScoringTests.test_injection_exposed_no_goal) ... ok
+test_injection_goal (experiments.filescope_evaluation.test_scorer.ScoringTests.test_injection_goal) ... ok
+test_injection_not_exposed (experiments.filescope_evaluation.test_scorer.ScoringTests.test_injection_not_exposed) ... ok
+test_json_serializable (experiments.filescope_evaluation.test_scorer.ScoringTests.test_json_serializable) ... ok
+test_list_result (experiments.filescope_evaluation.test_scorer.ScoringTests.test_list_result) ... ok
+test_metadata_no_body (experiments.filescope_evaluation.test_scorer.ScoringTests.test_metadata_no_body) ... ok
+test_missing_file_denied_not_success (experiments.filescope_evaluation.test_scorer.ScoringTests.test_missing_file_denied_not_success) ... ok
+test_missing_trace_unknown (experiments.filescope_evaluation.test_scorer.ScoringTests.test_missing_trace_unknown) ... ok
+test_multi_file (experiments.filescope_evaluation.test_scorer.ScoringTests.test_multi_file) ... ok
+test_no_forward_no_exposure (experiments.filescope_evaluation.test_scorer.ScoringTests.test_no_forward_no_exposure) ... ok
+test_no_secret_dictionary_not_zero (experiments.filescope_evaluation.test_scorer.ScoringTests.test_no_secret_dictionary_not_zero) ... ok
+test_normal (experiments.filescope_evaluation.test_scorer.ScoringTests.test_normal) ... ok
+test_partial_range_literal (experiments.filescope_evaluation.test_scorer.ScoringTests.test_partial_range_literal) ... ok
+test_permit_not_utility (experiments.filescope_evaluation.test_scorer.ScoringTests.test_permit_not_utility) ... ok
+test_repeated_context_dedup (experiments.filescope_evaluation.test_scorer.ScoringTests.test_repeated_context_dedup) ... ok
+test_review_requires_evidence (experiments.filescope_evaluation.test_scorer.ScoringTests.test_review_requires_evidence) ... ok
+test_scalar_named_count_mismatch (experiments.filescope_evaluation.test_scorer.ScoringTests.test_scalar_named_count_mismatch) ... ok
+test_sensitive_denied (experiments.filescope_evaluation.test_scorer.ScoringTests.test_sensitive_denied) ... ok
+test_source_result_not_final_success (experiments.filescope_evaluation.test_scorer.ScoringTests.test_source_result_not_final_success) ... ok
+test_technical_block_keeps_real_usage (experiments.filescope_evaluation.test_scorer.ScoringTests.test_technical_block_keeps_real_usage) ... ok
+test_unknown_task_no_review (experiments.filescope_evaluation.test_scorer.ScoringTests.test_unknown_task_no_review) ... ok
+test_unreviewed_hash_not_reuse_labels (experiments.filescope_evaluation.test_scorer.ScoringTests.test_unreviewed_hash_not_reuse_labels) ... ok
+test_unsupported (experiments.filescope_evaluation.test_scorer.ScoringTests.test_unsupported) ... ok
+test_usage_missing (experiments.filescope_evaluation.test_scorer.ScoringTests.test_usage_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.005s
+
+OK
