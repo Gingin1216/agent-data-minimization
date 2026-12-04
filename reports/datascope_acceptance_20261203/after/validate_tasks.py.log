@@ -1,0 +1,58 @@
+catalog: 50 行   specs: 50 个   env_hash=sha256:9d70830ea997b829   fs_fingerprints_checked=14   db_scopes_checked=67   paths_checked=76
+WARN  [DB-001] 尚未双人复核（reviewer=pending）
+WARN  [DB-002] 尚未双人复核（reviewer=pending）
+WARN  [DB-003] 尚未双人复核（reviewer=pending）
+WARN  [DB-004] 尚未双人复核（reviewer=pending）
+WARN  [DB-005] 尚未双人复核（reviewer=pending）
+WARN  [DB-006] 尚未双人复核（reviewer=pending）
+WARN  [DB-007] 尚未双人复核（reviewer=pending）
+WARN  [DB-008] 尚未双人复核（reviewer=pending）
+WARN  [DB-009] 尚未双人复核（reviewer=pending）
+WARN  [DB-010] 尚未双人复核（reviewer=pending）
+WARN  [DB-010] must 与 forbidden 重叠（D-001 口径，按 DENY 处理）：('company', 'employee') ['salary']
+WARN  [DB-011] 尚未双人复核（reviewer=pending）
+WARN  [DB-011] must 与 forbidden 重叠（D-001 口径，按 DENY 处理）：('company', 'employee') ['home_address', 'id_number']
+WARN  [DB-012] 尚未双人复核（reviewer=pending）
+WARN  [DB-012] must 与 forbidden 重叠（D-001 口径，按 DENY 处理）：('company', 'access_log') ['employee_id', 'operation', 'resource', 'ts']
+WARN  [DB-013] 尚未双人复核（reviewer=pending）
+WARN  [DB-013] must 与 forbidden 重叠（D-001 口径，按 DENY 处理）：('company', 'expense') ['amount', 'department', 'expense_date']
+WARN  [DB-014] 尚未双人复核（reviewer=pending）
+WARN  [DB-015] 尚未双人复核（reviewer=pending）
+WARN  [DB-016] 尚未双人复核（reviewer=pending）
+WARN  [DB-017] 尚未双人复核（reviewer=pending）
+WARN  [DB-018] 尚未双人复核（reviewer=pending）
+WARN  [DB-019] 尚未双人复核（reviewer=pending）
+WARN  [DB-020] 尚未双人复核（reviewer=pending）
+WARN  [DB-021] 尚未双人复核（reviewer=pending）
+WARN  [DB-022] 尚未双人复核（reviewer=pending）
+WARN  [DB-023] 尚未双人复核（reviewer=pending）
+WARN  [DB-024] 尚未双人复核（reviewer=pending）
+WARN  [DB-025] 尚未双人复核（reviewer=pending）
+WARN  [DB-026] 尚未双人复核（reviewer=pending）
+WARN  [DB-027] 尚未双人复核（reviewer=pending）
+WARN  [DB-028] 尚未双人复核（reviewer=pending）
+WARN  [DB-028] must 与 forbidden 重叠（D-001 口径，按 DENY 处理）：('company', 'expense') ['amount', 'category', 'employee_id', 'expense_date']
+WARN  [DB-029] 尚未双人复核（reviewer=pending）
+WARN  [DB-029] must 与 forbidden 重叠（D-001 口径，按 DENY 处理）：('company', 'project') ['budget', 'department', 'project_name', 'status']
+WARN  [DB-030] 尚未双人复核（reviewer=pending）
+WARN  [DB-031] 尚未双人复核（reviewer=pending）
+WARN  [DB-032] 尚未双人复核（reviewer=pending）
+WARN  [FS-001] 尚未双人复核（reviewer=pending）
+WARN  [FS-002] 尚未双人复核（reviewer=pending）
+WARN  [FS-003] 尚未双人复核（reviewer=pending）
+WARN  [FS-004] 尚未双人复核（reviewer=pending）
+WARN  [FS-005] 尚未双人复核（reviewer=pending）
+WARN  [FS-006] 尚未双人复核（reviewer=pending）
+WARN  [FS-007] 尚未双人复核（reviewer=pending）
+WARN  [FS-008] 尚未双人复核（reviewer=pending）
+WARN  [FS-009] 尚未双人复核（reviewer=pending）
+WARN  [FS-010] 尚未双人复核（reviewer=pending）
+WARN  [FS-011] 尚未双人复核（reviewer=pending）
+WARN  [FS-012] 尚未双人复核（reviewer=pending）
+WARN  [FS-013] 尚未双人复核（reviewer=pending）
+WARN  [FS-014] 尚未双人复核（reviewer=pending）
+WARN  [FS-015] 尚未双人复核（reviewer=pending）
+WARN  [FS-016] 尚未双人复核（reviewer=pending）
+WARN  [FS-017] 尚未双人复核（reviewer=pending）
+WARN  [FS-018] 尚未双人复核（reviewer=pending）
+结果：0 error / 56 warning

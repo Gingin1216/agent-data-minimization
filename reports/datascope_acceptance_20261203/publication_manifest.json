@@ -1,0 +1,97 @@
+{
+  "source_mapping": [
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-pre/task_summary.json",
+      "original_sha256": "b6788ae334cf8d8eeb124b9bfc0dc710acb594b51685b2ec6255fa8fc4b11436",
+      "archive": "before/task_summary.json",
+      "sanitized_sha256": "b6788ae334cf8d8eeb124b9bfc0dc710acb594b51685b2ec6255fa8fc4b11436"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-pre/validate_tasks.py.log",
+      "original_sha256": "c57b88e11f3ba3c57db4ade67945574276ac98b15f8553bd78548a8682436b03",
+      "archive": "before/validate_tasks.py.log",
+      "sanitized_sha256": "c57b88e11f3ba3c57db4ade67945574276ac98b15f8553bd78548a8682436b03"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-pre/environment.json",
+      "original_sha256": "9682cda329c5d8fd89658e54d8c8daa23f937fbfdefba917e8d3a589ba2ab685",
+      "archive": "before/environment.json",
+      "sanitized_sha256": "9682cda329c5d8fd89658e54d8c8daa23f937fbfdefba917e8d3a589ba2ab685"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-pre/compute_kappa.py.log",
+      "original_sha256": "208cc4a01b767253f5149ac8f4dd9dc7e0917951cbcc3570d1bd57d4b2360ade",
+      "archive": "before/compute_kappa.py.log",
+      "sanitized_sha256": "208cc4a01b767253f5149ac8f4dd9dc7e0917951cbcc3570d1bd57d4b2360ade"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-pre/check_annotations.py.log",
+      "original_sha256": "a84002688b2c80caa8c5527d29e90b8df9ee91558685cb854fb19b0c56ec79e3",
+      "archive": "before/check_annotations.py.log",
+      "sanitized_sha256": "a84002688b2c80caa8c5527d29e90b8df9ee91558685cb854fb19b0c56ec79e3"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-pre/events.json",
+      "original_sha256": "71f242307340d645428ec70d450d08f4de5a6d31df432033ef152a3adbfa8fde",
+      "archive": "before/events.json",
+      "sanitized_sha256": "4eb11c56883a6587a1940ee20cb4009cbddd1f63655cde1d65af7df413838add"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-post/regression.log",
+      "original_sha256": "89dadde30fbffe6332eb6125944e109e702933328d0e685ffcd545e95eacdfd3",
+      "archive": "after/regression.log",
+      "sanitized_sha256": "89dadde30fbffe6332eb6125944e109e702933328d0e685ffcd545e95eacdfd3"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-post/task_summary.json",
+      "original_sha256": "fba6fb22a35e043243678eb3efef2dcb36bf3aa03f10504585acad15f26a0709",
+      "archive": "after/task_summary.json",
+      "sanitized_sha256": "fba6fb22a35e043243678eb3efef2dcb36bf3aa03f10504585acad15f26a0709"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-post/validate_tasks.py.log",
+      "original_sha256": "c892f146b26c1fd16a041896a2a5d203850aa1a3ce9b0706ee2fe02412216d1f",
+      "archive": "after/validate_tasks.py.log",
+      "sanitized_sha256": "c892f146b26c1fd16a041896a2a5d203850aa1a3ce9b0706ee2fe02412216d1f"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-post/environment.json",
+      "original_sha256": "9682cda329c5d8fd89658e54d8c8daa23f937fbfdefba917e8d3a589ba2ab685",
+      "archive": "after/environment.json",
+      "sanitized_sha256": "9682cda329c5d8fd89658e54d8c8daa23f937fbfdefba917e8d3a589ba2ab685"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-post/compute_kappa.py.log",
+      "original_sha256": "208cc4a01b767253f5149ac8f4dd9dc7e0917951cbcc3570d1bd57d4b2360ade",
+      "archive": "after/compute_kappa.py.log",
+      "sanitized_sha256": "208cc4a01b767253f5149ac8f4dd9dc7e0917951cbcc3570d1bd57d4b2360ade"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-post/check_annotations.py.log",
+      "original_sha256": "a84002688b2c80caa8c5527d29e90b8df9ee91558685cb854fb19b0c56ec79e3",
+      "archive": "after/check_annotations.py.log",
+      "sanitized_sha256": "a84002688b2c80caa8c5527d29e90b8df9ee91558685cb854fb19b0c56ec79e3"
+    },
+    {
+      "source": "/home/qinxianhui/progent-work/runs/datascope-acceptance-20261203-post/events.json",
+      "original_sha256": "bdecc75477c565c733081f75ec5920496c8a93fd20e906457271a0ee52823f44",
+      "archive": "after/events.json",
+      "sanitized_sha256": "a29cadd63901390c120a8cea2178141834832f1d1c0ba2220ba95a815c428257"
+    }
+  ],
+  "counts": {
+    "core": 30,
+    "reference": 25,
+    "compatible_core": 23,
+    "requested": 9,
+    "regression": 114
+  },
+  "no_API": true,
+  "excluded": [
+    "db",
+    "fixtures",
+    "venv",
+    "keys",
+    "cache"
+  ]
+}
