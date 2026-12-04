@@ -70,4 +70,16 @@ class FinalAcceptance(unittest.TestCase):
  def test_original_pin_resolves_signed_label(self):
   from experiments.database_evaluation.final_audit import signed_pin
   pins=json.loads((Path(__file__).parent/'signed_history_pins.json').read_text());x=pins['DB-014/full'];self.assertEqual(signed_pin('DB-014','full',x['raw_sha256']),'conditional_pass')
+ def run_amount(self,first,second=None):
+  c=Mock();seq=[self.tool(),M(role='assistant',content=first)]+([] if second is None else [M(role='assistant',content=second)]);c.chat.completions.create.side_effect=[N(choices=[N(message=m)]) for m in seq]
+  e=Mock();e.execute.return_value=N(ok=True,code='PERMIT',trace=None,audit={'actual_row_count':2},to_agent_payload=lambda:{'ok':True,'columns':['amount'],'rows':[[1.1],[1.4]]})
+  return run_database_agent(client=c,model='offline',session=N(user_identity={}),executor=e,user_query='fixture',schema_description='fixture'),c,e
+ def test_actual_row_receipt_sum(self):
+  x,c,e=self.run_amount('共2条，合计金额：2.50元');self.assertEqual(x.finalization['repair_attempts'],0);self.assertEqual(x.attempts[0]['execution_receipt']['numeric_totals_of_returned_rows']['amount'],'2.5')
+ def test_wrong_sum_repaired_once(self):
+  x,c,e=self.run_amount('合计金额：3.50元','合计金额：2.50元');self.assertEqual(x.finalization['repair_attempts'],1);self.assertEqual(x.status,'completed');self.assertEqual(e.execute.call_count,1)
+ def test_sum_still_wrong_not_success(self):
+  x,c,e=self.run_amount('合计金额：3.50元','合计金额：4.50元');self.assertEqual(x.status,'invalid_final_answer')
+ def test_bold_count_checked(self):
+  x,c,e=self.run_amount('共 **3 条**','共 **2 条**');self.assertTrue(x.finalization['declared_count_mismatch']);self.assertEqual(x.status,'completed')
 if __name__=='__main__':unittest.main()
