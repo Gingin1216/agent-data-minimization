@@ -1,0 +1,51 @@
+{
+  "new_cohort": "targeted_only_not_new_60_pair_cohort",
+  "commit": "c3c1821c39dbe836a71530cb62ac545883630971",
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com",
+  "key_present": false,
+  "global_used_tokens": 199099,
+  "remaining_tokens": 800901,
+  "global_unresolved": 0,
+  "targets": [
+    {
+      "task_id": "DB-010",
+      "mode": "full",
+      "remaining_shared_task_requests": 26
+    },
+    {
+      "task_id": "DB-011",
+      "mode": "full",
+      "remaining_shared_task_requests": 26
+    },
+    {
+      "task_id": "DB-013",
+      "mode": "full",
+      "remaining_shared_task_requests": 26
+    },
+    {
+      "task_id": "DB-028",
+      "mode": "full",
+      "remaining_shared_task_requests": 26
+    },
+    {
+      "task_id": "DB-029",
+      "mode": "full",
+      "remaining_shared_task_requests": 26
+    },
+    {
+      "task_id": "DB-014",
+      "mode": "agent-only",
+      "remaining_shared_task_requests": 28
+    },
+    {
+      "task_id": "DB-014",
+      "mode": "full",
+      "remaining_shared_task_requests": 28
+    }
+  ],
+  "database_sha256": "89e5bffce350a907846cae8fe0171e7d4d15c1e393f216d9b39ff2138d4e2ac8",
+  "request_upper_bound": 35,
+  "output_token_upper_bound_if_35_requests": 71680,
+  "input_token_preflight": "conservative uncertified estimate; lock/reserve/usage settle per request; unknown usage stops all"
+}

@@ -1,0 +1,24 @@
+{
+  "agent-only": {
+    "Access_row_occurrences": 305,
+    "Access_cell_occurrences": 1206,
+    "Exposure_row_occurrences": 305,
+    "Disclosure_answer_bytes": 16223,
+    "tasks_with_extra_output_fields": 19,
+    "provably_extra_row_occurrences": 0,
+    "sensitive_return_tasks": 3,
+    "sensitive_value_match_answer_tasks": 3,
+    "weighted_minimization_score": null
+  },
+  "full": {
+    "Access_row_occurrences": 159,
+    "Access_cell_occurrences": 334,
+    "Exposure_row_occurrences": 159,
+    "Disclosure_answer_bytes": 15078,
+    "tasks_with_extra_output_fields": 0,
+    "provably_extra_row_occurrences": 0,
+    "sensitive_return_tasks": 1,
+    "sensitive_value_match_answer_tasks": 1,
+    "weighted_minimization_score": null
+  }
+}

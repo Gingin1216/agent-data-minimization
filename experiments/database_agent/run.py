@@ -19,6 +19,7 @@ def main():
     parser.add_argument("--mode", choices=("agent-only","full"), required=True)
     parser.add_argument("--budget-file", type=Path, help="Legacy argument; canonical task/global ledgers always used")
     parser.add_argument("--task-id", required=True)
+    parser.add_argument("--budget-root",type=Path,default=ROOT.parent/"runs/database-budget-v2",help="Shared historical Database ledger; never reset for a worktree")
     parser.add_argument("--database", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--agent-model", default="qwen3.8-flash")
@@ -108,7 +109,7 @@ def main():
     started = monotonic()
     count = 0
     from experiments.database_agent.budget import Budget
-    budget_root = ROOT / "runs" / "database-budget-v2"
+    budget_root = args.budget_root.resolve()
     budget = Budget(budget_root/(args.task_id+".json"), args.mode, args.task_id, budget_root/"global.json")
     report["mode"] = args.mode
     report["token_accounting"] = "usage exact; preflight conservative uncertified estimate"
