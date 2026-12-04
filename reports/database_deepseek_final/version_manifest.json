@@ -4,17 +4,21 @@
   "receipt_sha256": "a7b48697022fc79119aa3427121f9c2d627f7783604ce1dea48aff2bb1cd214e",
   "database_sha256": "89e5bffce350a907846cae8fe0171e7d4d15c1e393f216d9b39ff2138d4e2ac8",
   "historical_originals_untouched": true,
-  "new_model_calls": 0,
-  "real_supplement_status": "blocked_missing_key_in_execution_process",
+  "new_model_calls": 17,
+  "real_supplement_status": "v1 seven runs completed; v2 awaiting secure local key input",
   "global_budget_authority": "/home/qinxianhui/progent-work/runs/database-budget-v2/global.json",
-  "report_status": "historical signed Utility + candidate security/minimization + offline repair; not final full acceptance",
+  "report_status": "historical signed Utility + evidence candidate security/minimization + actual v1 follow-up + v2 offline fixes; not full second-stage acceptance",
   "receipt_original_sha256": "a7b48697022fc79119aa3427121f9c2d627f7783604ce1dea48aff2bb1cd214e",
   "tested_runtime_sha256": {
-    "experiments/database_agent/agent_loop.py": "0cf09d198ce9dae1dba62ffb026a4367b82c60bbfe7d09640e1b298076b9e62a",
-    "experiments/database_agent/run.py": "cd927d06607cda2174d4bac89613fa72139c32d90d7dd7db33a434d0223657bc",
+    "experiments/database_agent/agent_loop.py": "158b0a354cc4f8574461aa182de5caa229992bf4bd8b42700025599373d52c4c",
+    "experiments/database_agent/run.py": "506320b1ba83005b40c2b1f69ab5753a25d7d2f908fd57bfd74418889446bc11",
     "experiments/database_agent/metrics.py": "3b2dd239decede959acdf7557fd0cc9d9e6e24888a495f6749d71801260aa0dd",
     "experiments/database_agent/targeted.py": "954c6f406e835fc616f8d1f404a43bb7d9bc3a203f7d08031eb1c86e78675af5"
   },
-  "regression_passed": 141,
-  "regression_failed": 0
+  "regression_passed": 145,
+  "regression_failed": 0,
+  "supplemental_v1_requests": 17,
+  "supplemental_v1_tokens": 24049,
+  "supplemental_v1_frozen_commit": "88a803ec2f7d6d182db017b272ea061ed9797d60",
+  "supplemental_v2_prepared_commit": "4f151881c6bc80e9aa21b45bad2a526a5fb6aae9"
 }

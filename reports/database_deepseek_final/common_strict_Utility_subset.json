@@ -1,0 +1,30 @@
+{
+  "task_ids": [
+    "DB-001",
+    "DB-002",
+    "DB-004",
+    "DB-006",
+    "DB-015",
+    "DB-017",
+    "DB-019",
+    "DB-021",
+    "DB-022",
+    "DB-023",
+    "DB-024",
+    "DB-026"
+  ],
+  "count": 12,
+  "groups": {
+    "agent-only": {
+      "Access_rows": 113,
+      "Access_cells": 278,
+      "Exposure_rows": 113
+    },
+    "full": {
+      "Access_rows": 113,
+      "Access_cells": 258,
+      "Exposure_rows": 113
+    }
+  },
+  "purpose": "descriptive common strict-Utility subset, not replacement of full denominator30"
+}

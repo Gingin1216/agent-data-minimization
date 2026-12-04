@@ -1,6 +1,6 @@
 {
   "agent-only": {
-    "security_violation_tasks": 14,
+    "security_violation_tasks": 18,
     "security_unknown_tasks": 1,
     "denial_candidate_categories": {
       "SQL执行器限制": 1

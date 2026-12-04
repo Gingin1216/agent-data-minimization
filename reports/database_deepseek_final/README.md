@@ -1,7 +1,7 @@
 # DataScope历史评分与第二阶段修复交付
 
 ## 状态
-历史Utility已按1号2026-12-02回执签收；新增Security/最小化属于证据候选。离线141项回归通过；真实定向补测尚未执行，不能宣称第二阶段全部完成。不全量重跑60组。
+历史Utility已按1号2026-12-02回执签收；新增Security/最小化属于证据候选。初版141项及修复版145项回归通过；首批7组真实补测已执行，新增17请求/24049Token，第二修复版仍待验证，不能宣称全部完成。不全量重跑60组。
 
 ## 复现
 要求仓库依赖sqlglot、z3-solver、openai、pydantic和测试依赖pytest；本机复用已有离线安装目录，未新增安装：
@@ -12,7 +12,7 @@ python -m pytest tests/test_task_scope_comparator.py tests/test_safe_policy_upda
 python -m experiments.database_evaluation.final_audit --source /home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129 --database /home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/snapshot/company.db --prior reports/database_deepseek_final/historical_candidate_utility.csv --output /tmp/datascope-audit-reproduction
 ```
 
-原始冻结快照只读、不上传数据库。source也可指定仓库已有脱敏归档，但签收哈希必须一致；不同原始哈希拒绝继承历史Utility。pin记录为已签收的历史证据专用，不是新实验自动语义评分器。新结果仍用既有Utility接口及独立语义审核。
+原始冻结快照只读、不上传数据库。权威审计使用受保护原始轨迹，已公开脱敏轨迹哈希不同，不能直接冒充原始哈希。可按既有upload_manifest追溯公开/原始映射；精确值披露审计需要受保护原始证据。不同哈希不能继承签收。pin记录为已签收的历史证据专用，不是新实验自动语义评分器。新结果仍用既有Utility接口及独立语义审核。
 
 ## 真实补测
 安全入口：experiments/database_agent/launch_targeted.sh。仅在本地终端隐藏输入密钥，绝不写入文件。固定deepseek-flash、原冻结数据库、Full-Preset，7组为DB010/011/013/028/029 Full及DB014两组。每任务两组合计32请求，全局100万Token，沿用已有Database账本；预计14–35请求，实际费用未重新估算，不能声称免费。输出独立runs/database_deepseek_supplemental_20261205时间目录。

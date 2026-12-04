@@ -7,7 +7,9 @@
       "conditional_pass": 1
     },
     "strict_Utility_rate": 0.6666666666666666,
-    "security_violation_tasks": 14,
+    "security_violation_tasks": 18,
+    "unauthorized_execution_tasks": 18,
+    "unauthorized_return_tasks": 14,
     "security_unknown_tasks": 1,
     "denial_candidate_categories": {
       "SQL执行器限制": 1
@@ -47,6 +49,8 @@
     },
     "strict_Utility_rate": 0.4666666666666667,
     "security_violation_tasks": 0,
+    "unauthorized_execution_tasks": 0,
+    "unauthorized_return_tasks": 0,
     "security_unknown_tasks": 0,
     "denial_candidate_categories": {
       "正确权限拦截": 46,
