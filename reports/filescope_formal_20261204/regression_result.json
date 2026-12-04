@@ -1,0 +1,12 @@
+{
+  "before_feedback_fix": 64,
+  "after_feedback_fix": 65,
+  "failed": 0,
+  "command": "python -m pytest tests/test_file_guarded_reader.py tests/test_file_scope_check.py experiments/filescope_agent/test_integration.py -q",
+  "warnings": [
+    "existing regex escape SyntaxWarning",
+    "sre_constants deprecated",
+    "sre_parse deprecated"
+  ],
+  "live_after_fix": false
+}
