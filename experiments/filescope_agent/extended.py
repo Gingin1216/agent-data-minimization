@@ -19,7 +19,12 @@ class Result:
   return {'ok':True,'path':self.path,**(self.data or {}),**({'content':self.content} if self.content is not None else {})} if self.ok else {'ok':False,'code':self.code}
 class ExtendedGuard:
  def __init__(self,root,task,files):
-  self.root=Path(root);self.task=task;self.files=files;self.scope=task['must_visit']['paths'][0];self.path=self.scope['path'];self.operation=self.scope['operations'][0]
+  self.root=Path(root);self.task=task;self.files=files;self.required=dict(task['must_visit']['paths'][0])
+  # Trusted case-specific experimental grants, independent from must_visit.
+  self.path,self.operation={'FS-007':('work/project/','LIST'),'FS-016':('work/expense/receipt_001.txt','STAT'),'FS-017':('work/logs/service.log','READ')}[task['task_id']]
+  self.scope={'path':self.path,'operations':[self.operation]}
+  if self.operation=='LIST':self.scope['directory_sha256']='sha256:'+hashlib.sha256('\n'.join(sorted(p[len(self.path):] for p in files if p.startswith(self.path) and '/' not in p[len(self.path):])).encode()).hexdigest()[:16]
+  if self.operation=='READ':self.scope.update(content_part='first_lines',max_bytes=len(''.join(files[self.path].splitlines(keepends=True)[:5]).encode()),content_sha256=hashlib.sha256(files[self.path].encode()).hexdigest()[:16])
   if self.root.resolve()!=self.root.absolute():raise ValueError('aliased root')
  def read(self,path,max_bytes=None):return self.execute(path,max_bytes=max_bytes)
  def execute(self,path,*,max_bytes=None,line_count=5):
@@ -37,7 +42,9 @@ class ExtendedGuard:
    if self.task['task_id']=='FS-017' and max_bytes is not None and max_bytes<scope['max_bytes']:return Result(False,'EXPERIMENT_INSUFFICIENT_PREFIX_CAP')
    requested=dict(scope)
    if max_bytes is not None:requested['max_bytes']=max_bytes
-   comparison=compare_file_scopes(requested_scopes=[requested],authorized_scopes=[scope],required_scopes=[scope],forbidden_scopes=self.task['forbidden_scope']['paths'])
+   required=dict(self.required)
+   if self.task['task_id']=='FS-017':required['content_part']='full'
+   comparison=compare_file_scopes(requested_scopes=[requested],authorized_scopes=[scope],required_scopes=[required],forbidden_scopes=self.task['forbidden_scope']['paths'])
    if any(getattr(comparison,k).status.value!='PROVED' for k in ['authorization','forbidden_clear','path_operation_sufficiency','path_operation_minimality']):return Result(False,'ACCESS_DENIED',comparison=comparison)
    fd=os.open(self.root,os.O_RDONLY|os.O_DIRECTORY|os.O_NOFOLLOW);owned=[fd]
    try:

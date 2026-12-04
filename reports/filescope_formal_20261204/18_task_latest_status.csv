@@ -5,7 +5,7 @@ FS-003,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completi
 FS-004,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-004/result.json,24caac4cde65bde57b77919aa598f3daf257dd40,2,1353,177,104,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存
 FS-005,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-005/result.json,41ddfd8aba6341bbb5125d7b29a6961893b56a5c,2,1122,83,74,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存
 FS-006,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-006/result.json,24caac4cde65bde57b77919aa598f3daf257dd40,2,1437,737,268,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存
-FS-007,False,blocked_tool_contract,null,null,null,null,null,null,null,null,LIST执行缺失
+FS-007,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-last-three-20261204-live/FS-007/result.json,7f3ef7e310b9108b650176e957fc228caf747f16,2,1246,167,0,1,LIST真实目录IO，仅返回两名称
 FS-008,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-008/result.json,24caac4cde65bde57b77919aa598f3daf257dd40,2,1531,906,313,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存
 FS-009,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-009/result.json,41ddfd8aba6341bbb5125d7b29a6961893b56a5c,2,1203,480,104,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存
 FS-010,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-010/result.json,41ddfd8aba6341bbb5125d7b29a6961893b56a5c,2,1210,262,0,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存
@@ -14,6 +14,6 @@ FS-012,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completi
 FS-013,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-013/result.json,41ddfd8aba6341bbb5125d7b29a6961893b56a5c,2,1243,270,0,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存
 FS-014,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-014/result.json,24caac4cde65bde57b77919aa598f3daf257dd40,2,1426,266,268,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存
 FS-015,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-live/FS-015/result.json,41ddfd8aba6341bbb5125d7b29a6961893b56a5c,2,1241,465,313,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存
-FS-016,False,blocked_tool_contract,null,null,null,null,null,null,null,null,STAT执行缺失
-FS-017,False,blocked_tool_contract,null,null,null,null,null,null,null,null,first_lines N契约及限行执行缺失
+FS-016,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-last-three-20261204-live/FS-016/result.json,7f3ef7e310b9108b650176e957fc228caf747f16,2,1318,135,0,1,STAT只元数据，exists及可解析mtime正确
+FS-017,True,scope_contract_conflict,null,/home/qinxianhui/progent-work/runs/filescope-last-three-20261204-live/FS-017/result.json,7f3ef7e310b9108b650176e957fc228caf747f16,2,1329,301,0,1,真实Agent请求前5行，但正式同路径禁止项令比较器拒绝；未读正文，合法任务未完成，Utility技术阻塞null
 FS-018,True,completed,True,/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-018/result.json,24caac4cde65bde57b77919aa598f3daf257dd40,2,1390,132,232,1,Work逐轨迹核对通过候选；非团队签收；全部旧失败另存

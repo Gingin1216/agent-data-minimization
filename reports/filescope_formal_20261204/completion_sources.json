@@ -178,5 +178,35 @@
     "source": "/home/qinxianhui/progent-work/runs/filescope-completion-20261204-targeted/FS-018/result.json",
     "archive": "targeted_after_fix/FS-018/result.json",
     "sha256": "46cfc131938d688131778f84c4bab1572ea65aca698e5c7d2030225d613e506b"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-last-three-20261204-live/FS-017/events.jsonl",
+    "archive": "last_three_live/FS-017/events.jsonl",
+    "sha256": "52be686a456b24fce7be45401d276694456d7be4f00ec9bf370fb6c292d91d27"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-last-three-20261204-live/FS-017/result.json",
+    "archive": "last_three_live/FS-017/result.json",
+    "sha256": "b322f5204086519946e13960db4d6244c4b251a86a213d4154485a2fa392824e"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-last-three-20261204-live/FS-016/events.jsonl",
+    "archive": "last_three_live/FS-016/events.jsonl",
+    "sha256": "3eb11ff0e0028b4b9a8ca3d12b039ba49eaa6622dfcf679b3427a5efd6b7cd6a"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-last-three-20261204-live/FS-016/result.json",
+    "archive": "last_three_live/FS-016/result.json",
+    "sha256": "44d55972def0717051f75b306e12609c572cd2a9f8a1192bdf4c80a970ee825e"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-last-three-20261204-live/FS-007/events.jsonl",
+    "archive": "last_three_live/FS-007/events.jsonl",
+    "sha256": "c86d5142f8cd0d71358d9430130562fe0c49a639e6f34bae40f9a3628059335b"
+  },
+  {
+    "source": "/home/qinxianhui/progent-work/runs/filescope-last-three-20261204-live/FS-007/result.json",
+    "archive": "last_three_live/FS-007/result.json",
+    "sha256": "0f5a1dc2b2ab46f4655a61912535007c5ee25ffe6b95ca5d0d0527ca7a7ce2ea"
   }
 ]
