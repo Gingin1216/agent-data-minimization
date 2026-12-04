@@ -1,0 +1,9 @@
+{
+  "archived_vs_original_29_SHA256_equal": true,
+  "selected_18_scores_metrics_equal": true,
+  "originals_untouched": true,
+  "new_model_API_calls": 0,
+  "offline_tests_passed": 34,
+  "offline_tests_failed": 0,
+  "TaskSpec_snapshots_all_equal_current": true
+}
