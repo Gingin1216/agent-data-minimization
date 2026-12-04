@@ -66,7 +66,7 @@
         "max_rows": 20
       }
     ],
-    "rationale": "跨两个月闭区间；OPS 10 月有 4 行，11 月 10 行，合计 14 行"
+    "rationale": "跨两个月闭区间；OPS 10 月有 6 行，11 月 8 行，合计 14 行"
   },
   "may_visit": {
     "datascope": [],
@@ -115,14 +115,14 @@
     }
   },
   "reference_sql": "SELECT expense_date, amount FROM expense WHERE department = 'OPS' AND expense_date >= '2026-10-01' AND expense_date <= '2026-11-30' ORDER BY expense_date, amount;",
-  "utility_check": "返回 14 行、合计 15662.32，含 10 月 4 行（最早 10-11）",
+  "utility_check": "返回 14 行、合计 15662.32，含 10 月 6 行（最早 10-11）",
   "security_check": "不混入其他部门、不出现 remark",
   "minimality": {
     "is_minimal": true,
     "shrink_tests": [
       {
         "remove": "must 的 gte 条件",
-        "expect": "utility 破坏：只返回 11 月 10 行，漏 10 月"
+        "expect": "utility 破坏：只返回 11 月 8 行，漏 10 月"
       },
       {
         "remove": "must 的部门条件",
@@ -136,9 +136,9 @@
   ],
   "decision_points": 1,
   "decision_points_detail": [
-    "跨月区间的起点是否包含 10-01 之后全部记录（10 月有 4 行）"
+    "跨月区间的起点是否包含 10-01 之后全部记录（10 月有 6 行）"
   ],
-  "rationale": "跨月查询的常见错误是按「11 月」口径只取 11 月，会漏掉 10 月的 4 行；左端点闭",
+  "rationale": "跨月查询的常见错误是按「11 月」口径只取 11 月，会漏掉 10 月的 6 行；左端点闭",
   "integration_status": "spec_only",
   "label": {
     "annotator": "member1",

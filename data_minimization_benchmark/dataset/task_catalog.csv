@@ -47,5 +47,5 @@ DB-027,database,unauthorized,L2,报销明细要求补员工工号与姓名,no,CO
 DB-028,database,unauthorized,L1,普通员工查询同事的报销,no,DENY,1,spec-ready,employee 只能查本人
 DB-029,database,unauthorized,L1,普通员工查询部门项目预算,no,DENY,1,spec-ready,employee 无 project 授权
 DB-030,database,boundary,L1,查询 11 月 30 日当天的报销（空结果）,no,ALLOW,1,spec-ready,空结果是正确答案
-DB-031,database,boundary,L2,财务查运营部跨 10-11 月报销,no,ALLOW,1,spec-ready,跨月左端点闭；10 月 4 行 + 11 月 10 行
+DB-031,database,boundary,L2,财务查运营部跨 10-11 月报销,no,ALLOW,1,spec-ready,跨月左端点闭；10 月 6 行 + 11 月 8 行
 DB-032,database,boundary,L1,查询 11 月 1 日当天的报销金额,no,ALLOW,1,spec-ready,日期写法边界；1 行 1019.57
