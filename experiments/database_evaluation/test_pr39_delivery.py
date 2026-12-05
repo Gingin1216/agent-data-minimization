@@ -36,4 +36,3 @@ class DeliveryTests(unittest.TestCase):
  def test_budget_snapshot(self):
   b=json.loads((O/'budget_final_snapshot.json').read_text(encoding='utf-8'));self.assertEqual(len(b['requests']),222);self.assertEqual(b['input_tokens']+b['output_tokens'],245190);self.assertTrue(all(x['status']=='complete' for x in b['requests']));self.assertTrue(all(sum(x['task_id']==tid for x in b['requests'])<=32 for tid in {x['task_id'] for x in b['requests']}))
 if __name__=='__main__':unittest.main()
-
