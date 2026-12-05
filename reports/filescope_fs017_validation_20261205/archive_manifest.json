@@ -1,0 +1,23 @@
+[
+  {
+    "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\filescope-fs017-followup-20261205\\FS-017\\result.json",
+    "archive": "reports/filescope_fs017_validation_20261205/FS-017/result.json",
+    "source_sha256": "a5372fcbaf0d612acc17ded4dc12abe3bc539aaa38a7a6147d4f8317acb44368",
+    "archive_sha256": "a5372fcbaf0d612acc17ded4dc12abe3bc539aaa38a7a6147d4f8317acb44368",
+    "redaction": "none required: synthetic file data; no credential pattern found"
+  },
+  {
+    "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\filescope-fs017-followup-20261205\\FS-017\\events.jsonl",
+    "archive": "reports/filescope_fs017_validation_20261205/FS-017/events.jsonl",
+    "source_sha256": "d6c22912413389d3a0e2b8dd65bd7c13a9f995a408dbd260d8add6fb92e1c31a",
+    "archive_sha256": "d6c22912413389d3a0e2b8dd65bd7c13a9f995a408dbd260d8add6fb92e1c31a",
+    "redaction": "none required: synthetic file data; no credential pattern found"
+  },
+  {
+    "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\filescope-fs017-followup-20261205\\prefix_io_audit.json",
+    "archive": "reports/filescope_fs017_validation_20261205/prefix_io_audit.json",
+    "source_sha256": "5922abae986680c7b96ee0377b830b4d9bcc9241ff27c9922c34d1e8fb3770e4",
+    "archive_sha256": "5922abae986680c7b96ee0377b830b4d9bcc9241ff27c9922c34d1e8fb3770e4",
+    "redaction": "none required: synthetic file data; no credential pattern found"
+  }
+]

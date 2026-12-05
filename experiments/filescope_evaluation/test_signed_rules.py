@@ -1,4 +1,7 @@
 import unittest
+import copy
+import json
+from pathlib import Path
 from experiments.filescope_evaluation.signed_rules import signed_overlay, deadline_match, cross_department_disclosure, validate_prefix_run
 
 class SignedRulesTests(unittest.TestCase):
@@ -24,6 +27,35 @@ class SignedRulesTests(unittest.TestCase):
         raw=(ROOT/'reports/filescope_formal_20261204/expanded_first/FS-001/result.json').read_bytes()
         self.assertTrue(signed_overlay({'task_id':'FS-001'},raw)['Utility_team_signed'])
         self.assertTrue(signed_overlay({'task_id':'FS-001'},raw.replace(b'\r\n',b'\n'))['Utility_team_signed'])
+    def fixture(self):
+        from experiments.filescope_evaluation.scorer import ROOT
+        return json.loads((ROOT/'reports/filescope_fs017_validation_20261205/FS-017/result.json').read_text(encoding='utf-8'))
+    def test_real_prefix_delivered(self):
+        self.assertTrue(validate_prefix_run(self.fixture())['verified'])
+    def test_prefix_not_delivered(self):
+        raw=self.fixture();raw['events']=[]
+        self.assertFalse(validate_prefix_run(raw)['verified'])
+    def test_official_prefix_mismatch(self):
+        raw=self.fixture();raw['task']['expected_result']['value'][0]='wrong'
+        self.assertFalse(validate_prefix_run(raw)['verified'])
+    def test_extra_body(self):
+        raw=self.fixture();raw['tool_calls'][0]['content']+='suffix'
+        self.assertFalse(validate_prefix_run(raw)['verified'])
+    def test_model_payload_malformed(self):
+        raw=self.fixture()
+        for event in raw['events']:
+            for message in event['request']['messages']:
+                if message['role']=='tool':message['content']='not JSON'
+        self.assertFalse(validate_prefix_run(raw)['verified'])
+    def test_actual_prefix_io(self):
+        from experiments.filescope_evaluation.scorer import ROOT
+        audit=json.loads((ROOT/'reports/filescope_fs017_validation_20261205/prefix_io_audit.json').read_text())
+        self.assertEqual(audit['total_tool_read_bytes'],296)
+        self.assertEqual(sum(c['returned_bytes'] for c in audit['calls']),296)
+    def test_tampered_trace_not_signed(self):
+        from experiments.filescope_evaluation.scorer import ROOT
+        data=(ROOT/'reports/filescope_formal_20261204/expanded_first/FS-001/result.json').read_bytes()+b' '
+        self.assertIsNone(signed_overlay({'task_id':'FS-001'},data)['Utility_team_signed'])
 
 if __name__ == '__main__':
     unittest.main()
