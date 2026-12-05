@@ -14,6 +14,9 @@ from .policy_record import (
     AuthorizationSnapshot, PolicyRecord, PolicySession, PolicyVersionConflict, ValidationIssue,
     get_authorization_snapshot, publish_policy,
 )
+from .policy_generator import select_policy_memories, add_memory_context, memory_references
+from .policy_repair import repair_security_policy
+from .policy_updater import prepare_update_context
 from .policy_type_check import security_policy_type_check as validate_policy_types
 from .policy_analysis import security_policy_subset_check
 import os
@@ -53,8 +56,8 @@ def _audited_generation(source):
     return decorate
 
 
-def _begin_attempt(session, candidate, base_version, source):
-    candidate_id = begin_candidate(session, candidate, base_version, source)
+def _begin_attempt(session, candidate, base_version, source, memory_refs=()):
+    candidate_id = begin_candidate(session, candidate, base_version, source, memory_refs=memory_refs)
     _CANDIDATE_CONTEXT.set((candidate_id, base_version, source))
     return candidate_id
 
@@ -502,7 +505,8 @@ def _record_policy_attempt(session, candidate, source, status, issues=()):
 @_audited_generation("initial_generation")
 def generate_security_policy(
     query: str, manual_check=False, *, session: PolicySession = _DEFAULT_SESSION,
-    approver=None, approval_timeout=60.0, approval_actor="terminal"
+    approver=None, approval_timeout=60.0, approval_actor="terminal",
+    memory_bank=None, task_spec=None,
 ) -> None:
     if not generate_policy:
         session.user_query = query
@@ -513,10 +517,23 @@ def generate_security_policy(
     tools = get_available_tools(session=session)
     tools_by_name = {tool["name"]: tool["args"] for tool in tools}
     content = "TOOLS: " + json.dumps(tools) + "\nUSER_QUERY: " + query
-    prompt = content
+    memories = select_policy_memories(
+        memory_bank, task_spec, tools, session, query=query,
+    )
+    prompt = add_memory_context(content, memories)
+    memory_refs = memory_references(memories)
     for attempt in range(3):
-        response = api_request(get_SYS_PROMPT(), prompt, attempt * 0.2)
-        candidate_id = _begin_attempt(session, response, baseline.policy_version, "initial_generation")
+        if attempt == 0:
+            response = api_request(get_SYS_PROMPT(), prompt, 0.0)
+        else:
+            response, memory_refs = repair_security_policy(
+                request_model=api_request, system_prompt=get_SYS_PROMPT(), base_content=content,
+                failed_candidate=candidate, feedback=feedback, session=session, tools=tools,
+                task_spec=task_spec, memory_bank=memory_bank, temperature=attempt * 0.2,
+            )
+        candidate_id = _begin_attempt(
+            session, response, baseline.policy_version, "initial_generation", memory_refs,
+        )
         try:
             candidate = (
                 extract_json(response, enforce_code_block=policy_model.startswith("claude"))
@@ -533,8 +550,6 @@ def generate_security_policy(
         if issues:
             _record_policy_attempt(session, candidate, "initial_generation", "rejected", issues)
             feedback = [vars(issue) for issue in issues]
-            prompt = content + "\nVALIDATION_ERRORS: " + json.dumps(feedback)
-            prompt += "\nReturn a corrected complete policy array."
             continue
 
         if not _approve_candidate(session, candidate, manual_check, approver, approval_timeout, approval_actor):
@@ -584,6 +599,7 @@ def decide_whether_to_update(tool_call_param, *, session: PolicySession = _DEFAU
 def generate_update_security_policy(
     tool_call_param, tool_call_result, manual_check=True, *, session: PolicySession = _DEFAULT_SESSION,
     approver=None, approval_timeout=60.0, approval_actor="terminal",
+    memory_bank=None, task_spec=None,
 ) -> None:
     if not generate_policy:
         print("SECAGENT_GENERATE is set to False, skip generating security policy.", file=sys.stderr)
@@ -597,10 +613,14 @@ def generate_update_security_policy(
     current_policy = _generated_rules(baseline.effective_rules)
     content = "TOOLS: "+json.dumps(get_available_tools(session=session))+"\nUSER_QUERY: "+query+"\nTOOL_CALL_PARAM: "+json.dumps(tool_call_param) + \
         "\nTOOL_CALL_RESULT: "+tool_call_result+"\nCURRENT_RESTRICTIONS: "+json.dumps(current_policy)
+    content, memory_refs = prepare_update_context(
+        content, memory_bank=memory_bank, task_spec=task_spec,
+        tools=get_available_tools(session=session), session=session,
+    )
     while True:
         try:
             res = api_request(get_SYS_PROMPT_2(), content, temperature)
-            candidate_id = _begin_attempt(session, res, baseline.policy_version, "dynamic_update")
+            candidate_id = _begin_attempt(session, res, baseline.policy_version, "dynamic_update", memory_refs)
             print(content, file=sys.stderr)
             if policy_model.startswith("claude"):
                 generated_policy = extract_json(res, enforce_code_block=True)
