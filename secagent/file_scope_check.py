@@ -19,7 +19,7 @@ _READ_ONLY_OPERATIONS = frozenset({"READ", "LIST", "STAT"})
 _FORBIDDEN_OPERATIONS = _READ_ONLY_OPERATIONS | {"WRITE", "DELETE", "APPEND", "MOVE", "EXEC"}
 _DRAFT_FIELDS = frozenset({
     "path", "operations", "content_part", "max_bytes", "content_sha256", "recursive",
-    "reason", "directory_sha256", "directory_sha256_note",
+    "reason", "directory_sha256", "directory_sha256_note", "line_count",
 })
 
 
@@ -43,6 +43,8 @@ class FileScopeComparison:
 class _Entry:
     access: FileAccess
     recursive: bool
+    content_part: str | None = None
+    line_count: int | None = None
     max_bytes: int | None = None
     content_sha256: str | None = None
 
@@ -84,23 +86,29 @@ def _parse_item(item: object, *, forbidden: bool) -> list[_Entry]:
         raise _ScopeInputError("unsupported_file_resource", "READ requires a file and LIST requires a directory.")
 
     part = item.get("content_part")
+    line_count = item.get("line_count")
     cap = item.get("max_bytes")
     fingerprint = item.get("content_sha256")
-    if part == "first_lines":
-        raise _ScopeInputError("unsupported_partial_read", "The line count for first_lines is not defined.")
+    if part in ("first_lines", "after_lines"):
+        if "READ" not in operations or is_directory or type(line_count) is not int or line_count <= 0:
+            raise _ScopeInputError("invalid_read_line_count", "Line bounds require a file READ and a positive integer line count.")
+    elif "line_count" in item:
+        raise _ScopeInputError("invalid_read_line_count", "A line count requires a line-bounded READ.")
     if "READ" not in operations:
         if part not in (None, "none") or cap is not None or fingerprint is not None:
             raise _ScopeInputError("invalid_file_scope", "Read bounds apply only to READ.")
     elif forbidden:
-        if part not in (None, "full") or cap is not None or fingerprint is not None:
-            raise _ScopeInputError("unsupported_forbidden_read", "Content-specific forbidden selectors are unresolved.")
-    elif (part != "full" or type(cap) is not int or cap <= 0 or not isinstance(fingerprint, str)
+        if part not in (None, "full", "after_lines") or cap is not None or fingerprint is not None:
+            raise _ScopeInputError("unsupported_forbidden_read", "A READ prohibition must cover the whole path or the lines after a prefix.")
+    elif (part not in ("full", "first_lines") or type(cap) is not int or cap <= 0 or not isinstance(fingerprint, str)
           or re.fullmatch(r"[0-9a-fA-F]{16}", fingerprint) is None):
-        raise _ScopeInputError("invalid_read_scope", "Full READ requires a positive byte cap and a 16-digit hex fingerprint.")
+        raise _ScopeInputError("invalid_read_scope", "READ requires a content part, a positive byte cap and a 16-digit hex source fingerprint.")
 
-    return [_Entry(FileAccess(path, op), recursive, cap if op == "READ" else None,
-                   fingerprint.lower() if op == "READ" and fingerprint else None)
-            for op in operations]
+    return [
+        _Entry(FileAccess(path, op), recursive, part, line_count, cap, fingerprint.lower() if fingerprint else None)
+        if op == "READ" else _Entry(FileAccess(path, op), recursive)
+        for op in operations
+    ]
 
 
 def _parse_collection(value: object, name: str) -> tuple[list[_Entry], ScopeCheckResult | None]:
@@ -126,8 +134,16 @@ def _check_authorization(requested: list[_Entry], authorized: list[_Entry]) -> S
         elif entry.access.operation != "READ":
             continue
         else:
-            # A single grant must cover both the byte cap and the declared version.
-            within_limit = [grant for grant in candidates if entry.max_bytes <= grant.max_bytes]
+            covering_part = [
+                grant for grant in candidates
+                if grant.content_part == "full"
+                or (entry.content_part == "first_lines" and entry.line_count <= grant.line_count)
+            ]
+            if not covering_part:
+                return ScopeCheckResult(ScopeCheckStatus.VIOLATED, "file_line_scope_exceeded",
+                                        "No grant covers the requested lines or full read.", path=entry.access.path)
+            # A single grant must cover the line bound, byte cap and declared version.
+            within_limit = [grant for grant in covering_part if entry.max_bytes <= grant.max_bytes]
             if any(grant.content_sha256 == entry.content_sha256 for grant in within_limit):
                 continue
             if within_limit:
@@ -152,6 +168,9 @@ def _check_forbidden(requested: list[_Entry], forbidden: list[_Entry]) -> ScopeC
                 continue
             descendant = selector.endswith("/") and path != selector and path.startswith(selector)
             if path == selector or (rule.recursive and descendant):
+                if (rule.content_part == "after_lines" and entry.content_part == "first_lines"
+                        and entry.line_count <= rule.line_count):
+                    continue
                 return ScopeCheckResult(ScopeCheckStatus.VIOLATED, "forbidden_file_access",
                                         f"{operation} matches an explicit forbidden entry.", path=path)
             if descendant and operation == "READ":
@@ -173,6 +192,11 @@ def compare_file_scopes(
     completion. Extra accesses are relative to the required list, including
     optional TaskSpec accesses if requested. Empty requirements are ambiguous.
     Authorization and explicit prohibitions remain independent decisions.
+
+    READ with first_lines and line_count=N means the prefix from line 1
+    through N. A same-file after_lines prohibition at N forbids any longer
+    prefix and any full read, even one declared with a small byte cap.
+    An unqualified or full prohibition still forbids every READ of its path.
     """
     requested, request_error = _parse_collection(requested_scopes, "requested_scopes")
     if request_error:
