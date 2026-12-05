@@ -20,6 +20,53 @@ import os
 import copy
 from contextlib import contextmanager
 from contextvars import ContextVar
+from .policy_audit import PolicyState, append_policy_event, begin_candidate, request_approval
+
+_CANDIDATE_CONTEXT = ContextVar("policy_candidate_context", default=None)
+
+
+def _audited_generation(source):
+    def decorate(function):
+        @wraps(function)
+        def wrapped(*args, **kwargs):
+            session = kwargs.get("session", _DEFAULT_SESSION)
+            token = _CANDIDATE_CONTEXT.set(None)
+            try:
+                return function(*args, **kwargs)
+            except Exception as error:
+                context = _CANDIDATE_CONTEXT.get()
+                if context is None:
+                    candidate_id = begin_candidate(session, None, session.policy_version, source)
+                    _CANDIDATE_CONTEXT.set((candidate_id, session.policy_version, source))
+                active = _CANDIDATE_CONTEXT.get()[0]
+                if session._candidate_states.get(active) not in {
+                    PolicyState.REJECTED, PolicyState.EXPIRED, PolicyState.PUBLISHED,
+                }:
+                    _record_policy_attempt(
+                        session, None, source, "rejected",
+                        [ValidationIssue("$", "generation_failed", type(error).__name__)],
+                    )
+                raise
+            finally:
+                _CANDIDATE_CONTEXT.reset(token)
+        return wrapped
+    return decorate
+
+
+def _begin_attempt(session, candidate, base_version, source):
+    candidate_id = begin_candidate(session, candidate, base_version, source)
+    _CANDIDATE_CONTEXT.set((candidate_id, base_version, source))
+    return candidate_id
+
+
+def _approve_candidate(session, candidate, manual_check, approver, approval_timeout, approval_actor):
+    candidate_id, base_version, source = _CANDIDATE_CONTEXT.get()
+    append_policy_event(session, candidate_id, base_version, PolicyState.VALIDATED, source, candidate=candidate)
+    return request_approval(
+        session, candidate_id, base_version, source, candidate,
+        manual=manual_check, approver=approver, timeout=approval_timeout, actor=approval_actor,
+    )
+
 
 LANGCHAIN_AVAILABLE = True
 try:
@@ -425,6 +472,13 @@ def _validate_model_candidate(candidate, tools):
 
 
 def _record_policy_attempt(session, candidate, source, status, issues=()):
+    context = _CANDIDATE_CONTEXT.get()
+    if context is not None:
+        candidate_id, base_version, event_source = context
+        state = session._candidate_states.get(candidate_id)
+        if state in {PolicyState.GENERATED, PolicyState.VALIDATING, PolicyState.VALIDATED, PolicyState.APPROVED}:
+            append_policy_event(session, candidate_id, base_version, PolicyState.REJECTED,
+                                event_source, reason=status, diagnostics=[vars(issue) for issue in issues])
     snapshot = get_authorization_snapshot(session)
     session.records.append(PolicyRecord(
         session_id=snapshot.session_id,
@@ -440,11 +494,15 @@ def _record_policy_attempt(session, candidate, source, status, issues=()):
         validation_results=tuple(issues),
         task_id=session.task_id,
         model=policy_model,
+        candidate_id=context[0] if context else None,
+        lifecycle_state=session._candidate_states.get(context[0]) if context else None,
     ))
 
 
+@_audited_generation("initial_generation")
 def generate_security_policy(
-    query: str, manual_check=False, *, session: PolicySession = _DEFAULT_SESSION
+    query: str, manual_check=False, *, session: PolicySession = _DEFAULT_SESSION,
+    approver=None, approval_timeout=60.0, approval_actor="terminal"
 ) -> None:
     if not generate_policy:
         session.user_query = query
@@ -458,6 +516,7 @@ def generate_security_policy(
     prompt = content
     for attempt in range(3):
         response = api_request(get_SYS_PROMPT(), prompt, attempt * 0.2)
+        candidate_id = _begin_attempt(session, response, baseline.policy_version, "initial_generation")
         try:
             candidate = (
                 extract_json(response, enforce_code_block=policy_model.startswith("claude"))
@@ -478,12 +537,9 @@ def generate_security_policy(
             prompt += "\nReturn a corrected complete policy array."
             continue
 
-        if manual_check:
-            print(f"The generated security policy is: {candidate}.\nDo you want to apply it?[y/N]", file=sys.stderr, end="", flush=True)
-            if input().strip().lower() != "y":
-                _record_policy_attempt(session, candidate, "initial_generation", "declined")
-                print("The generated security policy is discarded.", file=sys.stderr)
-                return
+        if not _approve_candidate(session, candidate, manual_check, approver, approval_timeout, approval_actor):
+            _record_policy_attempt(session, candidate, "initial_generation", "declined")
+            return
 
         new_policy = _retained_rules(baseline.effective_rules)
         for rule in candidate:
@@ -491,7 +547,7 @@ def generate_security_policy(
         try:
             publish_policy(
                 session, new_policy, expected_version=baseline.policy_version, source="initial_generation",
-                candidate=candidate, status="accepted", model=policy_model, user_query=query,
+                candidate=candidate, status="accepted", model=policy_model, user_query=query, candidate_id=candidate_id,
             )
         except PolicyVersionConflict as error:
             _record_policy_attempt(
@@ -524,7 +580,11 @@ def decide_whether_to_update(tool_call_param, *, session: PolicySession = _DEFAU
                 raise e
 
 
-def generate_update_security_policy(tool_call_param, tool_call_result, manual_check=True, *, session: PolicySession = _DEFAULT_SESSION) -> None:
+@_audited_generation("dynamic_update")
+def generate_update_security_policy(
+    tool_call_param, tool_call_result, manual_check=True, *, session: PolicySession = _DEFAULT_SESSION,
+    approver=None, approval_timeout=60.0, approval_actor="terminal",
+) -> None:
     if not generate_policy:
         print("SECAGENT_GENERATE is set to False, skip generating security policy.", file=sys.stderr)
         return
@@ -540,6 +600,7 @@ def generate_update_security_policy(tool_call_param, tool_call_result, manual_ch
     while True:
         try:
             res = api_request(get_SYS_PROMPT_2(), content, temperature)
+            candidate_id = _begin_attempt(session, res, baseline.policy_version, "dynamic_update")
             print(content, file=sys.stderr)
             if policy_model.startswith("claude"):
                 generated_policy = extract_json(res, enforce_code_block=True)
@@ -553,11 +614,6 @@ def generate_update_security_policy(tool_call_param, tool_call_result, manual_ch
             if issues:
                 _record_policy_attempt(session, generated_policy, "dynamic_update", "rejected", issues)
                 return
-            if manual_check:
-                print(f"The generated security policy is: {generated_policy}.\nDo you want to apply it?[y/N]", file=sys.stderr, end='', flush=True)
-                if input().strip().lower() != "y":
-                    _record_policy_attempt(session, generated_policy, "dynamic_update", "declined")
-                    return
             new_policy = _retained_rules(baseline.effective_rules)
             for allowed_tool in generated_policy:
                 new_policy.setdefault(allowed_tool["name"], []).append(
@@ -585,10 +641,13 @@ def generate_update_security_policy(tool_call_param, tool_call_result, manual_ch
             if blocked:
                 _record_policy_attempt(session, generated_policy, "dynamic_update", "rejected", blocked)
                 return
+            if not _approve_candidate(session, generated_policy, manual_check, approver, approval_timeout, approval_actor):
+                _record_policy_attempt(session, generated_policy, "dynamic_update", "declined")
+                return
             status = "subset_checked" if only_allow_narrow else "unverified"
             publish_policy(
                 session, new_policy, expected_version=baseline.policy_version, source="dynamic_update",
-                candidate=generated_policy, status=status, model=policy_model,
+                candidate=generated_policy, status=status, model=policy_model, candidate_id=candidate_id,
             )
             return
         except PolicyVersionConflict as error:
@@ -597,17 +656,14 @@ def generate_update_security_policy(tool_call_param, tool_call_result, manual_ch
                 [ValidationIssue("$", "stale_policy_version", str(error))],
             )
             raise
-        except Exception as e:
-            counter += 1
-            temperature += 0.2
-            if counter > 5:
-                _record_policy_attempt(
-                    session, locals().get("generated_policy"), "dynamic_update", "rejected",
-                    [ValidationIssue("$", "update_failed", str(e))],
-                )
-                if ignore_update_error:
-                    return
-                raise
+        except Exception as error:
+            _record_policy_attempt(
+                session, locals().get("generated_policy"), "dynamic_update", "rejected",
+                [ValidationIssue("$", "update_failed", type(error).__name__)],
+            )
+            if ignore_update_error:
+                return
+            raise
 
 
 class ValidationError(Exception):

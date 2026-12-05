@@ -165,3 +165,23 @@ Windows 沙箱内 asyncio 在 socketpair 初始化时阻塞，获准在沙箱外
 ```
 
 运行前在同一终端配置服务商凭据、兼容接口地址和 SECAGENT_POLICY_MODEL=deepseek-chat。日志不保存凭据；当前报告没有记录接口地址。提交号来自用户运行参数，本轮未用 Git 核验工作区。验证范围为真实模型策略生命周期与本地合成只读操作，严格最小性仍标为 unverified，未进行数据库或框架的真实模型端到端验证。步骤 6 的合成只读任务验收完成。
+
+## 2026-12-05 第一阶段：生命周期、审计与异常处理
+
+| 步骤 | 改动及原因 |
+| --- | --- |
+| 7 生命周期 | PolicyState 和追加式 PolicyEvent 覆盖 generated、validating、validated、pending_approval、approved、published、rejected、expired、superseded、discarded。候选独立编号，失败不增加生效版本。PolicyRecord 增加关联字段并保留兼容状态 |
+| 8 审计 | 事件包含 UTC 时间、候选、版本、来源、验证诊断和审批结果。发布事件保存规则及三类范围的前后完整值，可由 JSONL 还原变更 |
+| 9 异常 | 统一记录模型/验证器异常，人工审批默认 60 秒截止。发布检查批准候选与内容一致、基准版本一致。失败保留生效快照；审批迟到和并发旧版本不发布 |
+| 10 回归 | 增加 17 项测试，覆盖异常输出、模型/类型/SMT验证器不可用、批准与拒绝、EOF、超时、并发、审批期间版本改变、票据篡改、会话隔离与审计重建 |
+
+运行命令：
+```powershell
+.member5-venv/Scripts/python.exe -m pytest -q -p no:cacheprovider tests --tb=short -rs
+```
+
+最终结果：**469 passed, 1 skipped, 21 warnings in 8.93s**。跳过原因是 `tests/test_file_guarded_reader.py:197: symlinks unavailable`。原有核心专项 39 项通过；新增生命周期测试共 17 项均通过。框架合成和 SQLite 相关回归包含在最终全套结果内。本轮未调用真实模型 API。
+
+最初尝试在沙箱内运行回归出现 pytest 临时目录权限错误，后获准在沙箱外重跑。没有将这次环境失败归为代码缺陷，也没有把混有环境错误的输出当作可靠改动前基线。新增测试之前的一次完整回归为452通过、1跳过，最终增加17通过。
+
+接口说明及审批/导出示例已同步到 `团队接口与同步.md`。审计默认驻留会话内存，由宿主显式导出JSONL，未提供进程崩溃恢复。审批身份来自可信宿主声明；超时会使候选失效，但不能强制取消宿主回调线程。本轮未执行Git操作或更改正式实验成绩。

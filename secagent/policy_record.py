@@ -7,6 +7,7 @@ from typing import Any, Dict, Iterable, List, Mapping, Optional, Tuple
 from uuid import uuid4
 
 from .datascope_v1 import DataScope
+from .policy_audit import PolicyState, append_policy_event, begin_candidate
 
 
 @dataclass(frozen=True)
@@ -32,6 +33,8 @@ class PolicyRecord:
     forbidden_data_scopes: Tuple[DataScope, ...] = ()
     required_data_scopes: Tuple[DataScope, ...] = ()
     forbidden_data_scopes_initialized: bool = False
+    candidate_id: Optional[str] = None
+    lifecycle_state: Optional[PolicyState] = None
 
     def to_dict(self) -> dict:
         """Return a JSON-ready record, describing legacy Python predicates by name."""
@@ -77,6 +80,9 @@ class PolicySession:
     remaining_tool_calls: List[Dict[str, Any]] = field(default_factory=list)
     records: List[PolicyRecord] = field(default_factory=list)
     decision_traces: List[Any] = field(default_factory=list)
+    policy_events: List[Any] = field(default_factory=list)
+    _candidate_states: Dict[str, PolicyState] = field(default_factory=dict, init=False, repr=False)
+    _active_candidate_id: Optional[str] = field(default=None, init=False, repr=False)
     _snapshot: Optional[AuthorizationSnapshot] = field(default=None, init=False, repr=False)
     _lock: Any = field(default_factory=RLock, init=False, repr=False, compare=False)
 
@@ -145,6 +151,7 @@ def publish_policy(
     model: Optional[str] = None,
     user_query: Optional[str] = None,
     clear_query: bool = False,
+    candidate_id: Optional[str] = None,
 ) -> None:
     """Publish one version of tool rules and trusted scopes."""
     prepared = deepcopy(rules)
@@ -155,6 +162,29 @@ def publish_policy(
         previous = get_authorization_snapshot(session)
         if expected_version is not None and previous.policy_version != expected_version:
             raise PolicyVersionConflict("Policy changed while preparing the candidate.")
+        if candidate is not None and candidate_id is None:
+            raise ValueError("Model candidates require a validated lifecycle ticket.")
+        if candidate_id is not None:
+            events = [event for event in session.policy_events if event.candidate_id == candidate_id]
+            if (session._candidate_states.get(candidate_id) != PolicyState.APPROVED
+                    or not events or events[0].base_version != previous.policy_version):
+                raise ValueError("Candidate validation/approval is missing or stale.")
+            validated = next((event for event in events if event.state == PolicyState.VALIDATED), None)
+            if validated is None or validated.details.get("candidate") != candidate:
+                raise ValueError("Published candidate differs from validated candidate.")
+            expected_rules = {
+                name: [rule for rule in rules if rule[0] < 100]
+                for name, rules in (previous.effective_rules or {}).items()
+                if any(rule[0] < 100 for rule in rules)
+            }
+            for rule in candidate:
+                expected_rules.setdefault(rule["name"], []).append((100, 0, rule["args"], 0))
+            expected_rules = {name: sorted(rules, key=lambda rule: (rule[0], -rule[1]))
+                              for name, rules in expected_rules.items()}
+            if prepared != expected_rules or any(value is not None for value in (
+                authorized_data_scopes, forbidden_data_scopes, required_data_scopes,
+            )):
+                raise ValueError("Model publication differs from validated tool rules or trusted scopes.")
         scopes = previous.authorized_data_scopes
         if authorized_data_scopes is not None:
             scopes = tuple(
@@ -174,6 +204,26 @@ def publish_policy(
             session.session_id, session.task_id, previous.policy_version + 1, prepared, scopes, forbidden, required,
             forbidden_data_scopes_initialized=initialized,
         )
+        before = {
+            "rules": previous.effective_rules,
+            "authorized": [scope.model_dump(mode="json") for scope in previous.authorized_data_scopes],
+            "forbidden": [scope.model_dump(mode="json") for scope in previous.forbidden_data_scopes],
+            "required": [scope.model_dump(mode="json") for scope in previous.required_data_scopes],
+            "forbidden_initialized": previous.forbidden_data_scopes_initialized,
+        }
+        after = {
+            "rules": prepared,
+            "authorized": [scope.model_dump(mode="json") for scope in scopes],
+            "forbidden": [scope.model_dump(mode="json") for scope in forbidden],
+            "required": [scope.model_dump(mode="json") for scope in required],
+            "forbidden_initialized": initialized,
+        }
+        if candidate_id is None:
+            candidate_id = begin_candidate(session, prepared, previous.policy_version, source)
+            append_policy_event(session, candidate_id, previous.policy_version,
+                                PolicyState.VALIDATED, source, mode="trusted_host")
+            append_policy_event(session, candidate_id, previous.policy_version,
+                                PolicyState.APPROVED, source, mode="trusted_host")
         record = PolicyRecord(
             session_id=snapshot.session_id,
             task_id=snapshot.task_id,
@@ -187,8 +237,17 @@ def publish_policy(
             source=source,
             validation_status=status,
             model=model,
+            candidate_id=candidate_id, lifecycle_state=PolicyState.PUBLISHED,
         )
         if clear_query or user_query is not None:
             session.user_query = user_query
+        old_candidate = session._active_candidate_id
         session.records.append(record)
         session._snapshot = snapshot
+        append_policy_event(session, candidate_id, previous.policy_version,
+                            PolicyState.PUBLISHED, source, before=before, after=after)
+        if old_candidate is not None:
+            state = PolicyState.DISCARDED if prepared is None else PolicyState.SUPERSEDED
+            append_policy_event(session, old_candidate, previous.policy_version, state,
+                                source, replaced_by=candidate_id)
+        session._active_candidate_id = candidate_id

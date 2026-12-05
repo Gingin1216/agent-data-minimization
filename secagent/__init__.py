@@ -1,5 +1,7 @@
 """Progent security policy and DataScope verification APIs."""
 
+from .policy_audit import PolicyState, export_policy_audit
+
 from .datascope_check import (
     ScopeCheckResult,
     ScopeCheckStatus,
@@ -62,6 +64,8 @@ from .runtime_authorization import (
 from .task_scope_comparator import compare_task_scopes
 
 __all__ = [
+    "PolicyState",
+    "export_policy_audit",
     "compare_task_scopes",
     "TaskScopeComparison",
     "run_database_access_with_feedback",
