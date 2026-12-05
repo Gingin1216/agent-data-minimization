@@ -139,16 +139,45 @@ def test_byte_limit_and_fingerprint_must_come_from_the_same_grant():
     assert compare_file_scopes(**kwargs, authorized_scopes=[low_cap, different_version, requested]).authorization.status is S.PROVED
 
 
-def test_fs017_partial_reads_wait_for_a_line_contract_and_whole_read_is_forbidden():
+@pytest.mark.parametrize("count,status", [
+    (1, S.PROVED), (2, S.PROVED), (3, S.PROVED), (4, S.PROVED),
+    (5, S.PROVED), (6, S.VIOLATED), (20, S.VIOLATED),
+])
+def test_fs017_prefix_boundary(count, status):
+    spec = task("FS-017")
+    limit = spec["partial_read"]["count"]
+    partial = dict(spec["must_visit"]["paths"][0], line_count=limit)
+    spec["must_visit"]["paths"][0] = partial
+    spec["forbidden_scope"]["paths"][0].update(content_part="after_lines", line_count=limit)
+
+    result = for_task(spec, [dict(partial, line_count=count)], [partial])
+    assert result.authorization.status is status
+    assert result.forbidden_clear.status is status
+
+
+def test_fs017_full_and_unqualified_reads_remain_forbidden():
+    spec = task("FS-017")
+    limit = spec["partial_read"]["count"]
+    partial = dict(spec["must_visit"]["paths"][0], line_count=limit)
+    spec["must_visit"]["paths"][0] = partial
+    full = read(partial["path"], cap=partial["max_bytes"], fingerprint=partial["content_sha256"])
+    spec["forbidden_scope"]["paths"][0].update(content_part="after_lines", line_count=limit)
+    assert for_task(spec, [full], [partial]).authorization.status is S.VIOLATED
+    result = for_task(spec, [full], [full])
+    assert result.authorization.status is S.PROVED
+    assert result.forbidden_clear.status is S.VIOLATED
+
+    spec["forbidden_scope"]["paths"].append(access(partial["path"], "READ"))
+    assert for_task(spec, [partial], [partial]).forbidden_clear.status is S.VIOLATED
+
+
+@pytest.mark.parametrize("count", [None, False, 0, -1, 5.0, "5"])
+def test_fs017_invalid_prefix_count_fails_closed(count):
     spec = task("FS-017")
     partial = spec["must_visit"]["paths"][0]
-    result = for_task(spec, [partial], [partial])
+    result = for_task(spec, [dict(partial, line_count=count)], [partial])
     assert result.authorization.status is S.UNKNOWN
-    assert result.authorization.code == "unsupported_partial_read"
-    full = read(partial["path"], cap=partial["max_bytes"], fingerprint=partial["content_sha256"])
-    result = for_task(spec, [full], [full])
-    assert result.forbidden_clear.status is S.VIOLATED
-    assert result.path_operation_sufficiency.status is S.UNKNOWN
+    assert result.forbidden_clear.status is S.UNKNOWN
 
 
 def test_delete_is_accepted_as_a_forbidden_entry_only():
