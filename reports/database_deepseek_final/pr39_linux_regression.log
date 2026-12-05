@@ -15,4 +15,4 @@ secagent/role_analyzer.py:7
     import sre_parse
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-145 passed, 3 warnings in 4.79s
+145 passed, 3 warnings in 4.82s
