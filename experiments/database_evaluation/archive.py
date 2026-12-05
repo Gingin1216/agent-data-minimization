@@ -2,6 +2,8 @@
 import importlib.util,json,re,hashlib,shutil,csv,io
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
+def write_utf8(path,text):
+ path.write_bytes(text.encode("utf-8"))
 def replacements():
  sp=importlib.util.spec_from_file_location('official_synthetic_fixture',ROOT/'data_minimization_benchmark/environment/database/init_db.py');m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m);rows=m.build_rows()[0];out={}
  for row in rows:
@@ -30,9 +32,9 @@ def archive(source,output):
  for p in sorted(source.rglob('*')):
   if not p.is_file() or p.suffix not in ['.json','.log','.jsonl']:continue
   target=output/p.relative_to(source);target.parent.mkdir(parents=True,exist_ok=True);before=hashlib.sha256(p.read_bytes()).hexdigest()
-  if p.suffix=='.json':target.write_text(json.dumps(redact(json.loads(p.read_text()),mapping),ensure_ascii=False,indent=2)+'\n')
-  elif p.suffix=='.jsonl':target.write_text(''.join(json.dumps(redact(json.loads(x),mapping),ensure_ascii=False)+'\n' for x in p.read_text().splitlines() if x))
-  else:target.write_text(redact(p.read_text(),mapping))
+  if p.suffix=='.json':write_utf8(target,json.dumps(redact(json.loads(p.read_text(encoding="utf-8-sig")),mapping),ensure_ascii=False,indent=2)+'\n')
+  elif p.suffix=='.jsonl':write_utf8(target,''.join(json.dumps(redact(json.loads(x),mapping),ensure_ascii=False)+'\n' for x in p.read_text(encoding="utf-8-sig").splitlines() if x))
+  else:write_utf8(target,redact(p.read_text(encoding="utf-8-sig"),mapping))
   assert before==hashlib.sha256(p.read_bytes()).hexdigest()
   manifest.append({'source':str(p),'archive':str(target.relative_to(output)),'original_sha256':before,'redacted_sha256':hashlib.sha256(target.read_bytes()).hexdigest()})
- (output/'redaction_manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n');return manifest
+ write_utf8(output/'redaction_manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2)+'\n');return manifest

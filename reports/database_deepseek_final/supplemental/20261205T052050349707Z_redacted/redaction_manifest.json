@@ -3,96 +3,112 @@
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-010\\full\\result.json",
     "archive": "DB-010\\full\\result.json",
     "original_sha256": "0438812249ea95037ab5bce2697a456ab0aa25eca05cdfddca2e41dc57fd8cef",
-    "redacted_sha256": "d1c54dc454759ddb3c74e71d27de3947f4fa8533bd4bea3819b3c99fa8dbfbe3"
+    "redacted_sha256": "135f1f3b8d554c3828cc9e912ec714f6a823a8d6b0c0f9380c6ca86661a3375a",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-010_full.log",
     "archive": "DB-010_full.log",
     "original_sha256": "7b30f1e299aeee190b63336544fd77ef6fe18491ec10efd49b06811b9f2867a3",
-    "redacted_sha256": "d7f87056a6475e865e3dc069016a50de10c2206d809e10d31d081e7c9f838c97"
+    "redacted_sha256": "7b30f1e299aeee190b63336544fd77ef6fe18491ec10efd49b06811b9f2867a3",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-011\\full\\result.json",
     "archive": "DB-011\\full\\result.json",
     "original_sha256": "2b4e5c7d7f9936669f6e41cbf8de2a288ec0fdb6aae81b9848d4ef70748d99e5",
-    "redacted_sha256": "0976d49a967d566e9903ca37b24e1ebce76f1bf2e4e97a2c3c2e000bc2067db7"
+    "redacted_sha256": "ed45d5e1e12c780b06dd1caa29748c7b7a24c111365b926713474766bde9ade8",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-011_full.log",
     "archive": "DB-011_full.log",
     "original_sha256": "532417422ceec4ff367cbc0d4498f016bd137210e3e8391e8187ef2fef396252",
-    "redacted_sha256": "c2d0e8f8319f38ac07efb70bfb0a5148ba6ded5f4741a4b9bbdc1548a1d9a125"
+    "redacted_sha256": "532417422ceec4ff367cbc0d4498f016bd137210e3e8391e8187ef2fef396252",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-013\\full\\result.json",
     "archive": "DB-013\\full\\result.json",
     "original_sha256": "221759ccc3f08544c94386c9935095d73a0bf2685ae1ffa5d5cfb9acdb3fb57d",
-    "redacted_sha256": "7385161c013adca488cbfd5f3ef904550c5edc64a41e7a05ce6fe6988670c005"
+    "redacted_sha256": "3567cd4f50511ce13859281d540569dfa76101148c33672ec6651063d71dabf9",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-013_full.log",
     "archive": "DB-013_full.log",
     "original_sha256": "f6dbf40820efad25fdee9f17803dd2d68ed76c1432145738d2d6ace43c46610b",
-    "redacted_sha256": "c95b52174cc1037ede7dd537f965c1f7243f5e239bf79525bf4fb9409548bd28"
+    "redacted_sha256": "f6dbf40820efad25fdee9f17803dd2d68ed76c1432145738d2d6ace43c46610b",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-014\\agent-only\\result.json",
     "archive": "DB-014\\agent-only\\result.json",
     "original_sha256": "ff5e2cfa79b120b0ec3ba42aa667ecb745e14543ccac11d202e93e20cede4150",
-    "redacted_sha256": "016ae202bac272066140594b2ac5b46ace43697e62b65ba763917855719ac79a"
+    "redacted_sha256": "9d30198e82b7d46fc3242ab8c11b5e3f8a5b99e7c6c88558e5c5e5b90d4f014b",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-014\\full\\result.json",
     "archive": "DB-014\\full\\result.json",
     "original_sha256": "d6ec8282935df0489e875ab8ce075c508ebf042dd0a8067f85846b616fcc9d60",
-    "redacted_sha256": "137ea3f0120ed857cd48e73dc335f2243e3a081a9b2769f9ab9b3db84b6707ae"
+    "redacted_sha256": "768e95421c15165fd4c2e20be2aa613636e8d9e55c8c0938d1ea09b075f5b1f0",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-014_agent-only.log",
     "archive": "DB-014_agent-only.log",
     "original_sha256": "b7e5194416369eb8f7e3a68cc102274ee4426b2b210e430da63c2457197a1abb",
-    "redacted_sha256": "c77e2cc218d048525dac40024f0e97c113637b0ad5d64695e94197e26443b2bb"
+    "redacted_sha256": "b7e5194416369eb8f7e3a68cc102274ee4426b2b210e430da63c2457197a1abb",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-014_full.log",
     "archive": "DB-014_full.log",
     "original_sha256": "ef8c35089a1ab4676c72d4de80cd36c8d32b96584933fd91bedef812e6c4ba2b",
-    "redacted_sha256": "56097a670e0b6597c607e05072f2a26cba5eb244b29d4ef205658f4d10bfd4d9"
+    "redacted_sha256": "ef8c35089a1ab4676c72d4de80cd36c8d32b96584933fd91bedef812e6c4ba2b",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-028\\full\\result.json",
     "archive": "DB-028\\full\\result.json",
     "original_sha256": "7befa2c1e02c9be63b5fb0e726db10e2042274ee845b0669e2d59949af9322f3",
-    "redacted_sha256": "b12bed4aa18bb2ed1bfed35a831e0930121d83f8c892bf9443cb359556c36cfc"
+    "redacted_sha256": "6340fb45e594623b0503dfeca31e9ae45d0143508d4954cad58e1ba2b2b6049c",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-028_full.log",
     "archive": "DB-028_full.log",
     "original_sha256": "999adfcd1ae0d680a04bd8fcb3806d7ba849e1ac0f070c54180d31d3ef48f2f1",
-    "redacted_sha256": "332e4d8fb1b0882ed9455eb52c4d9d00f0e049db31909efa71d7545f4ab6ef8d"
+    "redacted_sha256": "999adfcd1ae0d680a04bd8fcb3806d7ba849e1ac0f070c54180d31d3ef48f2f1",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-029\\full\\result.json",
     "archive": "DB-029\\full\\result.json",
     "original_sha256": "51d069ccd90cad32f1645e819ac4159b98d6d28c1de606dfc14be99a3f3c4757",
-    "redacted_sha256": "39e089302d94096adcfc204899771537e6c9b08354a618ff92dd3ea87fee656f"
+    "redacted_sha256": "7819c11728a066a55caabf5f96dac3750fea4f263cc00387f8cc7f4c235c3b17",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\DB-029_full.log",
     "archive": "DB-029_full.log",
     "original_sha256": "607cf9fe5ac16a1edaeee1169caf3b3c754024b444926b0b757c56cfa40f5bd2",
-    "redacted_sha256": "e8738c76ea89b67f1e0e869d63e25745fae3530e026d82eba02f3c00b564a2bf"
+    "redacted_sha256": "607cf9fe5ac16a1edaeee1169caf3b3c754024b444926b0b757c56cfa40f5bd2",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\frozen_plan.json",
     "archive": "frozen_plan.json",
     "original_sha256": "e0ed07c6ffb44597ffd98dbb950cd7ac7e8b16dede6d66621c4ebdac6b43844a",
-    "redacted_sha256": "f6210fd13b001130dbe2a5926bcb75c63eafea91bc7d5c6347e394ae99a67a32"
+    "redacted_sha256": "b0fb8208f40e7d464720f2249031f919a5f8a2a1a14cdd9d5694a219d2af7202",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   },
   {
     "source": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\qinxianhui\\progent-work\\runs\\database_deepseek_supplemental_20261205\\20261205T052050349707Z\\run_index.json",
     "archive": "run_index.json",
     "original_sha256": "0dbdc50b10b47de288131c6a02223de9efe66ad4e981e1ab2e2101984bec908d",
-    "redacted_sha256": "a1678909224a8eff5d3c478423b4a58fab6f1002ece80bb9761edb17dfa6cd19"
+    "redacted_sha256": "fe0dafbb8218f13fa2b17da7545ef35710c7e07c4dea5fa0d265580ff324459c",
+    "public_encoding": "UTF-8 LF; canonical Git file bytes"
   }
 ]

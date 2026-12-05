@@ -79,5 +79,5 @@
   "new_API_calls": 0,
   "new_cohort_requests": 14,
   "new_cohort_tokens": 22042,
-  "regression_status": "145 historical Linux tests passed; not freshly rerun on Windows"
+  "regression_status": "145 Linux regressions actually passed; see closeout_linux_regression.log; Windows archive checks separate"
 }

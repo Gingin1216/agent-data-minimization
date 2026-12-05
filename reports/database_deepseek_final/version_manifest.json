@@ -4,10 +4,9 @@
   "receipt_sha256": "a7b48697022fc79119aa3427121f9c2d627f7783604ce1dea48aff2bb1cd214e",
   "database_sha256": "89e5bffce350a907846cae8fe0171e7d4d15c1e393f216d9b39ff2138d4e2ac8",
   "historical_originals_untouched": true,
-  "new_model_calls": 17,
-  "real_supplement_status": "v1 seven runs completed; v2 awaiting secure local key input",
+  "real_supplement_status": "both seven-run follow-ups completed; archival review only",
   "global_budget_authority": "/home/qinxianhui/progent-work/runs/database-budget-v2/global.json",
-  "report_status": "historical signed Utility + evidence candidate security/minimization + actual v1 follow-up + v2 offline fixes; not full second-stage acceptance",
+  "report_status": "74-run evidence archived; unresolved tasks and unknown metrics retained; pending team signoff",
   "receipt_original_sha256": "a7b48697022fc79119aa3427121f9c2d627f7783604ce1dea48aff2bb1cd214e",
   "tested_runtime_sha256": {
     "experiments/database_agent/agent_loop.py": "158b0a354cc4f8574461aa182de5caa229992bf4bd8b42700025599373d52c4c",
@@ -20,5 +19,13 @@
   "supplemental_v1_requests": 17,
   "supplemental_v1_tokens": 24049,
   "supplemental_v1_frozen_commit": "88a803ec2f7d6d182db017b272ea061ed9797d60",
-  "supplemental_v2_prepared_commit": "4f151881c6bc80e9aa21b45bad2a526a5fb6aae9"
+  "supplemental_v2_prepared_commit": "4f151881c6bc80e9aa21b45bad2a526a5fb6aae9",
+  "new_model_calls_this_closeout": 0,
+  "supplemental_total_requests": 31,
+  "supplemental_total_tokens": 46091,
+  "delivery_checks_passed": 13,
+  "delivery_tests": {
+    "passed": 13,
+    "failed": 0
+  }
 }
