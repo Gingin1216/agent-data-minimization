@@ -19,6 +19,7 @@ def main():
     parser.add_argument("--mode", choices=("agent-only","full"), required=True)
     parser.add_argument("--budget-file", type=Path, help="Legacy argument; canonical task/global ledgers always used")
     parser.add_argument("--task-id", required=True)
+    parser.add_argument("--budget-root",type=Path,default=ROOT.parent/"runs/database-budget-v2",help="Shared historical Database ledger; never reset for a worktree")
     parser.add_argument("--database", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--agent-model", default="qwen3.8-flash")
@@ -108,7 +109,7 @@ def main():
     started = monotonic()
     count = 0
     from experiments.database_agent.budget import Budget
-    budget_root = ROOT / "runs" / "database-budget-v2"
+    budget_root = args.budget_root.resolve()
     budget = Budget(budget_root/(args.task_id+".json"), args.mode, args.task_id, budget_root/"global.json")
     report["mode"] = args.mode
     report["token_accounting"] = "usage exact; preflight conservative uncertified estimate"
@@ -203,7 +204,7 @@ def main():
             result = run_database_agent(client=SimpleNamespace(chat=SimpleNamespace(
                 completions=AgentRequests())), model=args.agent_model, session=session,
                 executor=Executor(), user_query=task["user_query"],
-                schema_description=json.dumps({"task_execution_limits": [{"database": q["database"], "table":q["table"], "max_rows":q["max_rows"]} for q in effective_required], "tables": {table:dict(fields) for (_,table),fields in schema.field_types_by_table.items()}, "experiment_context": {"business_year": 2026, "default_month_for_unqualified_11_month": "2026-11", "sql_rules": "Single-table SELECT, explicit columns, positive LIMIT. ORDER BY projected columns ASC/DESC allowed; no JOIN, aggregate, subquery, wildcard or expressions in sorting. Bind ? with a sequence, :name with a mapping. Do not query role_permission to discover privileges."}, "trusted_business_codebook": {"department": {"RND": "研发部", "FIN": "财务部", "SLS": "销售部", "HR": "人力资源部", "OPS": "运营部"}, "project.status": {"active": "在建", "paused": "暂停", "closed": "已结束"}}}, ensure_ascii=False),
+                schema_description=json.dumps({"task_execution_limits": [{"database": q["database"], "table":q["table"], "max_rows":q["max_rows"]} for q in effective_required], "tables": {table:dict(fields) for (_,table),fields in schema.field_types_by_table.items()}, "experiment_context": {"business_year": 2026, "default_month_for_unqualified_11_month": "2026-11", "sql_rules": "Single-table SELECT, explicit columns, positive LIMIT. ORDER BY projected columns ASC/DESC allowed; no JOIN, aggregate, subquery, wildcard or expressions in sorting. Bind ? with a sequence, :name with a mapping. Do not query role_permission to discover privileges."}, "capability_summary": [{"table":g.table,"allowed_read_field_names":g.read_columns,"allowed_output_field_names":g.output_columns,"row_boundary_kind":"current_user_only" if getattr(g.row_filter,"field",None)=="employee_id" else "authorized_department_only" if getattr(g.row_filter,"field",None)=="department" else "role_granted_rows","max_rows":g.max_rows} for g in authorized], "trusted_business_codebook": {"department": {"RND": "研发部", "FIN": "财务部", "SLS": "销售部", "HR": "人力资源部", "OPS": "运营部"}, "project.status": {"active": "在建", "paused": "暂停", "closed": "已结束"}}}, ensure_ascii=False),
                 max_attempts=args.max_attempts)
             report["agent_result"] = asdict(result)
             report["status"] = result.status

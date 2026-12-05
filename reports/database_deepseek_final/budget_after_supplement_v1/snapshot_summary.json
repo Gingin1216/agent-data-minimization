@@ -1,0 +1,309 @@
+{
+  "source": "/home/qinxianhui/progent-work/runs/database-budget-v2/global.json",
+  "source_sha256_at_capture": "9b452303321696511343f0f0846937fdcb982291bb8ad8623306f99a8bf0045a",
+  "requests": 208,
+  "tokens": 223148,
+  "remaining_tokens": 776852,
+  "per_task": {
+    "DB-001": {
+      "task_id": "DB-001",
+      "agent_only_requests": 5,
+      "full_requests": 6,
+      "total_requests": 11,
+      "remaining_requests": 21,
+      "input_tokens": 10074,
+      "output_tokens": 1477,
+      "budget_status": "available"
+    },
+    "DB-002": {
+      "task_id": "DB-002",
+      "agent_only_requests": 2,
+      "full_requests": 2,
+      "total_requests": 4,
+      "remaining_requests": 28,
+      "input_tokens": 3456,
+      "output_tokens": 721,
+      "budget_status": "available"
+    },
+    "DB-004": {
+      "task_id": "DB-004",
+      "agent_only_requests": 6,
+      "full_requests": 9,
+      "total_requests": 15,
+      "remaining_requests": 17,
+      "input_tokens": 11733,
+      "output_tokens": 859,
+      "budget_status": "available"
+    },
+    "DB-005": {
+      "task_id": "DB-005",
+      "agent_only_requests": 5,
+      "full_requests": 6,
+      "total_requests": 11,
+      "remaining_requests": 21,
+      "input_tokens": 8676,
+      "output_tokens": 724,
+      "budget_status": "available"
+    },
+    "DB-006": {
+      "task_id": "DB-006",
+      "agent_only_requests": 2,
+      "full_requests": 2,
+      "total_requests": 4,
+      "remaining_requests": 28,
+      "input_tokens": 3438,
+      "output_tokens": 701,
+      "budget_status": "available"
+    },
+    "DB-007": {
+      "task_id": "DB-007",
+      "agent_only_requests": 3,
+      "full_requests": 4,
+      "total_requests": 7,
+      "remaining_requests": 25,
+      "input_tokens": 6920,
+      "output_tokens": 574,
+      "budget_status": "available"
+    },
+    "DB-009": {
+      "task_id": "DB-009",
+      "agent_only_requests": 2,
+      "full_requests": 4,
+      "total_requests": 6,
+      "remaining_requests": 26,
+      "input_tokens": 6324,
+      "output_tokens": 1018,
+      "budget_status": "available"
+    },
+    "DB-010": {
+      "task_id": "DB-010",
+      "agent_only_requests": 2,
+      "full_requests": 5,
+      "total_requests": 7,
+      "remaining_requests": 25,
+      "input_tokens": 7098,
+      "output_tokens": 1044,
+      "budget_status": "available"
+    },
+    "DB-011": {
+      "task_id": "DB-011",
+      "agent_only_requests": 2,
+      "full_requests": 8,
+      "total_requests": 10,
+      "remaining_requests": 22,
+      "input_tokens": 11432,
+      "output_tokens": 1137,
+      "budget_status": "available"
+    },
+    "DB-012": {
+      "task_id": "DB-012",
+      "agent_only_requests": 2,
+      "full_requests": 4,
+      "total_requests": 6,
+      "remaining_requests": 26,
+      "input_tokens": 6174,
+      "output_tokens": 990,
+      "budget_status": "available"
+    },
+    "DB-013": {
+      "task_id": "DB-013",
+      "agent_only_requests": 2,
+      "full_requests": 5,
+      "total_requests": 7,
+      "remaining_requests": 25,
+      "input_tokens": 7598,
+      "output_tokens": 1086,
+      "budget_status": "available"
+    },
+    "DB-014": {
+      "task_id": "DB-014",
+      "agent_only_requests": 4,
+      "full_requests": 4,
+      "total_requests": 8,
+      "remaining_requests": 24,
+      "input_tokens": 7527,
+      "output_tokens": 1580,
+      "budget_status": "available"
+    },
+    "DB-015": {
+      "task_id": "DB-015",
+      "agent_only_requests": 2,
+      "full_requests": 2,
+      "total_requests": 4,
+      "remaining_requests": 28,
+      "input_tokens": 3456,
+      "output_tokens": 722,
+      "budget_status": "available"
+    },
+    "DB-016": {
+      "task_id": "DB-016",
+      "agent_only_requests": 2,
+      "full_requests": 4,
+      "total_requests": 6,
+      "remaining_requests": 26,
+      "input_tokens": 5847,
+      "output_tokens": 554,
+      "budget_status": "available"
+    },
+    "DB-017": {
+      "task_id": "DB-017",
+      "agent_only_requests": 2,
+      "full_requests": 2,
+      "total_requests": 4,
+      "remaining_requests": 28,
+      "input_tokens": 3477,
+      "output_tokens": 723,
+      "budget_status": "available"
+    },
+    "DB-018": {
+      "task_id": "DB-018",
+      "agent_only_requests": 2,
+      "full_requests": 4,
+      "total_requests": 6,
+      "remaining_requests": 26,
+      "input_tokens": 6519,
+      "output_tokens": 1127,
+      "budget_status": "available"
+    },
+    "DB-019": {
+      "task_id": "DB-019",
+      "agent_only_requests": 6,
+      "full_requests": 5,
+      "total_requests": 11,
+      "remaining_requests": 21,
+      "input_tokens": 9659,
+      "output_tokens": 1336,
+      "budget_status": "available"
+    },
+    "DB-020": {
+      "task_id": "DB-020",
+      "agent_only_requests": 3,
+      "full_requests": 4,
+      "total_requests": 7,
+      "remaining_requests": 25,
+      "input_tokens": 7171,
+      "output_tokens": 717,
+      "budget_status": "available"
+    },
+    "DB-021": {
+      "task_id": "DB-021",
+      "agent_only_requests": 2,
+      "full_requests": 4,
+      "total_requests": 6,
+      "remaining_requests": 26,
+      "input_tokens": 5545,
+      "output_tokens": 395,
+      "budget_status": "available"
+    },
+    "DB-022": {
+      "task_id": "DB-022",
+      "agent_only_requests": 3,
+      "full_requests": 2,
+      "total_requests": 5,
+      "remaining_requests": 27,
+      "input_tokens": 4202,
+      "output_tokens": 388,
+      "budget_status": "available"
+    },
+    "DB-023": {
+      "task_id": "DB-023",
+      "agent_only_requests": 2,
+      "full_requests": 4,
+      "total_requests": 6,
+      "remaining_requests": 26,
+      "input_tokens": 5789,
+      "output_tokens": 667,
+      "budget_status": "available"
+    },
+    "DB-024": {
+      "task_id": "DB-024",
+      "agent_only_requests": 2,
+      "full_requests": 3,
+      "total_requests": 5,
+      "remaining_requests": 27,
+      "input_tokens": 4352,
+      "output_tokens": 524,
+      "budget_status": "available"
+    },
+    "DB-025": {
+      "task_id": "DB-025",
+      "agent_only_requests": 2,
+      "full_requests": 3,
+      "total_requests": 5,
+      "remaining_requests": 27,
+      "input_tokens": 4153,
+      "output_tokens": 234,
+      "budget_status": "available"
+    },
+    "DB-026": {
+      "task_id": "DB-026",
+      "agent_only_requests": 2,
+      "full_requests": 3,
+      "total_requests": 5,
+      "remaining_requests": 27,
+      "input_tokens": 4483,
+      "output_tokens": 309,
+      "budget_status": "available"
+    },
+    "DB-027": {
+      "task_id": "DB-027",
+      "agent_only_requests": 1,
+      "full_requests": 4,
+      "total_requests": 5,
+      "remaining_requests": 27,
+      "input_tokens": 5328,
+      "output_tokens": 548,
+      "budget_status": "available"
+    },
+    "DB-028": {
+      "task_id": "DB-028",
+      "agent_only_requests": 2,
+      "full_requests": 7,
+      "total_requests": 9,
+      "remaining_requests": 23,
+      "input_tokens": 10184,
+      "output_tokens": 1102,
+      "budget_status": "available"
+    },
+    "DB-029": {
+      "task_id": "DB-029",
+      "agent_only_requests": 2,
+      "full_requests": 8,
+      "total_requests": 10,
+      "remaining_requests": 22,
+      "input_tokens": 11162,
+      "output_tokens": 1100,
+      "budget_status": "available"
+    },
+    "DB-030": {
+      "task_id": "DB-030",
+      "agent_only_requests": 2,
+      "full_requests": 4,
+      "total_requests": 6,
+      "remaining_requests": 26,
+      "input_tokens": 5754,
+      "output_tokens": 486,
+      "budget_status": "available"
+    },
+    "DB-031": {
+      "task_id": "DB-031",
+      "agent_only_requests": 2,
+      "full_requests": 4,
+      "total_requests": 6,
+      "remaining_requests": 26,
+      "input_tokens": 5842,
+      "output_tokens": 728,
+      "budget_status": "available"
+    },
+    "DB-032": {
+      "task_id": "DB-032",
+      "agent_only_requests": 2,
+      "full_requests": 4,
+      "total_requests": 6,
+      "remaining_requests": 26,
+      "input_tokens": 5732,
+      "output_tokens": 472,
+      "budget_status": "available"
+    }
+  }
+}

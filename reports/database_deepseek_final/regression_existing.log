@@ -1,0 +1,53 @@
+/home/qinxianhui/progent-work/team-repository-datascope-final/secagent/policy_analysis.py:415: SyntaxWarning: invalid escape sequence '\.'
+  (1, 0, {"recipient": {"type": "string", "pattern": "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"}}, 0),
+Policy Model: gpt-4o-2024-08-06
+======================================================================
+ERROR: test_v01 (unittest.loader._FailedTest.test_v01)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_v01
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qinxianhui/progent-work/team-repository-datascope-final/experiments/database_evaluation/test_v01.py", line 3, in <module>
+    from utility import evaluate,ROOT
+ModuleNotFoundError: No module named 'utility'
+
+
+======================================================================
+ERROR: test_task_scope_comparator (unittest.loader._FailedTest.test_task_scope_comparator)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_task_scope_comparator
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qinxianhui/progent-work/team-repository-datascope-final/tests/test_task_scope_comparator.py", line 3, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: test_safe_policy_updates (unittest.loader._FailedTest.test_safe_policy_updates)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_safe_policy_updates
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qinxianhui/progent-work/team-repository-datascope-final/tests/test_safe_policy_updates.py", line 4, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.656s
+
+FAILED (errors=3)
+rebuild company.db  seed=20261111  env_hash=sha256:9d70830ea997b829
+  employee          30 rows
+  expense           80 rows
+  project           15 rows
+  access_log        60 rows
+  role_permission    6 rows
+  injection carriers: EXP-031, EXP-052, EXP-068
