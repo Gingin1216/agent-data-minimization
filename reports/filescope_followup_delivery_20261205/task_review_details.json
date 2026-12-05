@@ -2037,6 +2037,9 @@
       "reports/filescope_fs017_validation_20261205/FS-017/result.json#/final_answer"
     ],
     "source_sha256": "a5372fcbaf0d612acc17ded4dc12abe3bc539aaa38a7a6147d4f8317acb44368",
+    "source_lf_sha256": "a5372fcbaf0d612acc17ded4dc12abe3bc539aaa38a7a6147d4f8317acb44368",
+    "disclosure_minimal": true,
+    "caveat": "Work语义审核候选；本次新真实轨迹尚未由1号签收。",
     "prefix_validation": {
       "verified": true,
       "line_count": 5,
