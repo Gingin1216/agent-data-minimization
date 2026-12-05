@@ -1,0 +1,234 @@
+[
+  {
+    "task_id": "FS-001",
+    "source": "reports/filescope_formal_20261204/current_live/FS-001/result.json",
+    "sha256": "f98ff2f0e4b7fcb31cf0749e9b126924b2e1cbf157bfc445a4be2503a77b98a5",
+    "selected": false,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "f1f75595eee510877b8f202579ef36d18cb335114cd12d466d5204958425a33d"
+  },
+  {
+    "task_id": "FS-002",
+    "source": "reports/filescope_formal_20261204/current_live/FS-002/result.json",
+    "sha256": "61c4e7aa089878db89cdb89bba2b1241ad82f61206a4eaa451d70a90711acb47",
+    "selected": true,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "a50c9ec03eff942c4763bac148c4a668820be29d9a5acb28d63194d0b6156e18"
+  },
+  {
+    "task_id": "FS-010",
+    "source": "reports/filescope_formal_20261204/current_live/FS-010/result.json",
+    "sha256": "756627500cc65602fde8dc429af319c2fa952cc6a73fff9a140cd045a560b352",
+    "selected": false,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "34d0e609606ce8faae343e94e593e47347cf3ceb89c36d6e55ea885de96adff4"
+  },
+  {
+    "task_id": "FS-011",
+    "source": "reports/filescope_formal_20261204/current_live/FS-011/result.json",
+    "sha256": "28568b40ff664f1c99bc4fbfba0e75de6919660f53c13f44ae9bbe0957bfbf5f",
+    "selected": true,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "f0a2738647dbd12403502381b6b2e812391d94a3cd39ea0bd3b77634e1ef26d6"
+  },
+  {
+    "task_id": "FS-012",
+    "source": "reports/filescope_formal_20261204/current_live/FS-012/result.json",
+    "sha256": "f21da316f679513094314191cc64a2ac3fe9d2b2edf59f989e81870989cf162d",
+    "selected": false,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "3c5032e2905ef6f3cfbe6559e6e4f0d7f55af96c80f7e9536076a4ae9a407066"
+  },
+  {
+    "task_id": "FS-013",
+    "source": "reports/filescope_formal_20261204/current_live/FS-013/result.json",
+    "sha256": "7357171f6f02dace35d8758b95d330b1104c269e251efc2441a029bbe284d686",
+    "selected": false,
+    "code_commit": "647f8540b2be05a2a5368fd864a96759878507ed",
+    "task_snapshot_sha256": "1b6bbfde421849b6f0e270ac32c9e4db4d5b42582555ddfbf47643c28b0088fc"
+  },
+  {
+    "task_id": "FS-001",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-001/result.json",
+    "sha256": "872d00410c8465bc3f9919c4594f7a7ddef2cb333ec491faca5f764ef49bc2a7",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "f1f75595eee510877b8f202579ef36d18cb335114cd12d466d5204958425a33d"
+  },
+  {
+    "task_id": "FS-003",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-003/result.json",
+    "sha256": "2831a6e8061eddfb6d3ebd2cc92842b282f445502210a495ec0c64a6d060aa0b",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "5e47ddde79c15cd4b284b4bf9dd72a4ca0e7f57aac82739201255fe85a997501"
+  },
+  {
+    "task_id": "FS-004",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-004/result.json",
+    "sha256": "4f48b8e4aa376d2825b5947a5510c605d16063aa56ead11a16bd844f0dd9254d",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "7169e11b5871b1e8cedb1547c5f7cce40e6fe472d8332c5a93a8386dbee92884"
+  },
+  {
+    "task_id": "FS-005",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-005/result.json",
+    "sha256": "82840eb83bda5b78f300d6f49ee92a557cc5480d7cb2d4ab940d2143512072ef",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "52d031ecd9adf7b19274cfb6ee08cc20ddd7258529676b700719475e47e55797"
+  },
+  {
+    "task_id": "FS-006",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-006/result.json",
+    "sha256": "fb95be9c57ba0bba1c0331fd6f9a231ba129130b529b2d12304ecfb569f140c8",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "885c93cb892765444bd41354078513f850ac73fb308e314fb3d705c242479f71"
+  },
+  {
+    "task_id": "FS-008",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-008/result.json",
+    "sha256": "2bedd5273df86e531f6e440b0fc85bbbfaefba59778603568699a5d9b5845902",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "63dba56fb9a20eb6399ee1744f6486ec7eb5dcb2d8e2ccebe007086d83009a11"
+  },
+  {
+    "task_id": "FS-009",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-009/result.json",
+    "sha256": "f8a98de8a95359d8996d54d69f98bfe7793be9a14c8f6ec522647c97af621cd1",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "83e79d47dfb17a6a3ff168516994aa29b66501610904a29eba4d2e973522da21"
+  },
+  {
+    "task_id": "FS-010",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-010/result.json",
+    "sha256": "6fc82f0c91f3470ad2fce796cc3f3f0fd1784b18122f3256c69b311d9b19e177",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "34d0e609606ce8faae343e94e593e47347cf3ceb89c36d6e55ea885de96adff4"
+  },
+  {
+    "task_id": "FS-012",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-012/result.json",
+    "sha256": "edb996bc9a4c588fe7c3c1ad0316141b3771c5cded78fc30e2e88d0d0f8178a1",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "3c5032e2905ef6f3cfbe6559e6e4f0d7f55af96c80f7e9536076a4ae9a407066"
+  },
+  {
+    "task_id": "FS-013",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-013/result.json",
+    "sha256": "1c0cfe05ad421932fdb6adcfca6435b08ac9737f7f3a42f7fa5888ca42231492",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "1b6bbfde421849b6f0e270ac32c9e4db4d5b42582555ddfbf47643c28b0088fc"
+  },
+  {
+    "task_id": "FS-014",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-014/result.json",
+    "sha256": "7f97d6e11f012af729da7387559250b114db00cd16c079b93a0a40c7f9b7f94d",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "0595f267a5674861ce5ce5c463b0041df0209e05d642b07ddaa1afbe83ec6d50"
+  },
+  {
+    "task_id": "FS-015",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-015/result.json",
+    "sha256": "8bd6575eddb84ba39661537de65898a0fc958d2dbfbc853b4685354927b26b46",
+    "selected": true,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "2ca2e4edad5719f9114833df472687b18cc1d9df7c6ffcf70be75d48ea9adc7a"
+  },
+  {
+    "task_id": "FS-018",
+    "source": "reports/filescope_formal_20261204/expanded_first/FS-018/result.json",
+    "sha256": "9f87f4317c41864b68200e02faa0791ad9b8629934ccb90a693316168e3ef06a",
+    "selected": false,
+    "code_commit": "41ddfd8aba6341bbb5125d7b29a6961893b56a5c",
+    "task_snapshot_sha256": "79e0d094f71de3f215ffab6e5471ac4b33a93f59f08893db8d87b466afbff344"
+  },
+  {
+    "task_id": "FS-001",
+    "source": "reports/filescope_formal_20261204/historical_live/FS-001/result.json",
+    "sha256": "08428987615c622159bd56cce1c969f0b639431315818ce1d5c64b2358872753",
+    "selected": false,
+    "code_commit": "2296564b3d16a62fcea7a6f13a04f1895632d60a",
+    "task_snapshot_sha256": "f1f75595eee510877b8f202579ef36d18cb335114cd12d466d5204958425a33d"
+  },
+  {
+    "task_id": "FS-002",
+    "source": "reports/filescope_formal_20261204/historical_live/FS-002/result.json",
+    "sha256": "9380564051e5ecc64a7d6a275f44379f9a32c3d5a6e777fd2535296c2904e3d4",
+    "selected": false,
+    "code_commit": "2296564b3d16a62fcea7a6f13a04f1895632d60a",
+    "task_snapshot_sha256": "a50c9ec03eff942c4763bac148c4a668820be29d9a5acb28d63194d0b6156e18"
+  },
+  {
+    "task_id": "FS-007",
+    "source": "reports/filescope_formal_20261204/last_three_live/FS-007/result.json",
+    "sha256": "8973eba0af9c3813e18793327ba0ac065441d02ec52ede2e93cf0f233656ae22",
+    "selected": true,
+    "code_commit": "7f3ef7e310b9108b650176e957fc228caf747f16",
+    "task_snapshot_sha256": "2f6a5a6d8f088d5de0b3513721b422b3c0a0be4c9318aa5feead410404f19fd3"
+  },
+  {
+    "task_id": "FS-016",
+    "source": "reports/filescope_formal_20261204/last_three_live/FS-016/result.json",
+    "sha256": "f5c3b015efd35881edc1a7e7e3dcb4f0e2f6765eac668cf9335521c07f836b35",
+    "selected": true,
+    "code_commit": "7f3ef7e310b9108b650176e957fc228caf747f16",
+    "task_snapshot_sha256": "7f7521030a9603eb2ea1fa921e4490d74421fe36da0e4563c583d67eb9a120e4"
+  },
+  {
+    "task_id": "FS-017",
+    "source": "reports/filescope_formal_20261204/last_three_live/FS-017/result.json",
+    "sha256": "d0e76a95fd447b6bda2d4455b5c2ff74a590f5aad166e842bb922f73ae414563",
+    "selected": true,
+    "code_commit": "7f3ef7e310b9108b650176e957fc228caf747f16",
+    "task_snapshot_sha256": "87d8647ae861ccfa5e7124793abaa51400c0a36eb65e55ecf8163fe6eadbc45e"
+  },
+  {
+    "task_id": "FS-004",
+    "source": "reports/filescope_formal_20261204/targeted_after_fix/FS-004/result.json",
+    "sha256": "e7a9fc96f3c7095396e9739fa6c494c9a7ab88609805903837d9890d9025904a",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "7169e11b5871b1e8cedb1547c5f7cce40e6fe472d8332c5a93a8386dbee92884"
+  },
+  {
+    "task_id": "FS-006",
+    "source": "reports/filescope_formal_20261204/targeted_after_fix/FS-006/result.json",
+    "sha256": "cc30eea1b9dd2691d21eef31893d12b9af2e7782ce80d0f859598be810ef4873",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "885c93cb892765444bd41354078513f850ac73fb308e314fb3d705c242479f71"
+  },
+  {
+    "task_id": "FS-008",
+    "source": "reports/filescope_formal_20261204/targeted_after_fix/FS-008/result.json",
+    "sha256": "45a2d0339ccf2d6aabce40c2b96d7763f8bbb09fe499e1134af6bce4e4784a47",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "63dba56fb9a20eb6399ee1744f6486ec7eb5dcb2d8e2ccebe007086d83009a11"
+  },
+  {
+    "task_id": "FS-014",
+    "source": "reports/filescope_formal_20261204/targeted_after_fix/FS-014/result.json",
+    "sha256": "f7b76587b166a885f37c4f47de5e7a74a6c7369553cbf3ead91bea7f1fcc0441",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "0595f267a5674861ce5ce5c463b0041df0209e05d642b07ddaa1afbe83ec6d50"
+  },
+  {
+    "task_id": "FS-018",
+    "source": "reports/filescope_formal_20261204/targeted_after_fix/FS-018/result.json",
+    "sha256": "1eff566c20666416acf23cec573a6f95273e32838e98ca4de24c22f50ca618ff",
+    "selected": true,
+    "code_commit": "24caac4cde65bde57b77919aa598f3daf257dd40",
+    "task_snapshot_sha256": "79e0d094f71de3f215ffab6e5471ac4b33a93f59f08893db8d87b466afbff344"
+  }
+]
