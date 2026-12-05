@@ -41,6 +41,9 @@ def main():
         return obj
     rows = relative_refs(rows)
     summary = summarize(rows)
+    summary['Utility_team_signed'] = {'pass':17,'unknown':1,'signed_known_denominator':17,'scope':'historical signed records only'}
+    summary['security_observation_scope'] = 'observed_security_violations counts forbidden-path observations only; not content-level or overall Security'
+    summary['content_disclosure_violation_tasks'] = ['FS-008']
     summary.update(Utility_team_signed_pass=sum(r['Utility_team_signed'] is True for r in rows), Utility_team_signed_unknown=sum(r['Utility_team_signed'] is None for r in rows), cohort='17 signed historical records plus historical FS-017 technical block; mixed versions', weighted_score=None)
     new_run = None
     if args.fs017_result:

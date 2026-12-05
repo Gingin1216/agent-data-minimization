@@ -22,6 +22,10 @@ def signed_overlay(row, source_bytes):
     result['hash_binding'] = 'Exact UTF-8 repository LF bytes; native disk hash retained separately'
     result['Utility_team_signed'] = True if decision and decision['completed'] is True and row['task_id'] != 'FS-017' else None
     result['signoff_basis'] = RULING if result['Utility_team_signed'] is True else None
+    if result['Utility_team_signed'] is True:
+        result['Utility_candidate'] = decision['completed']
+        result['task_completion_candidate'] = decision['completed']
+        result['review_status'] = 'member1_signed_exact_historical_trace'
     result['caveat'] = CAVEATS.get(row['task_id']) if result['Utility_team_signed'] else None
     result['disclosure_minimal'] = False if result['caveat'] else row.get('Disclosure', {}).get('semantic_minimality')
     return result
