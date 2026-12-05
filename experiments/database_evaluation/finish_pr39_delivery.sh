@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -eu
+unset DEEPSEEK_API_KEY OPENAI_API_KEY ANTHROPIC_API_KEY
 cd "$(dirname "$0")/../.."
 export PYTHONPATH="/home/qinxianhui/progent-work/reports/database_evaluation/.audit-deps:/home/qinxianhui/progent-work/runs/db014-recovery-20261127/test-deps:$PWD:$PWD/experiments/database_evaluation"
 export PYTHONDONTWRITEBYTECODE=1
