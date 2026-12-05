@@ -13,6 +13,6 @@ test_unresolved_preserved (__main__.DeliveryTests.test_unresolved_preserved) ...
 test_utf8_archive_no_source_mutation (__main__.DeliveryTests.test_utf8_archive_no_source_mutation) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.033s
+Ran 13 tests in 0.040s
 
 OK
