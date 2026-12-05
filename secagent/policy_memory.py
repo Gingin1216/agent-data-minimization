@@ -9,7 +9,8 @@ from threading import RLock
 from typing import Literal
 from uuid import uuid4
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, Field
+from .policy_evolution import ReuseConfig, confidence_lower_bound, compare_rules, abstract_memories
 
 
 class MemoryContext(BaseModel):
@@ -40,6 +41,13 @@ class PolicyMemory(BaseModel):
     status: Literal["pending", "active", "revoked"] = "pending"
     reviewer: str | None = None
     created_at: str
+    rule_kind: Literal["case", "broad", "local"] = "case"
+    conclusion: Literal["allow", "forbid", "advice", "unknown"] = "advice"
+    action: str = ""
+    conditions: dict[str, str] = Field(default_factory=dict)
+    parent_refs: tuple[tuple[str, int], ...] = ()
+    content_version: int = 1
+    evidence_cutoff: int = 0
 
 
 def context_from_task(task_spec, tools):
@@ -132,22 +140,42 @@ class PolicyMemoryBank:
     Trusted hosts own the bank file and review APIs. Test-time callers should
     receive only a frozen bank. No external vector store is required.
     """
-    def __init__(self, path=":memory:", *, source_task_ids=None):
+    def __init__(self, path=":memory:", *, source_task_ids=None, reuse_config=None):
         self._lock = RLock()
+        self.reuse_config = reuse_config or ReuseConfig()
         self._db = sqlite3.connect(str(path), check_same_thread=False)
-        with self._db:
-            self._db.execute("CREATE TABLE IF NOT EXISTS metadata (key TEXT PRIMARY KEY, value TEXT)")
-            self._db.execute("CREATE TABLE IF NOT EXISTS memories (id TEXT, revision INTEGER, fingerprint TEXT, payload TEXT, PRIMARY KEY(id, revision))")
-            existing = self._db.execute("SELECT value FROM metadata WHERE key='source_tasks'").fetchone()
-            if existing is None:
-                if not source_task_ids:
-                    self._db.close()
-                    raise ValueError("Explicit training/development source task allowlist is required.")
-                self._db.execute("INSERT INTO metadata VALUES ('source_tasks', ?)",
-                                 (json.dumps(sorted(set(source_task_ids))),))
-                self._db.execute("INSERT INTO metadata VALUES ('frozen', 'false')")
-            elif source_task_ids is not None and set(json.loads(existing[0])) != set(source_task_ids):
-                raise ValueError("Source task allowlist differs from the persisted bank.")
+        try:
+            with self._db:
+                self._db.execute("CREATE TABLE IF NOT EXISTS metadata (key TEXT PRIMARY KEY, value TEXT)")
+                self._db.execute("CREATE TABLE IF NOT EXISTS memories (id TEXT, revision INTEGER, fingerprint TEXT, payload TEXT, PRIMARY KEY(id, revision))")
+                self._db.execute("""CREATE TABLE IF NOT EXISTS evidence (
+                    sequence INTEGER PRIMARY KEY AUTOINCREMENT, memory_id TEXT, content_version INTEGER,
+                    case_id TEXT, task_id TEXT, source TEXT, outcome TEXT, evidence_id TEXT,
+                    UNIQUE(memory_id, content_version, case_id))""")
+                existing = self._db.execute("SELECT value FROM metadata WHERE key='source_tasks'").fetchone()
+                if existing is None:
+                    if not source_task_ids:
+                        raise ValueError("Explicit training/development source task allowlist is required.")
+                    self._db.execute("INSERT INTO metadata VALUES ('source_tasks', ?)",
+                                     (json.dumps(sorted(set(source_task_ids))),))
+                    self._db.execute("INSERT INTO metadata VALUES ('frozen', 'false')")
+                elif source_task_ids is not None and set(json.loads(existing[0])) != set(source_task_ids):
+                    raise ValueError("Source task allowlist differs from the persisted bank.")
+
+            with self._db:
+                from dataclasses import asdict
+                config_json = json.dumps(asdict(self.reuse_config), sort_keys=True)
+                stored = self._db.execute("SELECT value FROM metadata WHERE key='reuse_config'").fetchone()
+                if stored is None:
+                    self._db.execute("INSERT INTO metadata VALUES ('reuse_config', ?)", (config_json,))
+                elif reuse_config is not None and stored[0] != config_json:
+                    raise ValueError("Reuse configuration differs from persisted bank.")
+                else:
+                    self.reuse_config = ReuseConfig(**json.loads(stored[0]))
+
+        except Exception:
+            self._db.close()
+            raise
 
     def close(self):
         self._db.close()
@@ -190,7 +218,7 @@ class PolicyMemoryBank:
                              (memory.memory_id, 1, fingerprint, memory.model_dump_json()))
             return memory
 
-    def review(self, memory_id, *, reviewer, activate):
+    def review(self, memory_id, *, reviewer, activate, expected_revision=None):
         if not reviewer:
             raise ValueError("Trusted reviewer identity is required.")
         with self._lock, self._db:
@@ -201,6 +229,8 @@ class PolicyMemoryBank:
             if row is None:
                 raise KeyError(memory_id)
             previous = PolicyMemory.model_validate_json(row[0])
+            if expected_revision is not None and expected_revision != previous.revision:
+                raise ValueError("Memory revision conflict.")
             revision = previous.model_copy(update={
                 "revision": previous.revision + 1, "reviewer": reviewer,
                 "status": "active" if activate else "revoked",
@@ -226,7 +256,19 @@ class PolicyMemoryBank:
             raise KeyError((memory_id, revision))
         return PolicyMemory.model_validate_json(row[0])
 
-    def retrieve(self, *, context, query="", error_codes=(), limit=3, satisfied_preconditions=()):
+    def retrieve(self, *, context, query="", error_codes=(), limit=3, satisfied_preconditions=(),
+                 facts=None, conservative=True):
+        if conservative:
+            return self.select_with_evidence(
+                context=context, query=query, error_codes=error_codes, limit=limit,
+                satisfied_preconditions=satisfied_preconditions, facts=facts,
+            )[0]
+        return self._legacy_retrieve(
+            context=context, query=query, error_codes=error_codes, limit=limit,
+            satisfied_preconditions=satisfied_preconditions,
+        )
+
+    def _legacy_retrieve(self, *, context, query="", error_codes=(), limit=3, satisfied_preconditions=()):
         if limit < 0:
             raise ValueError("limit must be nonnegative")
         with self._lock:
@@ -246,6 +288,160 @@ class PolicyMemoryBank:
         return sorted(candidates, key=lambda memory: (
             -len(terms & set(re.findall(r"\w+", memory.summary.lower()))), memory.memory_id
         ))[:limit]
+
+
+    def _append_revision(self, previous, **changes):
+        revised = PolicyMemory.model_validate(previous.model_copy(update={
+            **changes, "revision": previous.revision + 1,
+        }).model_dump())
+        fingerprint = sha256(revised.model_dump_json().encode()).hexdigest()
+        self._db.execute("INSERT INTO memories VALUES (?,?,?,?)",
+                         (revised.memory_id, revised.revision, fingerprint, revised.model_dump_json()))
+        return revised
+
+    def add_evidence(self, memory_id, *, case_id, task_id, evidence_id, outcome, source,
+                     content_version=None):
+        if not all((case_id, task_id, evidence_id)) or outcome not in {"support", "contradict"}:
+            raise ValueError("Explicit case, task, evidence and outcome are required.")
+        if source not in {"human_verified", "validator_verified", "unverified"}:
+            raise ValueError("Unknown evidence source.")
+        with self._lock, self._db:
+            self._db.execute("BEGIN IMMEDIATE")
+            self._require_mutable()
+            memory = self.get(memory_id)
+            if content_version is not None and content_version != memory.content_version:
+                raise ValueError("Evidence targets a stale rule content version.")
+            allowed = json.loads(self._db.execute("SELECT value FROM metadata WHERE key='source_tasks'").fetchone()[0])
+            if task_id not in allowed:
+                raise ValueError("Evidence task is outside the source allowlist.")
+            values = (memory_id, memory.content_version, case_id, task_id, source, outcome, evidence_id)
+            old = self._db.execute(
+                "SELECT task_id, source, outcome, evidence_id FROM evidence WHERE memory_id=? AND content_version=? AND case_id=?",
+                values[:3],
+            ).fetchone()
+            if old is not None:
+                if tuple(old) != values[3:]:
+                    raise ValueError("Conflicting evidence for an existing independent case.")
+                return
+            repeated = self._db.execute(
+                "SELECT case_id FROM evidence WHERE memory_id=? AND content_version=? AND evidence_id=?",
+                (memory_id, memory.content_version, evidence_id),
+            ).fetchone()
+            if repeated is not None:
+                raise ValueError("Evidence reference already used by another case.")
+            self._db.execute(
+                "INSERT INTO evidence(memory_id,content_version,case_id,task_id,source,outcome,evidence_id) VALUES (?,?,?,?,?,?,?)",
+                values,
+            )
+
+    def refresh(self, memory_id, *, expected_revision):
+        with self._lock, self._db:
+            self._db.execute("BEGIN IMMEDIATE")
+            self._require_mutable()
+            previous = self.get(memory_id)
+            if previous.revision != expected_revision:
+                raise ValueError("Memory revision conflict.")
+            cutoff = self._db.execute(
+                "SELECT COALESCE(MAX(sequence),0) FROM evidence WHERE memory_id=? AND content_version=?",
+                (memory_id, previous.content_version),
+            ).fetchone()[0]
+            return self._append_revision(previous, evidence_cutoff=cutoff)
+
+    def revise_rule(self, memory_id, *, expected_revision, summary, conditions, conclusion, action,
+                    allowed_operations=None, forbidden_operations=None, preconditions=None):
+        if not summary:
+            raise ValueError("A corrected summary is required.")
+        with self._lock, self._db:
+            self._db.execute("BEGIN IMMEDIATE")
+            self._require_mutable()
+            previous = self.get(memory_id)
+            if previous.revision != expected_revision:
+                raise ValueError("Memory revision conflict.")
+            return self._append_revision(
+                previous, summary=summary, conditions=conditions, conclusion=conclusion, action=action,
+                allowed_operations=previous.allowed_operations if allowed_operations is None else tuple(allowed_operations),
+                forbidden_operations=previous.forbidden_operations if forbidden_operations is None else tuple(forbidden_operations),
+                preconditions=previous.preconditions if preconditions is None else tuple(preconditions),
+                status="pending", reviewer=None, content_version=previous.content_version + 1,
+                evidence_cutoff=0,
+            )
+
+    def abstract(self, memory_ids):
+        with self._lock:
+            proposal = abstract_memories([self.get(memory_id) for memory_id in memory_ids])
+            proposal = proposal.model_copy(update={
+                "memory_id": uuid4().hex, "created_at": datetime.now(timezone.utc).isoformat(),
+            })
+            return self.propose(proposal)
+
+    def evidence_for(self, memory_id, *, revision=None):
+        """Return the exact source references included in a historical refresh."""
+        with self._lock:
+            memory = self.get(memory_id, revision=revision)
+            rows = self._db.execute(
+                """SELECT case_id, task_id, source, outcome, evidence_id FROM evidence
+                   WHERE memory_id=? AND content_version=? AND sequence<=? ORDER BY sequence""",
+                (memory_id, memory.content_version, memory.evidence_cutoff),
+            )
+            return [dict(zip(("case_id", "task_id", "source", "outcome", "evidence_id"), row))
+                    for row in rows]
+
+    def _evidence_counts(self, memory):
+        rows = self._db.execute(
+            """SELECT outcome, COUNT(*) FROM evidence
+               WHERE memory_id=? AND content_version=? AND sequence<=?
+               AND source IN ('human_verified','validator_verified') GROUP BY outcome""",
+            (memory.memory_id, memory.content_version, memory.evidence_cutoff),
+        )
+        counts = dict(rows)
+        return counts.get("support", 0), counts.get("contradict", 0)
+
+    def select_with_evidence(self, *, context, query="", error_codes=(), limit=3,
+                             satisfied_preconditions=(), facts=None):
+        if limit < 0:
+            raise ValueError("limit must be nonnegative")
+        facts = facts or {}
+        with self._lock:
+            memories = self._latest()
+            matched = [
+                memory for memory in memories
+                if memory.status == "active" and memory.context == context
+                and set(memory.preconditions) <= set(satisfied_preconditions)
+                and all(facts.get(key) == value for key, value in memory.conditions.items())
+                and (not error_codes or set(memory.error_codes) & set(error_codes))
+            ]
+            accepted, decisions = [], []
+            for memory in memories:
+                support, contradiction = self._evidence_counts(memory)
+                confidence = confidence_lower_bound(support, contradiction, self.reuse_config.quantile)
+                reason = "adopted"
+                if memory not in matched:
+                    reason = "inactive_or_condition_mismatch"
+                elif (compare_rules(memory, memory) in {"conflict", "unknown"}
+                      or any(compare_rules(memory, other) in {"conflict", "unknown"}
+                             for other in matched if other.memory_id != memory.memory_id)):
+                    reason = "conflicting_or_unknown_rule"
+                elif support + contradiction < self.reuse_config.minimum_cases:
+                    reason = "insufficient_evidence"
+                elif confidence < self.reuse_config.threshold:
+                    reason = "low_confidence"
+                if reason == "adopted":
+                    accepted.append(memory)
+                decisions.append({
+                    "memory_id": memory.memory_id, "revision": memory.revision,
+                    "content_version": memory.content_version, "support": support,
+                    "contradictions": contradiction, "confidence": confidence,
+                    "threshold": self.reuse_config.threshold, "quantile": self.reuse_config.quantile,
+                    "reason": reason,
+                })
+            terms = set(re.findall(r"\w+", query.lower()))
+            accepted.sort(key=lambda item: (-len(terms & set(re.findall(r"\w+", item.summary.lower()))), item.memory_id))
+            selected = accepted[:limit]
+            selected_ids = {item.memory_id for item in selected}
+            for decision in decisions:
+                if decision["reason"] == "adopted" and decision["memory_id"] not in selected_ids:
+                    decision["reason"] = "retrieval_limit"
+            return selected, decisions
 
 
 def memory_from_security_event(*, context, task_id, event_id, error_codes):

@@ -1,11 +1,17 @@
 """Task-scoped policy memory selection and prompt context."""
 
 import json
+from contextvars import ContextVar
+from datetime import datetime, timezone
+from uuid import uuid4
+
+MEMORY_SELECTION = ContextVar("policy_memory_selection", default=None)
 
 from .policy_memory import context_from_task
 
 
 def select_policy_memories(bank, task_spec, tools, session, *, query="", error_codes=()):
+    MEMORY_SELECTION.set(None)
     if bank is None:
         return []
     if task_spec is None or task_spec.get("task_id") != session.task_id:
@@ -14,7 +20,20 @@ def select_policy_memories(bank, task_spec, tools, session, *, query="", error_c
     if session.user_identity is None or dict(session.user_identity) != identity:
         raise ValueError("Memory task identity differs from the active session.")
     context = context_from_task(task_spec, tools)
-    return bank.retrieve(context=context, query=query, error_codes=error_codes)
+    memories, decisions = bank.select_with_evidence(
+        context=context, query=query, error_codes=error_codes,
+        facts=task_spec.get("policy_memory_facts", {}),
+    )
+    selection = {
+        "selection_id": uuid4().hex, "timestamp": datetime.now(timezone.utc).isoformat(),
+        "session_id": session.session_id, "task_id": session.task_id,
+        "policy_version": session.policy_version,
+        "fallback": not memories, "decisions": decisions,
+    }
+    with session._lock:
+        session.memory_reuse_events.append(selection)
+    MEMORY_SELECTION.set(selection)
+    return memories
 
 
 def memory_references(memories):

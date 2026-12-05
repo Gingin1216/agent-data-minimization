@@ -38,7 +38,13 @@ def lesson(**changes):
 
 def active(bank, memory=None):
     proposal = bank.propose(memory or lesson())
-    return bank.review(proposal.memory_id, reviewer="trusted-reviewer", activate=True)
+    reviewed = bank.review(proposal.memory_id, reviewer="trusted-reviewer", activate=True)
+    for index in range(20):
+        bank.add_evidence(
+            reviewed.memory_id, case_id=f"case-{index}", task_id="train-1",
+            evidence_id=f"verified-{index}", outcome="support", source="validator_verified",
+        )
+    return bank.refresh(reviewed.memory_id, expected_revision=reviewed.revision)
 
 
 def make_session():
@@ -51,15 +57,15 @@ def test_persistent_review_revision_dedup_revoke_and_freeze(tmp_path):
     path = tmp_path / "memories.sqlite"
     bank = PolicyMemoryBank(path, source_task_ids=["train-1"])
     pending = bank.propose(lesson())
-    assert bank.retrieve(context=CONTEXT) == []
+    assert bank.retrieve(conservative=False, context=CONTEXT) == []
     assert bank.propose(lesson()).memory_id == pending.memory_id
     reviewed = bank.review(pending.memory_id, reviewer="reviewer", activate=True)
     assert reviewed.revision == 2
     bank.close()
     bank = PolicyMemoryBank(path)
-    assert bank.retrieve(context=CONTEXT)[0] == reviewed
+    assert bank.retrieve(conservative=False, context=CONTEXT)[0] == reviewed
     bank.review(reviewed.memory_id, reviewer="reviewer", activate=False)
-    assert not bank.retrieve(context=CONTEXT)
+    assert not bank.retrieve(conservative=False, context=CONTEXT)
     assert bank.get(reviewed.memory_id, revision=2) == reviewed
     bank.freeze()
     with pytest.raises(ValueError, match="frozen"):
@@ -81,8 +87,8 @@ def test_persistent_review_revision_dedup_revoke_and_freeze(tmp_path):
 def test_context_mismatch_excludes_memory(field, value):
     bank = PolicyMemoryBank(source_task_ids=["train-1"])
     active(bank)
-    assert bank.retrieve(context=CONTEXT)
-    assert not bank.retrieve(context=CONTEXT.model_copy(update={field:value}))
+    assert bank.retrieve(conservative=False, context=CONTEXT)
+    assert not bank.retrieve(conservative=False, context=CONTEXT.model_copy(update={field:value}))
     bank.close()
 
 
@@ -90,9 +96,9 @@ def test_preconditions_and_diagnostic_filter_are_required():
     bank = PolicyMemoryBank(source_task_ids=["train-1"])
     memory = lesson().model_copy(update={"preconditions":("selected_key_verified",)})
     active(bank, memory)
-    assert not bank.retrieve(context=CONTEXT)
-    assert bank.retrieve(context=CONTEXT, satisfied_preconditions=["selected_key_verified"])
-    assert not bank.retrieve(context=CONTEXT, error_codes=["invalid_json"],
+    assert not bank.retrieve(conservative=False, context=CONTEXT)
+    assert bank.retrieve(conservative=False, context=CONTEXT, satisfied_preconditions=["selected_key_verified"])
+    assert not bank.retrieve(conservative=False, context=CONTEXT, error_codes=["invalid_json"],
                              satisfied_preconditions=["selected_key_verified"])
     bank.close()
 
@@ -101,7 +107,7 @@ def test_conflicting_active_guidance_is_suppressed():
     bank = PolicyMemoryBank(source_task_ids=["train-1"])
     active(bank)
     active(bank, lesson(evidence_ids=("different",), reviewed_lesson="Use another argument convention."))
-    assert not bank.retrieve(context=CONTEXT)
+    assert not bank.retrieve(conservative=False, context=CONTEXT)
     bank.close()
 
 
@@ -145,7 +151,7 @@ def test_initial_generation_uses_memory_and_audits_revision():
         generate_security_policy("Read", session=session, memory_bank=bank, task_spec=TASK)
     assert "POLICY_MEMORY_SUGGESTIONS" in model.call_args.args[1]
     event = next(event for event in session.policy_events if event.state == PolicyState.GENERATED)
-    assert event.details["memory_references"] == [{"memory_id":memory.memory_id,"revision":2}]
+    assert event.details["memory_references"] == [{"memory_id":memory.memory_id,"revision":memory.revision}]
     bank.close()
 
 

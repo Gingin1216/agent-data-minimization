@@ -1,5 +1,6 @@
 """Progent security policy and DataScope verification APIs."""
 
+from .policy_evolution import ReuseConfig, confidence_lower_bound, compare_rules
 from .policy_memory import (
     MemoryContext, PolicyMemory, PolicyMemoryBank, context_from_task, memory_from_feedback,
     memory_from_trace, memory_from_policy_record, memory_from_approval, memory_from_security_event,
@@ -69,6 +70,7 @@ from .runtime_authorization import (
 from .task_scope_comparator import compare_task_scopes
 
 __all__ = [
+    "ReuseConfig", "confidence_lower_bound", "compare_rules",
     "MemoryContext", "PolicyMemory", "PolicyMemoryBank", "context_from_task",
     "memory_from_feedback", "memory_from_trace", "memory_from_policy_record",
     "memory_from_approval", "memory_from_security_event", "repair_security_policy",

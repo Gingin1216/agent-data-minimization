@@ -64,10 +64,10 @@ def append_policy_event(session, candidate_id, base_version, state, source, **de
         return event
 
 
-def begin_candidate(session, candidate, base_version, source, *, memory_refs=()):
+def begin_candidate(session, candidate, base_version, source, *, memory_refs=(), memory_selection=None):
     candidate_id = uuid4().hex
     append_policy_event(session, candidate_id, base_version, PolicyState.GENERATED,
-                        source, candidate=candidate, memory_references=list(memory_refs))
+                        source, candidate=candidate, memory_references=list(memory_refs), memory_selection=memory_selection)
     append_policy_event(session, candidate_id, base_version, PolicyState.VALIDATING, source)
     return candidate_id
 

@@ -14,7 +14,7 @@ from .policy_record import (
     AuthorizationSnapshot, PolicyRecord, PolicySession, PolicyVersionConflict, ValidationIssue,
     get_authorization_snapshot, publish_policy,
 )
-from .policy_generator import select_policy_memories, add_memory_context, memory_references
+from .policy_generator import MEMORY_SELECTION, select_policy_memories, add_memory_context, memory_references
 from .policy_repair import repair_security_policy
 from .policy_updater import prepare_update_context
 from .policy_type_check import security_policy_type_check as validate_policy_types
@@ -57,7 +57,7 @@ def _audited_generation(source):
 
 
 def _begin_attempt(session, candidate, base_version, source, memory_refs=()):
-    candidate_id = begin_candidate(session, candidate, base_version, source, memory_refs=memory_refs)
+    candidate_id = begin_candidate(session, candidate, base_version, source, memory_refs=memory_refs, memory_selection=MEMORY_SELECTION.get())
     _CANDIDATE_CONTEXT.set((candidate_id, base_version, source))
     return candidate_id
 

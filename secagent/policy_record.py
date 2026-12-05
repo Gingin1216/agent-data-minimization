@@ -81,6 +81,7 @@ class PolicySession:
     records: List[PolicyRecord] = field(default_factory=list)
     decision_traces: List[Any] = field(default_factory=list)
     policy_events: List[Any] = field(default_factory=list)
+    memory_reuse_events: List[Any] = field(default_factory=list)
     _candidate_states: Dict[str, PolicyState] = field(default_factory=dict, init=False, repr=False)
     _active_candidate_id: Optional[str] = field(default=None, init=False, repr=False)
     _snapshot: Optional[AuthorizationSnapshot] = field(default=None, init=False, repr=False)
