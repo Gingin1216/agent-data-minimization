@@ -1,0 +1,18 @@
+{
+  "original_files_rechecked": 74,
+  "original_SHA256_unchanged": true,
+  "requests": 222,
+  "tokens": 245190,
+  "new_model_calls": 0,
+  "linux_tests": {
+    "passed": 145,
+    "failed": 0,
+    "existing_warnings": 3
+  },
+  "delivery_tests": {
+    "passed": 13,
+    "failed": 0
+  },
+  "code_scope": "personal archive and report helpers only",
+  "delivery_checks_passed": 13
+}

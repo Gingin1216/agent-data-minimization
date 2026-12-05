@@ -1,0 +1,10 @@
+test_budget (__main__.ArchiveTests.test_budget) ... ok
+test_no_new_API (__main__.ArchiveTests.test_no_new_API) ... ok
+test_seven (__main__.ArchiveTests.test_seven) ... ok
+test_sources (__main__.ArchiveTests.test_sources) ... ok
+test_thirty (__main__.ArchiveTests.test_thirty) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.030s
+
+OK

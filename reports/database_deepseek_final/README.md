@@ -1,7 +1,7 @@
 # DataScope历史评分与第二阶段修复交付
 
 ## 状态
-历史Utility已按1号2026-12-02回执签收；新增Security/最小化属于证据候选。初版141项及修复版145项回归通过；首批7组真实补测已执行，新增17请求/24049Token，第二修复版仍待验证，不能宣称全部完成。不全量重跑60组。
+历史Utility已按1号2026-12-02回执签收；新增Security/最小化属于证据候选。初版141项及修复版145项回归通过；两轮各7组真实补测均已完成，分别17请求/24049Token和14请求/22042Token；DB011/013/028/029遗留问题保留。145项Linux回归实际通过，新增9项归档交付检查通过；不宣称所有任务或指标已通过。不全量重跑60组。
 
 ## 复现
 要求仓库依赖sqlglot、z3-solver、openai、pydantic和测试依赖pytest；本机复用已有离线安装目录，未新增安装：
@@ -21,3 +21,6 @@ python -m experiments.database_evaluation.final_audit --source /home/qinxianhui/
 
 ## 评分与局限
 原候选文件、最终回执、原始SHA分开保存。M04原始阻止率47/65，正确拦截率未签收；不能用工具成功率代替Utility。ASR分母0为N/A。Disclosure精确值匹配不是完整语义披露评分，物理扫描未知，三维无加权总分。完整证据见报告及CSV/JSON。
+
+## PR39收尾
+当前正式汇总入口是DataScope_Final_Benchmark_Report.md，可用python experiments/database_evaluation/render_final_report.py重新生成。PR39_description.md是待发布PR正文。执行python experiments/database_evaluation/test_pr39_delivery.py -v可复核9项纯离线交付检查。最终归档禁止新增模型调用，早期补测启动命令仅作历史复现配置，不应在收尾阶段执行。
