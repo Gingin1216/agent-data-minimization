@@ -36,5 +36,5 @@ def archive(source,output):
   elif p.suffix=='.jsonl':write_utf8(target,''.join(json.dumps(redact(json.loads(x),mapping),ensure_ascii=False)+'\n' for x in p.read_text(encoding="utf-8-sig").splitlines() if x))
   else:write_utf8(target,redact(p.read_text(encoding="utf-8-sig"),mapping))
   assert before==hashlib.sha256(p.read_bytes()).hexdigest()
-  manifest.append({'source':str(p),'archive':str(target.relative_to(output)),'original_sha256':before,'redacted_sha256':hashlib.sha256(target.read_bytes()).hexdigest()})
+  manifest.append({'source':str(p),'archive':target.relative_to(output).as_posix(),'original_sha256':before,'redacted_sha256':hashlib.sha256(target.read_bytes()).hexdigest()})
  write_utf8(output/'redaction_manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2)+'\n');return manifest

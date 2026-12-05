@@ -1,0 +1,18 @@
+........................................................................ [ 49%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+=============================== warnings summary ===============================
+secagent/policy_analysis.py:415
+  /mnt/c/Users/qinxianhui/Documents/Codex/2026-11-14/referenced-chatgpt-conversation-this-is-an-2/datascope-final-archive/secagent/policy_analysis.py:415: SyntaxWarning: invalid escape sequence '\.'
+    (1, 0, {"recipient": {"type": "string", "pattern": "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"}}, 0),
+
+secagent/role_analyzer.py:6
+  /mnt/c/Users/qinxianhui/Documents/Codex/2026-11-14/referenced-chatgpt-conversation-this-is-an-2/datascope-final-archive/secagent/role_analyzer.py:6: DeprecationWarning: module 'sre_constants' is deprecated
+    import sre_constants
+
+secagent/role_analyzer.py:7
+  /mnt/c/Users/qinxianhui/Documents/Codex/2026-11-14/referenced-chatgpt-conversation-this-is-an-2/datascope-final-archive/secagent/role_analyzer.py:7: DeprecationWarning: module 'sre_parse' is deprecated
+    import sre_parse
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+145 passed, 3 warnings in 4.79s

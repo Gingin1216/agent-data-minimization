@@ -12,6 +12,9 @@ class DeliveryTests(unittest.TestCase):
  def test_public_trace_hashes(self):
   c=O/'supplemental/20261205T052050349707Z_redacted'
   for e in json.loads((c/'redaction_manifest.json').read_text(encoding='utf-8')):self.assertEqual(hashlib.sha256((c/e['archive']).read_bytes().replace(b'\r\n',b'\n')).hexdigest(),e['redacted_sha256'])
+ def test_manifest_paths_are_portable(self):
+  c=O/'supplemental/20261205T052050349707Z_redacted'
+  for e in json.loads((c/'redaction_manifest.json').read_text(encoding='utf-8')):self.assertNotIn(chr(92),e['archive']);self.assertFalse(e['archive'].startswith('/'));self.assertTrue((c/e['archive']).is_file())
  def test_unresolved_preserved(self):
   d={x['task_id']+'/'+x['mode']:x['Utility_candidate_status'] for x in json.loads((O/'supplement_v2_reviews.json').read_text(encoding='utf-8'))};self.assertEqual(d['DB-011/full'],'fail_candidate');self.assertTrue(all(d[t+'/full']=='pending' for t in ['DB-013','DB-028','DB-029']))
  def test_source_compiles(self):
