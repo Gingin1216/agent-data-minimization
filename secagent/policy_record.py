@@ -41,6 +41,7 @@ class PolicyRecord:
     authorized_file_scopes_initialized: bool = False
     forbidden_file_scopes_initialized: bool = False
     required_file_scopes_initialized: bool = False
+    file_authorization_metadata: dict = field(default_factory=dict)
 
     def to_dict(self) -> dict:
         """Return a JSON-ready record, describing legacy Python predicates by name."""
@@ -73,6 +74,7 @@ class AuthorizationSnapshot:
     authorized_file_scopes_initialized: bool = False
     forbidden_file_scopes_initialized: bool = False
     required_file_scopes_initialized: bool = False
+    file_authorization_metadata: dict = field(default_factory=dict)
     forbidden_data_scopes_initialized: bool = False
 
 
@@ -166,6 +168,7 @@ def publish_policy(
     authorized_file_scopes: Optional[Iterable[Mapping[str, Any]]] = None,
     forbidden_file_scopes: Optional[Iterable[Mapping[str, Any]]] = None,
     required_file_scopes: Optional[Iterable[Mapping[str, Any]]] = None,
+    file_authorization_metadata: Optional[Mapping[str, Any]] = None,
     source: str = "manual",
     candidate: Any = None,
     status: str = "unverified",
@@ -204,7 +207,7 @@ def publish_policy(
                               for name, rules in expected_rules.items()}
             if prepared != expected_rules or any(value is not None for value in (
                 authorized_data_scopes, forbidden_data_scopes, required_data_scopes,
-                authorized_file_scopes, forbidden_file_scopes, required_file_scopes,
+                authorized_file_scopes, forbidden_file_scopes, required_file_scopes, file_authorization_metadata,
             )):
                 raise ValueError("Model publication differs from validated tool rules or trusted scopes.")
         scopes = previous.authorized_data_scopes
@@ -234,6 +237,7 @@ def publish_policy(
             return copied
 
         file_fields = {
+            "file_authorization_metadata": deepcopy(dict(file_authorization_metadata)) if file_authorization_metadata is not None else deepcopy(previous.file_authorization_metadata),
             "authorized_file_scopes": normalize_files(authorized_file_scopes, previous.authorized_file_scopes),
             "forbidden_file_scopes": normalize_files(forbidden_file_scopes, previous.forbidden_file_scopes, forbidden=True),
             "required_file_scopes": normalize_files(required_file_scopes, previous.required_file_scopes),

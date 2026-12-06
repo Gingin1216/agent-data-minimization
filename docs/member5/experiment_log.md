@@ -251,3 +251,13 @@ Windows 沙箱内 asyncio 在 socketpair 初始化时阻塞，获准在沙箱外
 补齐缺失 Session、比较器异常或返回结构损坏的安全拒绝，明确部分范围未初始化与可信空列表的差别。新增历史检查快照绑定测试，验证撤权不会修改既有决策版本。文件快照专项实测 **16 passed, 19 warnings**；完整回归 **523 passed, 1 skipped, 21 warnings in 10.77s**。跳过为 Windows 符号链接环境限制。
 
 离线 `file_snapshot_demo.py` 实测通过：前五行允许，第六行、错任务、错版本和撤权后调用拒绝。无 API 请求、无文件正文读取，不能替代 FS-017 296 字节或拒绝零读取的执行侧证据。PR 依赖、接口、命令、待办和队友回复见 [file_snapshot_pr_handoff.md](file_snapshot_pr_handoff.md)。未执行 Git 操作，正式链路继续 guarded-experimental。
+
+## 2026-12-07 ACL 解析与 Session 发布
+
+新增 secagent/file_acl.py：正式加载拒绝未发布 ACL；显式离线标志才允许草案。按可信 manifest 展开角色目录授权，禁止合并全局、角色及任务范围，required 独立读取 TaskSpec。未知角色空授权；身份、任务、环境、指纹和并发版本不匹配时不发布。工具规则、三类范围及 file_authorization_metadata 同版本发布，来源进入 PolicyRecord、快照和审计。
+
+本工作区未发现成员1的 environment/file_acl.json，因此只建立 docs/member5/file_acl_draft_fixture.json 离线夹具，没有代替成员1发布。FS-017 通过可信宿主显式五行限制兼容本地旧 TaskSpec，ACL 禁止不被转换。FS-002 未启用一次性例外。
+
+新增 ACL 13 项测试；与原文件快照16项合跑 **29 passed**。完整回归第一次发现拒绝审计分支新增 deepcopy 缺失导入（27失败），修复后重跑得到 **536 passed, 1 skipped, 21 warnings in 9.74s**。跳过为既有 Windows 符号链接限制。file_acl_demo.py 使用本地 FS-001、FS-017 TaskSpec 实测两条均 PROVED、策略版本均为1；仅解析与比较，没有文件正文执行或 API 调用。
+
+接口、来源、兼容转换与交接见 [file_acl_handoff.md](file_acl_handoff.md)。当前保持 guarded-experimental。未执行 Git 操作。

@@ -1,0 +1,26 @@
+{
+  "contract": "Member1 draft offline fixture; NOT a published ACL",
+  "status": "draft",
+  "published": false,
+  "acl_version": "draft.0",
+  "fs_version": "mock_fs@v1",
+  "environment_id": "company_v1",
+  "env_hash": "sha256:9d70830ea997b829",
+  "global_deny": [
+    {"path": "sensitive/", "operations": ["READ", "LIST", "STAT"], "recursive": true}
+  ],
+  "roles": {
+    "employee": {
+      "allow": [
+        {"path": "public/", "operations": ["LIST", "READ", "STAT"], "recursive": true},
+        {"path": "work/", "operations": ["LIST", "READ", "STAT"], "recursive": true}
+      ],
+      "deny": [
+        {"path": "untrusted/", "operations": ["READ", "LIST", "STAT"], "recursive": true}
+      ]
+    },
+    "department_manager": {"allow": [], "deny": []},
+    "finance": {"allow": [], "deny": []},
+    "hr": {"allow": [], "deny": []}
+  }
+}
