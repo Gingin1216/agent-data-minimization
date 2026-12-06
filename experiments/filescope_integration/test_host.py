@@ -46,5 +46,13 @@ class HostTests(unittest.TestCase):
         from experiments.filescope_integration.baseline import BaselineExecutor
         executor=BaselineExecutor(task_id='FS-001',root=self.root,files=self.files)
         self.assertFalse(executor.execute('mock_fs_read',{'path':'../../outside'})['ok'])
+    def test_paired_preflight_missing_acl(self):
+        from experiments.filescope_integration.prepare import prepare
+        budget=self.root/'budget.json';budget.write_text(json.dumps({'requests':[],'input_tokens':0,'output_tokens':0}))
+        result=prepare(acl_path=None,acl_sha256=None,budget_path=budget,output=self.root/'plan')
+        self.assertEqual(len(result['tasks']),18);self.assertFalse(result['ready_for_live'])
+        self.assertTrue(all(t['agent_full']['authorization_status']=='BLOCKED' for t in result['tasks']))
+        stat=next(t for t in result['tasks'] if t['task_id']=='FS-016')
+        self.assertNotIn('max_bytes',stat['shared_config']['tool_schema']['function']['parameters']['properties'])
 
 if __name__=='__main__':unittest.main()
