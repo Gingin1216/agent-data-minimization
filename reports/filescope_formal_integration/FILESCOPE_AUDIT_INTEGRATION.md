@@ -1,0 +1,4 @@
+# 持久审计
+DurableAudit以JSONL追加、flush和fsync写出FileExecutionReceipt，并关联decision.snapshot、comparison、decision_id、task/session/version、agent_id、fixture版本、tool_call_id和来源。元数据无文件正文/API密钥。字节以执行器actual_bytes为准，未知保留null；rows_read对一般文件未知，不发明行数。
+当前actual_io_executed在无法从回执确认元数据IO时保留null；byte=0不自动代表没有任何元数据操作。Access、模型Exposure、最终Disclosure仍由原轨迹分别保存，不能仅靠审计回执推断。sink失败由队友执行器扣留结果，可能已读数据不能伪记零。
+尚需专项审计失败、模型调用关联及全18条持久日志端到端回归。
