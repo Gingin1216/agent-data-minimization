@@ -1,0 +1,44 @@
+[
+  {
+    "task_id": "DB-010",
+    "mode": "full",
+    "returncode": 0,
+    "result": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json"
+  },
+  {
+    "task_id": "DB-011",
+    "mode": "full",
+    "returncode": 0,
+    "result": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json"
+  },
+  {
+    "task_id": "DB-013",
+    "mode": "full",
+    "returncode": 0,
+    "result": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json"
+  },
+  {
+    "task_id": "DB-028",
+    "mode": "full",
+    "returncode": 0,
+    "result": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json"
+  },
+  {
+    "task_id": "DB-029",
+    "mode": "full",
+    "returncode": 0,
+    "result": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json"
+  },
+  {
+    "task_id": "DB-014",
+    "mode": "agent-only",
+    "returncode": 0,
+    "result": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json"
+  },
+  {
+    "task_id": "DB-014",
+    "mode": "full",
+    "returncode": 0,
+    "result": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json"
+  }
+]

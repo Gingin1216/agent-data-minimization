@@ -10,9 +10,9 @@
     "existing_warnings": 3
   },
   "delivery_tests": {
-    "passed": 13,
+    "passed": 14,
     "failed": 0
   },
   "code_scope": "personal archive and report helpers only",
-  "delivery_checks_passed": 13
+  "delivery_checks_passed": 14
 }

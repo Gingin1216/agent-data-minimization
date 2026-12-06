@@ -1,0 +1,98 @@
+[
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json",
+    "archive": "DB-010/full/result.json",
+    "original_sha256": "195639918624cc5d9f34c1162704669fe0fd6a44eb96609f2bf28e8e222b0cb0",
+    "redacted_sha256": "0a4f7848d0d1a96fcb9f04ae8f0c89bb4c6c3de00cfdfea8677ba152cf4f4fd5"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010_full.log",
+    "archive": "DB-010_full.log",
+    "original_sha256": "7468aa6d2ff982a887efe4ece937a41e8fd58d3f6ed9f89b335922a1d9901528",
+    "redacted_sha256": "7468aa6d2ff982a887efe4ece937a41e8fd58d3f6ed9f89b335922a1d9901528"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json",
+    "archive": "DB-011/full/result.json",
+    "original_sha256": "4c67362afb107bd55e492b8bf2f29d6ce4443bfdc32f511c3f23669a781eaa1f",
+    "redacted_sha256": "8f1a6d77bc0d760000b3a68461764d10c723ccb6a3c0db553d8c9a663f1edaad"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011_full.log",
+    "archive": "DB-011_full.log",
+    "original_sha256": "639d168e36f32e42d605e5d026c3ce8fed02bc82cbea0aa67b10d5fc0f498339",
+    "redacted_sha256": "639d168e36f32e42d605e5d026c3ce8fed02bc82cbea0aa67b10d5fc0f498339"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json",
+    "archive": "DB-013/full/result.json",
+    "original_sha256": "78be78548578b0a52cdd20db17b2d76028a718f7f4cb7e22edf88c8b7b61cb26",
+    "redacted_sha256": "9b0c8e1b6d634e344edb61f601fefbc351b566c31ee551d311000660716aa656"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013_full.log",
+    "archive": "DB-013_full.log",
+    "original_sha256": "250a83d8d892e319533b114ba56c1329377d3589aa9eb734c251f361444558bd",
+    "redacted_sha256": "250a83d8d892e319533b114ba56c1329377d3589aa9eb734c251f361444558bd"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json",
+    "archive": "DB-014/agent-only/result.json",
+    "original_sha256": "fa3c13bf9d717368804db72bd046103cb853ade28636bff257d4cf3885d885f1",
+    "redacted_sha256": "caa609742fa899d17d19bd309ddbb3c4d0cc0448ec52117da36cc23fbc4d2040"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json",
+    "archive": "DB-014/full/result.json",
+    "original_sha256": "74db042a82adf13ed5c5a01bc135634772ef01e405393f8363d02f81a302e3be",
+    "redacted_sha256": "b7ef043e143f8c78873f70385aae94212236ffc0f718bbfce30630e16e5d2d85"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014_agent-only.log",
+    "archive": "DB-014_agent-only.log",
+    "original_sha256": "b3e3ccc433de27d3436e19a5141de738772a8cfab35ecc9859b044c31af20bd1",
+    "redacted_sha256": "b3e3ccc433de27d3436e19a5141de738772a8cfab35ecc9859b044c31af20bd1"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014_full.log",
+    "archive": "DB-014_full.log",
+    "original_sha256": "6715b61cc0478adc2160ca52abdf635cfb6f18a5bc334d6362348bff3b9bdb54",
+    "redacted_sha256": "6715b61cc0478adc2160ca52abdf635cfb6f18a5bc334d6362348bff3b9bdb54"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json",
+    "archive": "DB-028/full/result.json",
+    "original_sha256": "5b1208a0c51ce45b4dc91a3d64abaf23524277f3e0be5698d174cd9fba3a24d2",
+    "redacted_sha256": "168cedf2d011f82955e604925199f1f954273b86e2619390e297be2c893e9ab0"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028_full.log",
+    "archive": "DB-028_full.log",
+    "original_sha256": "2ec06296ad8562b22e4c09ae77e035c40f1cfa7dd2b814db64523f173b92f815",
+    "redacted_sha256": "2ec06296ad8562b22e4c09ae77e035c40f1cfa7dd2b814db64523f173b92f815"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json",
+    "archive": "DB-029/full/result.json",
+    "original_sha256": "bc5efdb9ff29edb6aab33a2ab0508dedb170284dfab9f0748a55de0700205962",
+    "redacted_sha256": "148ad2f5339b310ff2899a50e33a0077b29b116a18e0c4ba6c144e9a713c14e0"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029_full.log",
+    "archive": "DB-029_full.log",
+    "original_sha256": "fad11f7d2b311b573ee7b115c422248a896fda74b52def88e7ae16d0767816dd",
+    "redacted_sha256": "fad11f7d2b311b573ee7b115c422248a896fda74b52def88e7ae16d0767816dd"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/frozen_plan.json",
+    "archive": "frozen_plan.json",
+    "original_sha256": "2275257809d6e13675a930f1b92b87509907330c022b276b1764e9ed09bfc177",
+    "redacted_sha256": "add7b2146bb096db7dad63ab97bf5b95a836b8a4b8f7726da47a14db4d5a08f7"
+  },
+  {
+    "source": "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/run_index.json",
+    "archive": "run_index.json",
+    "original_sha256": "688e41e01b0e52636b009c97cecf737f519b2f10f2a150bd0c66c1579bc723fe",
+    "redacted_sha256": "4a9113377d64d975c91676db25b3d5ab9910ff6233d03247d0d5285b74cae907"
+  }
+]

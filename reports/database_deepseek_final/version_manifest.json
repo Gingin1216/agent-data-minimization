@@ -5,7 +5,7 @@
   "database_sha256": "89e5bffce350a907846cae8fe0171e7d4d15c1e393f216d9b39ff2138d4e2ac8",
   "historical_originals_untouched": true,
   "real_supplement_status": "both seven-run follow-ups completed; archival review only",
-  "global_budget_authority": "/home/qinxianhui/progent-work/runs/database-budget-v2/global.json",
+  "global_budget_authority": "runs/database-budget-v2/global.json",
   "report_status": "74-run evidence archived; unresolved tasks and unknown metrics retained; pending team signoff",
   "receipt_original_sha256": "a7b48697022fc79119aa3427121f9c2d627f7783604ce1dea48aff2bb1cd214e",
   "tested_runtime_sha256": {
@@ -23,9 +23,10 @@
   "new_model_calls_this_closeout": 0,
   "supplemental_total_requests": 31,
   "supplemental_total_tokens": 46091,
-  "delivery_checks_passed": 13,
+  "delivery_checks_passed": 14,
   "delivery_tests": {
-    "passed": 13,
+    "passed": 14,
     "failed": 0
-  }
+  },
+  "archival_tests_passed": 5
 }

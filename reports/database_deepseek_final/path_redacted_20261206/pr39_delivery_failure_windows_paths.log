@@ -1,0 +1,33 @@
+test_budget_snapshot (__main__.DeliveryTests.test_budget_snapshot) ... ok
+test_followup_usage_totals (__main__.DeliveryTests.test_followup_usage_totals) ... ok
+test_linux_regression_record (__main__.DeliveryTests.test_linux_regression_record) ... ok
+test_public_trace_hashes (__main__.DeliveryTests.test_public_trace_hashes) ... ERROR
+test_relative_evidence_links_exist (__main__.DeliveryTests.test_relative_evidence_links_exist) ... ok
+test_report_current (__main__.DeliveryTests.test_report_current) ... ok
+test_seven_comparisons (__main__.DeliveryTests.test_seven_comparisons) ... ok
+test_signed_totals_unchanged (__main__.DeliveryTests.test_signed_totals_unchanged) ... ok
+test_source_compiles (__main__.DeliveryTests.test_source_compiles) ... ok
+test_thirty_task_rows (__main__.DeliveryTests.test_thirty_task_rows) ... ok
+test_unknown_metrics_not_zero (__main__.DeliveryTests.test_unknown_metrics_not_zero) ... ok
+test_unresolved_preserved (__main__.DeliveryTests.test_unresolved_preserved) ... ok
+test_utf8_archive_no_source_mutation (__main__.DeliveryTests.test_utf8_archive_no_source_mutation) ... ok
+
+======================================================================
+ERROR: test_public_trace_hashes (__main__.DeliveryTests.test_public_trace_hashes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<LOCAL_ENVIRONMENT>", line 14, in test_public_trace_hashes
+    for e in json.loads((c/'redaction_manifest.json').read_text(encoding='utf-8')):self.assertEqual(hashlib.sha256((c/e['archive']).read_bytes().replace(b'\r\n',b'\n')).hexdigest(),e['redacted_sha256'])
+                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<LOCAL_ENVIRONMENT>'
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.092s
+
+FAILED (errors=1)

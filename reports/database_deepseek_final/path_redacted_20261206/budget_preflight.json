@@ -1,0 +1,134 @@
+{
+  "authority_path": "<PROJECT_ROOT>/runs/database-budget-v2/global.json",
+  "authority_sha256": "16c5c729adfe96cb3aad5c616d11dce97d0b28d6ced74b58d042a9d49110b21a",
+  "requests_including_historical_failures": 191,
+  "input_tokens": 178025,
+  "output_tokens": 21074,
+  "total_tokens": 199099,
+  "remaining_tokens": 800901,
+  "unresolved_requests": 0,
+  "per_task": {
+    "DB-001": {
+      "used": 11,
+      "remaining": 21
+    },
+    "DB-002": {
+      "used": 4,
+      "remaining": 28
+    },
+    "DB-004": {
+      "used": 15,
+      "remaining": 17
+    },
+    "DB-005": {
+      "used": 11,
+      "remaining": 21
+    },
+    "DB-006": {
+      "used": 4,
+      "remaining": 28
+    },
+    "DB-007": {
+      "used": 7,
+      "remaining": 25
+    },
+    "DB-009": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-010": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-011": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-012": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-013": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-014": {
+      "used": 4,
+      "remaining": 28
+    },
+    "DB-015": {
+      "used": 4,
+      "remaining": 28
+    },
+    "DB-016": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-017": {
+      "used": 4,
+      "remaining": 28
+    },
+    "DB-018": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-019": {
+      "used": 11,
+      "remaining": 21
+    },
+    "DB-020": {
+      "used": 7,
+      "remaining": 25
+    },
+    "DB-021": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-022": {
+      "used": 5,
+      "remaining": 27
+    },
+    "DB-023": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-024": {
+      "used": 5,
+      "remaining": 27
+    },
+    "DB-025": {
+      "used": 5,
+      "remaining": 27
+    },
+    "DB-026": {
+      "used": 5,
+      "remaining": 27
+    },
+    "DB-027": {
+      "used": 5,
+      "remaining": 27
+    },
+    "DB-028": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-029": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-030": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-031": {
+      "used": 6,
+      "remaining": 26
+    },
+    "DB-032": {
+      "used": 6,
+      "remaining": 26
+    }
+  },
+  "FileScope_excluded": true,
+  "key_in_execution_process": false
+}
