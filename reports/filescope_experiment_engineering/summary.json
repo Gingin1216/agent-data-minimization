@@ -1,0 +1,13 @@
+{
+  "base": "35dbec88e90960a92e9075c0c8013fcbea0c5544",
+  "actual_api_requests": 0,
+  "cli_final_tests_passed": 15,
+  "affected_regression_passed": 119,
+  "overlap_warning": "do not sum overlapping suites",
+  "ao_cli_completed": 18,
+  "full_blocked": 18,
+  "mock_requests": 34,
+  "mock_input_tokens": 3400,
+  "mock_output_tokens": 340,
+  "ready_for_live": false
+}

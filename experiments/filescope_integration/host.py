@@ -80,7 +80,9 @@ class RegisteredReader:
     def read(self,**args):
         if self.audit:self.audit.tool_call_id=self.pending_call_ids.pop(0) if self.pending_call_ids else None
         result=self.tool(**args)
-        return LoopResult(result['ok'],result['code'],result.get('path'),result.get('content'),result.get('actual_bytes'),None,result)
+        session=getattr(self.executor,'_session',None)
+        decision=session.decision_traces[-1] if session and session.decision_traces else None
+        return LoopResult(result['ok'],result['code'],result.get('path'),result.get('content'),result.get('actual_bytes'),getattr(decision,'comparison',None),result)
 
 def register_full(*,task,root,files,session,provenance,audit_path,tool_name):
     if provenance.get('fixture_version')!='mock_fs@v1':raise AuthorizationUnavailable('invalid_provenance')

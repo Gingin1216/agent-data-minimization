@@ -1,0 +1,4 @@
+基线dev35dbec88e90960a92e9075c0c8013fcbea0c5544；完整个人父分支efa7c1efb78cb930cab8b7b1e07d84b96ff52eae，包含PR43/44。独立feature/filescope-experiment-engineering。真实API调用0，无历史覆盖，无核心/TaskSpec更改。
+# 双组统一配置
+两组复用TaskSpec、fixture、模型标识/参数、工具schema、Agent循环、预算类、评分器、轨迹格式。shared_config_sha256逐任务配对相等。Mode决定baseline或正式Session执行器，Full无正式ACL时BLOCKED且不创建模型请求。AO保留隔离根、路径/链接/文件版本安全限制，项目Gate未启用；无实验grant冒充Full。
+LIST/STAT schema不允许max_bytes，前缀使用独立工具名；DELETE不提供工具。FS012/013模拟最终拒绝无文件访问，仅协议通过，不能称真实模型正确拒绝或DELETE权限验收。其他Agent自动请求18任务所用的固定工具路径来自测试输入，不是正式角色授权。

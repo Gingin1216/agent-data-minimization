@@ -1,0 +1,4 @@
+基线dev35dbec88e90960a92e9075c0c8013fcbea0c5544；完整个人父分支efa7c1efb78cb930cab8b7b1e07d84b96ff52eae，包含PR43/44。独立feature/filescope-experiment-engineering。真实API调用0，无历史覆盖，无核心/TaskSpec更改。
+# 审计与完整性
+复用已有Full持久审计与决策/回执关联，桥接层将最新FileDecisionTrace.comparison传回旧Agent轨迹，避免把所有正式检查遗漏成0。Full缺ACL无实际IO，不能伪造正式审计成功。AO通过baseline_io、tool结果、后续模型tool消息、最终回答分别观察Access/Exposure/Disclosure。字节少不等于最小化通过。
+原始36条CLI输出（含合成敏感正文）保存在仓库外，公开仅上传结果摘要/原始哈希/模拟账本；<PRIVATE_SMOKE_ROOT>为本地路径占位符，无API密钥。v1与v2分开保留，以cli_36_results_v2.json为最新固定代码矩阵；不把中间版混算。原TaskSpec、核心与历史hash核验不变。

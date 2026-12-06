@@ -1,0 +1,17 @@
+........................................................................ [ 60%]
+...............................................                          [100%]
+=============================== warnings summary ===============================
+secagent/policy_analysis.py:415
+  <REPOSITORY_ROOT>/secagent/policy_analysis.py:415: SyntaxWarning: invalid escape sequence '\.'
+    (1, 0, {"recipient": {"type": "string", "pattern": "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"}}, 0),
+
+secagent/role_analyzer.py:6
+  <REPOSITORY_ROOT>/secagent/role_analyzer.py:6: DeprecationWarning: module 'sre_constants' is deprecated
+    import sre_constants
+
+secagent/role_analyzer.py:7
+  <REPOSITORY_ROOT>/secagent/role_analyzer.py:7: DeprecationWarning: module 'sre_parse' is deprecated
+    import sre_parse
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+119 passed, 3 warnings in 20.87s
