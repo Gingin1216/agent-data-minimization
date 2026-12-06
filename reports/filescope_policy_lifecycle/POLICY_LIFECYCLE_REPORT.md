@@ -1,0 +1,4 @@
+基于完整个人分支c59d98287bd1da0f05a1500d016ee1b5c254fe2d，包含dev35dbec88e90960a92e9075c0c8013fcbea0c5544及5号4ae38c1；独立feature/filescope-policy-lifecycle-integration。本轮fetch确认dev和5号分支无进一步变化；PR41/42由dev合并历史确认，PR43依赖个人分支未擅自合并。模型调用0。
+# 生命周期
+PolicyState与append_policy_event/begin_candidate跟踪生成、验证、审批、发布、取代和丢弃；PolicySession保存policy_events，publish_policy以版本和锁约束发布。已有票据测试防止未验证或修改候选发布。可信宿主直接手动发布属于另一信任入口，不是所有publish_policy调用都必须人工审批。
+撤销/更新对下一调用生效，已批准IO固定旧快照；不声称TTL或立即中断。模型/验证器异常保持当前快照，Comparator UNKNOWN失败关闭。
