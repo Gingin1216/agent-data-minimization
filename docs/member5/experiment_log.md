@@ -237,3 +237,17 @@ Windows 沙箱内 asyncio 在 socketpair 初始化时阻塞，获准在沙箱外
 旧记忆通过新增字段默认值加载，缺证据默认回退；配置迁移持久化。旧检索留作显式对照，正式生成不会使用它。source allowlist、case分组与可信来源标记依赖宿主正确提供，统计量不代表端到端安全保证。局部规则同样门控，未知自然语言冲突保守处理。未执行Git操作、未修改正式实验结果。
 
 最后针对规则修正字段和持久化再跑演进专项：**20 passed, 19 warnings in 2.02s**。
+
+## 2026-12-06 文件快照对接
+
+读取成员3当前GuardedFileReader及FS001试点文档后，补齐正式快照所缺的三个文件范围、独立初始化状态、统一发布/读取、PolicyRecord及审计前后差异。现有compare_file_scopes语法复用，支持first_lines和after_lines。新增check_file_access提供安全检查与分项决策，捕获快照供成员3执行器使用。
+
+文件快照专项10项加既有生命周期17项，共27项通过。专项覆盖初始化/可信空列表、原子发布/历史副本、非法发布、版本/任务不符、工具规则缺失、逐次撤权复检以及前5行允许、第6行/full拒绝。测试不实际读取文件；真实字节数与零正文拒绝证据需成员3执行侧继续联调。详细签名和示例见团队接口文档。
+
+最终全套回归：**517 passed, 1 skipped, 21 warnings in 13.50s**。跳过项仍为Windows符号链接环境限制。最后补充decision.snapshot后，文件快照专项再次10项通过。未运行真实API或修改文件执行器IO实现，未执行Git操作。
+
+## 2026-12-06 PR 前文件快照补充复核
+
+补齐缺失 Session、比较器异常或返回结构损坏的安全拒绝，明确部分范围未初始化与可信空列表的差别。新增历史检查快照绑定测试，验证撤权不会修改既有决策版本。文件快照专项实测 **16 passed, 19 warnings**；完整回归 **523 passed, 1 skipped, 21 warnings in 10.77s**。跳过为 Windows 符号链接环境限制。
+
+离线 `file_snapshot_demo.py` 实测通过：前五行允许，第六行、错任务、错版本和撤权后调用拒绝。无 API 请求、无文件正文读取，不能替代 FS-017 296 字节或拒绝零读取的执行侧证据。PR 依赖、接口、命令、待办和队友回复见 [file_snapshot_pr_handoff.md](file_snapshot_pr_handoff.md)。未执行 Git 操作，正式链路继续 guarded-experimental。

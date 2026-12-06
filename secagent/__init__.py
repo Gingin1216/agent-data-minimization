@@ -69,7 +69,10 @@ from .runtime_authorization import (
 
 from .task_scope_comparator import compare_task_scopes
 
+from .file_authorization import FileDecisionTrace, check_file_access
+
 __all__ = [
+    "FileDecisionTrace", "check_file_access",
     "ReuseConfig", "confidence_lower_bound", "compare_rules",
     "MemoryContext", "PolicyMemory", "PolicyMemoryBank", "context_from_task",
     "memory_from_feedback", "memory_from_trace", "memory_from_policy_record",
