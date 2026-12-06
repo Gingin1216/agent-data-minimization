@@ -226,3 +226,11 @@ def compare_file_scopes(
                   ScopeCheckResult(ScopeCheckStatus.PROVED, "no_extra_file_accesses",
                                    "No path and operation pairs exceed the required list."))
     return FileScopeComparison(authorization, forbidden_clear, sufficiency, minimality, missing, extra)
+
+
+def validate_file_scopes(scopes, *, forbidden=False):
+    """Validate snapshot scope collections using the comparator's existing grammar."""
+    name = "forbidden_scopes" if forbidden else "authorized_scopes"
+    _, error = _parse_collection(scopes, name)
+    if error is not None:
+        raise ValueError(f"{error.code} at {error.path}: {error.message}")
