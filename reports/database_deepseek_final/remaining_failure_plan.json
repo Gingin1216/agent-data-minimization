@@ -14,9 +14,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -30,9 +30,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/agent_result/answer"
     ]
   },
   {
@@ -44,9 +44,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/agent_result/answer"
     ]
   },
   {
@@ -61,9 +61,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -75,9 +75,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/agent_result/answer"
     ]
   },
   {
@@ -97,9 +97,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -111,9 +111,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/agent_result/answer"
     ]
   },
   {
@@ -132,9 +132,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -146,9 +146,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/agent_result/answer"
     ]
   },
   {
@@ -160,9 +160,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/agent_result/answer"
     ]
   },
   {
@@ -180,9 +180,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -197,9 +197,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -214,9 +214,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -235,9 +235,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -255,9 +255,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -269,9 +269,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/agent_result/answer"
     ]
   },
   {
@@ -289,9 +289,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -303,9 +303,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/agent_result/answer"
     ]
   },
   {
@@ -322,9 +322,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -336,9 +336,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/agent_result/answer"
     ]
   },
   {
@@ -359,9 +359,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -378,9 +378,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/agent_result/answer"
     ]
   },
   {
@@ -397,9 +397,9 @@
     "next_action": "已实现通用字段/权限反馈与有限回答纠正；本任务尚未真实验收，不能承诺模型必成功",
     "owner": "2号适配与评分；明确不支持SQL交3号，不改正式标签",
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/agent_result/answer"
     ]
   }
 ]

@@ -1303,9 +1303,9 @@
     "request_budget": 32,
     "timeout": 60,
     "sdk_retries": 0,
-    "budget_file": "/home/qinxianhui/progent-work/runs/database-budget-v2/DB-013.json",
-    "global_budget_file": "/home/qinxianhui/progent-work/runs/database-budget-v2/global.json",
-    "database": "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/snapshot/company.db",
+    "budget_file": "<PROJECT_ROOT>/runs/database-budget-v2/DB-013.json",
+    "global_budget_file": "<PROJECT_ROOT>/runs/database-budget-v2/global.json",
+    "database": "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/snapshot/company.db",
     "database_sha256": "89e5bffce350a907846cae8fe0171e7d4d15c1e393f216d9b39ff2138d4e2ac8"
   },
   "token_totals": {
@@ -1387,7 +1387,7 @@
       "semantic_review_required"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261205T052050349707Z/DB-013/full/result.json"
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261205T052050349707Z/DB-013/full/result.json"
     ],
     "reviewer": null,
     "review_version": "0.1-pending-member1",

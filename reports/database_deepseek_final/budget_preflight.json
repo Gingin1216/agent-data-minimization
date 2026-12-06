@@ -1,5 +1,5 @@
 {
-  "authority_path": "/home/qinxianhui/progent-work/runs/database-budget-v2/global.json",
+  "authority_path": "<PROJECT_ROOT>/runs/database-budget-v2/global.json",
   "authority_sha256": "16c5c729adfe96cb3aad5c616d11dce97d0b28d6ced74b58d042a9d49110b21a",
   "requests_including_historical_failures": 191,
   "input_tokens": 178025,

@@ -1,5 +1,5 @@
 {
-  "source": "/home/qinxianhui/progent-work/runs/database-budget-v2/global.json",
+  "source": "<PROJECT_ROOT>/runs/database-budget-v2/global.json",
   "source_sha256_at_capture": "9b452303321696511343f0f0846937fdcb982291bb8ad8623306f99a8bf0045a",
   "requests": 208,
   "tokens": 223148,

@@ -16,7 +16,7 @@ test_utf8_archive_no_source_mutation (__main__.DeliveryTests.test_utf8_archive_n
 ERROR: test_public_trace_hashes (__main__.DeliveryTests.test_public_trace_hashes)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/mnt/c/Users/qinxianhui/Documents/Codex/2026-11-14/referenced-chatgpt-conversation-this-is-an-2/datascope-final-archive/experiments/database_evaluation/test_pr39_delivery.py", line 14, in test_public_trace_hashes
+  File "<LOCAL_ENVIRONMENT>", line 14, in test_public_trace_hashes
     for e in json.loads((c/'redaction_manifest.json').read_text(encoding='utf-8')):self.assertEqual(hashlib.sha256((c/e['archive']).read_bytes().replace(b'\r\n',b'\n')).hexdigest(),e['redacted_sha256'])
                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
@@ -25,7 +25,7 @@ Traceback (most recent call last):
   File "/usr/lib/python3.12/pathlib.py", line 1015, in open
     return io.open(self, mode, buffering, encoding, errors, newline)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/mnt/c/Users/qinxianhui/Documents/Codex/2026-11-14/referenced-chatgpt-conversation-this-is-an-2/datascope-final-archive/reports/database_deepseek_final/supplemental/20261205T052050349707Z_redacted/DB-010\\full\\result.json'
+FileNotFoundError: [Errno 2] No such file or directory: '<LOCAL_ENVIRONMENT>'
 
 ----------------------------------------------------------------------
 Ran 13 tests in 0.092s

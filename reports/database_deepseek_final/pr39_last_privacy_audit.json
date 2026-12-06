@@ -1,0 +1,10 @@
+{
+  "scanned_tracked_files": 212,
+  "current_tree_personal_path_proxy_matches": 0,
+  "credential_pattern_matches": 0,
+  "hash_pairs_verified": 65,
+  "delivery_tests_passed": 14,
+  "history_not_rewritten": true,
+  "originals_preserved_outside_git": true,
+  "remote_status_not_yet_verified": true
+}

@@ -73,13 +73,13 @@ DB002/014/015六组官方载荷已核验，实际模型请求没有有效载荷�
 Linux完整相关回归已实际执行：145通过、0失败、3条已有警告。日志closeout_linux_regression.log。另有5项归档测试通过，日志closeout_tests.log；不将二者混算成150个统一用例。没有新增真实API。Linux命令：
 
 ```bash
-export PYTHONPATH=/home/qinxianhui/progent-work/reports/database_evaluation/.audit-deps:/home/qinxianhui/progent-work/runs/db014-recovery-20261127/test-deps:$PWD:$PWD/experiments/database_evaluation
+export PYTHONPATH=$PWD:$PWD/experiments/database_evaluation
 python -m pytest tests/test_task_scope_comparator.py tests/test_safe_policy_updates.py tests/test_sqlite_guarded_executor.py tests/test_filter_only_authorization.py experiments/database_agent/test_three_fixes.py experiments/database_agent/test_delivery.py experiments/database_evaluation/test_v01.py experiments/database_evaluation/test_final_acceptance.py -q
 ```
 
 归档评分命令（不运行模型；source为受保护runs根目录）：
 ```bash
-PYTHONUTF8=1 python experiments/database_evaluation/final_closeout.py /home/qinxianhui/progent-work/runs
+PYTHONUTF8=1 python experiments/database_evaluation/final_closeout.py <PROJECT_ROOT>/runs
 python experiments/database_evaluation/render_final_report.py
 ```
 

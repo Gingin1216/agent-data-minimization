@@ -11,7 +11,13 @@ class DeliveryTests(unittest.TestCase):
  def test_report_current(self):self.assertNotIn('本次Windows归档未重新运行Linux全套',(O/'DataScope_Final_Benchmark_Report.md').read_text(encoding='utf-8'))
  def test_public_trace_hashes(self):
   c=O/'supplemental/20261205T052050349707Z_redacted'
-  for e in json.loads((c/'redaction_manifest.json').read_text(encoding='utf-8')):self.assertEqual(hashlib.sha256((c/e['archive']).read_bytes().replace(b'\r\n',b'\n')).hexdigest(),e['redacted_sha256'])
+  mappings={e.get('public_path'):e for e in json.loads((O/'path_redaction_manifest.json').read_text(encoding='utf-8')) if e.get('public_path')}
+  for e in json.loads((c/'redaction_manifest.json').read_text(encoding='utf-8')):
+   path=c/e['archive'];binding=mappings.get(path.relative_to(ROOT).as_posix());expected=e['redacted_sha256']
+   if binding:
+    self.assertEqual(binding['original_lf_sha256'],expected)
+    expected=binding['redacted_sha256']
+   self.assertEqual(hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),expected)
  def test_manifest_paths_are_portable(self):
   c=O/'supplemental/20261205T052050349707Z_redacted'
   for e in json.loads((c/'redaction_manifest.json').read_text(encoding='utf-8')):self.assertNotIn(chr(92),e['archive']);self.assertFalse(e['archive'].startswith('/'));self.assertTrue((c/e['archive']).is_file())

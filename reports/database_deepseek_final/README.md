@@ -27,3 +27,6 @@ python -m experiments.database_evaluation.final_audit --source <PROJECT_ROOT>/ru
 
 ## 路径脱敏
 路径脱敏副本见path_redacted_20261206；原始归档文件保持不变。path_redaction_manifest.json列出原始/副本SHA256；path_redaction_exceptions.json逐项列出为保护历史证据保留的原件。历史Git提交中的路径未被重写。
+
+## 当前公开树隐私修复
+含路径原件现已隔离在仓库外，当前公开位置均为脱敏副本；原件与公开副本通过path_redaction_manifest.json分别绑定SHA256。交付测试同时验证旧归档哈希与新公开哈希之间的映射，未删除旧哈希。旧Git历史未重写，历史公开路径仍可能可见。

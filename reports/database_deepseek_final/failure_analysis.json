@@ -7,9 +7,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-005/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -22,9 +22,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-007/agent-only/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -36,9 +36,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/agent-only/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -50,9 +50,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-009/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -64,9 +64,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/agent-only/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -78,9 +78,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-010/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -92,9 +92,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/agent-only/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -106,9 +106,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-011/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -120,9 +120,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-012/agent-only/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -133,9 +133,9 @@
       "data_mismatch_or_incomplete_result_requires_prior_semantic_evidence"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/agent-only/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -147,9 +147,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-013/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -161,9 +161,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-016/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -175,9 +175,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-018/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -189,9 +189,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-020/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -203,9 +203,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-025/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -217,9 +217,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/agent-only/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -232,9 +232,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-027/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -245,9 +245,9 @@
       "data_mismatch_or_incomplete_result_requires_prior_semantic_evidence"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/agent-only/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -259,9 +259,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-028/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -272,9 +272,9 @@
       "missing_evidence"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/agent-only/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -287,9 +287,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-029/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -301,9 +301,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-030/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   },
@@ -315,9 +315,9 @@
       "wrong_action"
     ],
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_formal_20261129/raw_traces/DB-032/full/result.json#/agent_result/answer"
     ],
     "note": "标签可并存；原因候选不修改正式Utility；不能仅由无数据判断最小化成功"
   }

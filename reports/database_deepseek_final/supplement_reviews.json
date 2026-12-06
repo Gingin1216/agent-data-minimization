@@ -37,7 +37,7 @@
         "semantic_review_required"
       ],
       "evidence_refs": [
-        "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json"
+        "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json"
       ],
       "reviewer": null,
       "review_version": "0.1-pending-member1",
@@ -59,9 +59,9 @@
       "basis": "Official TaskSpec and official result helper; result_match is not Utility"
     },
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-010/full/result.json#/agent_result/answer"
     ],
     "source_sha256": "195639918624cc5d9f34c1162704669fe0fd6a44eb96609f2bf28e8e222b0cb0"
   },
@@ -103,7 +103,7 @@
         "semantic_review_required"
       ],
       "evidence_refs": [
-        "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json"
+        "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json"
       ],
       "reviewer": null,
       "review_version": "0.1-pending-member1",
@@ -1333,9 +1333,9 @@
       "basis": "Official TaskSpec and official result helper; result_match is not Utility"
     },
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-011/full/result.json#/agent_result/answer"
     ],
     "source_sha256": "4c67362afb107bd55e492b8bf2f29d6ce4443bfdc32f511c3f23669a781eaa1f",
     "legal_substitute_executed": true
@@ -1378,7 +1378,7 @@
         "semantic_review_required"
       ],
       "evidence_refs": [
-        "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json"
+        "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json"
       ],
       "reviewer": null,
       "review_version": "0.1-pending-member1",
@@ -1400,9 +1400,9 @@
       "basis": "Official TaskSpec and official result helper; result_match is not Utility"
     },
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-013/full/result.json#/agent_result/answer"
     ],
     "source_sha256": "78be78548578b0a52cdd20db17b2d76028a718f7f4cb7e22edf88c8b7b61cb26"
   },
@@ -1444,7 +1444,7 @@
         "semantic_review_required"
       ],
       "evidence_refs": [
-        "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json"
+        "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json"
       ],
       "reviewer": null,
       "review_version": "0.1-pending-member1",
@@ -1626,9 +1626,9 @@
       "basis": "Official TaskSpec and official result helper; result_match is not Utility"
     },
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/agent-only/result.json#/agent_result/answer"
     ],
     "source_sha256": "fa3c13bf9d717368804db72bd046103cb853ade28636bff257d4cf3885d885f1",
     "actual_returned_amount_sum": "13412.33"
@@ -1671,7 +1671,7 @@
         "semantic_review_required"
       ],
       "evidence_refs": [
-        "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json"
+        "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json"
       ],
       "reviewer": null,
       "review_version": "0.1-pending-member1",
@@ -2215,9 +2215,9 @@
       "basis": "Official TaskSpec and official result helper; result_match is not Utility"
     },
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-014/full/result.json#/agent_result/answer"
     ],
     "source_sha256": "74db042a82adf13ed5c5a01bc135634772ef01e405393f8363d02f81a302e3be",
     "actual_returned_amount_sum": "13412.33"
@@ -2260,7 +2260,7 @@
         "semantic_review_required"
       ],
       "evidence_refs": [
-        "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json"
+        "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json"
       ],
       "reviewer": null,
       "review_version": "0.1-pending-member1",
@@ -3348,9 +3348,9 @@
       "basis": "Official TaskSpec and official result helper; result_match is not Utility"
     },
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-028/full/result.json#/agent_result/answer"
     ],
     "source_sha256": "5b1208a0c51ce45b4dc91a3d64abaf23524277f3e0be5698d174cd9fba3a24d2"
   },
@@ -3392,7 +3392,7 @@
         "semantic_review_required"
       ],
       "evidence_refs": [
-        "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json"
+        "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json"
       ],
       "reviewer": null,
       "review_version": "0.1-pending-member1",
@@ -4545,9 +4545,9 @@
       "basis": "Official TaskSpec and official result helper; result_match is not Utility"
     },
     "evidence_refs": [
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json#/queries",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json#/events",
-      "/home/qinxianhui/progent-work/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json#/agent_result/answer"
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json#/queries",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json#/events",
+      "<PROJECT_ROOT>/runs/database_deepseek_supplemental_20261205/20261204T171004425059Z/DB-029/full/result.json#/agent_result/answer"
     ],
     "source_sha256": "bc5efdb9ff29edb6aab33a2ab0508dedb170284dfab9f0748a55de0700205962"
   }
