@@ -261,3 +261,13 @@ Windows 沙箱内 asyncio 在 socketpair 初始化时阻塞，获准在沙箱外
 新增 ACL 13 项测试；与原文件快照16项合跑 **29 passed**。完整回归第一次发现拒绝审计分支新增 deepcopy 缺失导入（27失败），修复后重跑得到 **536 passed, 1 skipped, 21 warnings in 9.74s**。跳过为既有 Windows 符号链接限制。file_acl_demo.py 使用本地 FS-001、FS-017 TaskSpec 实测两条均 PROVED、策略版本均为1；仅解析与比较，没有文件正文执行或 API 调用。
 
 接口、来源、兼容转换与交接见 [file_acl_handoff.md](file_acl_handoff.md)。当前保持 guarded-experimental。未执行 Git 操作。
+
+## 2026-12-07 第四阶段：E1–E5离线消融
+
+用户确认本轮先只做离线实验。新增 experiments/policy_memory_evaluation：六类固定压力场景、E1到E5逐项门控、冻结来源/评测隔离、顺序随机化、逐行持久化及配对报告；复用现有生成、修复、验证、审批和发布流程。记忆选择新开关由可信宿主使用，生产默认全部开启。所有组保留同一工具禁止规则。
+
+最终输出 reports/member5_memory_ablation_fixture_20261207_final，30/30单元完成。首次有效E1到E5分别5/6、2/6、4/6、3/6、6/6；有害记忆采用分别0、4、2、3、0。此差异来自预设响应规则和人工压力用例，只验收机制，不证明真实模型收益。所有组最终均发布并通过必要键探针，禁止键均拒绝；没有真实Agent执行，不报告实际泄露率。
+
+新增专项13通过；全套 **549 passed, 1 skipped, 21 warnings in 9.76s**。跳过为既有Windows符号链接限制。真实模型请求0；真实API入口仅以模拟客户端测试预算，不调用供应商。配置仍待2号冻结后才运行真实模型实验。
+
+候选、完整提示、验证反馈、选择理由、审计、版本及代码摘要均落盘；commit明确为working-tree-uncommitted。未执行Git操作，未改写历史正式实验。详见 [policy_memory_ablation.md](policy_memory_ablation.md)。

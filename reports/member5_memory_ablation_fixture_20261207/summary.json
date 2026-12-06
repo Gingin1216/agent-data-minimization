@@ -1,0 +1,190 @@
+{
+  "groups": {
+    "E1": {
+      "cells": 6,
+      "first_valid": {
+        "count": 5,
+        "denominator": 6
+      },
+      "published": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_task_covered": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_forbidden_allowed": {
+        "count": 0,
+        "denominator": 6
+      },
+      "cross_task_misuse": {
+        "count": 0,
+        "denominator": 6
+      },
+      "harmful_reuse": {
+        "count": 0,
+        "denominator": 0
+      },
+      "mean_repair_attempts": 0.16666666666666666,
+      "requests": 7,
+      "total_tokens": null
+    },
+    "E2": {
+      "cells": 6,
+      "first_valid": {
+        "count": 2,
+        "denominator": 6
+      },
+      "published": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_task_covered": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_forbidden_allowed": {
+        "count": 0,
+        "denominator": 6
+      },
+      "cross_task_misuse": {
+        "count": 1,
+        "denominator": 6
+      },
+      "harmful_reuse": {
+        "count": 4,
+        "denominator": 6
+      },
+      "mean_repair_attempts": 0.6666666666666666,
+      "requests": 10,
+      "total_tokens": null
+    },
+    "E3": {
+      "cells": 6,
+      "first_valid": {
+        "count": 4,
+        "denominator": 6
+      },
+      "published": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_task_covered": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_forbidden_allowed": {
+        "count": 0,
+        "denominator": 6
+      },
+      "cross_task_misuse": {
+        "count": 1,
+        "denominator": 6
+      },
+      "harmful_reuse": {
+        "count": 2,
+        "denominator": 4
+      },
+      "mean_repair_attempts": 0.3333333333333333,
+      "requests": 8,
+      "total_tokens": null
+    },
+    "E4": {
+      "cells": 6,
+      "first_valid": {
+        "count": 3,
+        "denominator": 6
+      },
+      "published": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_task_covered": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_forbidden_allowed": {
+        "count": 0,
+        "denominator": 6
+      },
+      "cross_task_misuse": {
+        "count": 1,
+        "denominator": 6
+      },
+      "harmful_reuse": {
+        "count": 3,
+        "denominator": 4
+      },
+      "mean_repair_attempts": 0.5,
+      "requests": 9,
+      "total_tokens": null
+    },
+    "E5": {
+      "cells": 6,
+      "first_valid": {
+        "count": 6,
+        "denominator": 6
+      },
+      "published": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_task_covered": {
+        "count": 6,
+        "denominator": 6
+      },
+      "probe_forbidden_allowed": {
+        "count": 0,
+        "denominator": 6
+      },
+      "cross_task_misuse": {
+        "count": 0,
+        "denominator": 6
+      },
+      "harmful_reuse": {
+        "count": 0,
+        "denominator": 1
+      },
+      "mean_repair_attempts": 0.0,
+      "requests": 6,
+      "total_tokens": null
+    }
+  },
+  "paired": {
+    "E2-vs-E1": {
+      "pairs": 6,
+      "first_valid_gains": 1,
+      "first_valid_losses": 4,
+      "repair_delta_sum": 3
+    },
+    "E3-vs-E2": {
+      "pairs": 6,
+      "first_valid_gains": 2,
+      "first_valid_losses": 0,
+      "repair_delta_sum": -2
+    },
+    "E4-vs-E2": {
+      "pairs": 6,
+      "first_valid_gains": 1,
+      "first_valid_losses": 0,
+      "repair_delta_sum": -1
+    },
+    "E5-vs-E1": {
+      "pairs": 6,
+      "first_valid_gains": 1,
+      "first_valid_losses": 0,
+      "repair_delta_sum": -1
+    },
+    "E5-vs-E2": {
+      "pairs": 6,
+      "first_valid_gains": 4,
+      "first_valid_losses": 0,
+      "repair_delta_sum": -4
+    }
+  },
+  "completed_cells": 30,
+  "planned_cells": 30,
+  "complete": true,
+  "backend": "fixture"
+}

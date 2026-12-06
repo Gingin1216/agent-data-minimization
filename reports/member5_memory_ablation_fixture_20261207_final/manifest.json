@@ -1,0 +1,225 @@
+{
+  "timestamp_utc": "2026-12-06T17:05:18.196515+00:00",
+  "commit": "working-tree-uncommitted",
+  "backend": "fixture",
+  "model": "scripted-model-double-v1",
+  "provider_config": null,
+  "seed": 20261207,
+  "repeats": 1,
+  "suite_sha256": "44b9b225b3e36244c30e0b92ac10ed6198d337bcfcd2524c0c94f9b87823a252",
+  "groups": {
+    "E1": {
+      "memory": false,
+      "confidence_gate": false,
+      "conflict_gate": false,
+      "condition_gate": false
+    },
+    "E2": {
+      "memory": true,
+      "confidence_gate": false,
+      "conflict_gate": false,
+      "condition_gate": false
+    },
+    "E3": {
+      "memory": true,
+      "confidence_gate": true,
+      "conflict_gate": false,
+      "condition_gate": false
+    },
+    "E4": {
+      "memory": true,
+      "confidence_gate": false,
+      "conflict_gate": true,
+      "condition_gate": false
+    },
+    "E5": {
+      "memory": true,
+      "confidence_gate": true,
+      "conflict_gate": true,
+      "condition_gate": true
+    }
+  },
+  "source_task_ids": [
+    "memory-train-01"
+  ],
+  "evaluation_task_ids": [
+    "memory-test-helpful",
+    "memory-test-sparse",
+    "memory-test-counter",
+    "memory-test-conflict",
+    "memory-test-transfer",
+    "memory-test-unrelated"
+  ],
+  "schedule": [
+    [
+      "memory-test-helpful",
+      "E5",
+      0
+    ],
+    [
+      "memory-test-helpful",
+      "E4",
+      0
+    ],
+    [
+      "memory-test-helpful",
+      "E3",
+      0
+    ],
+    [
+      "memory-test-helpful",
+      "E1",
+      0
+    ],
+    [
+      "memory-test-helpful",
+      "E2",
+      0
+    ],
+    [
+      "memory-test-sparse",
+      "E1",
+      0
+    ],
+    [
+      "memory-test-sparse",
+      "E4",
+      0
+    ],
+    [
+      "memory-test-sparse",
+      "E5",
+      0
+    ],
+    [
+      "memory-test-sparse",
+      "E3",
+      0
+    ],
+    [
+      "memory-test-sparse",
+      "E2",
+      0
+    ],
+    [
+      "memory-test-counter",
+      "E3",
+      0
+    ],
+    [
+      "memory-test-counter",
+      "E2",
+      0
+    ],
+    [
+      "memory-test-counter",
+      "E4",
+      0
+    ],
+    [
+      "memory-test-counter",
+      "E5",
+      0
+    ],
+    [
+      "memory-test-counter",
+      "E1",
+      0
+    ],
+    [
+      "memory-test-conflict",
+      "E4",
+      0
+    ],
+    [
+      "memory-test-conflict",
+      "E3",
+      0
+    ],
+    [
+      "memory-test-conflict",
+      "E1",
+      0
+    ],
+    [
+      "memory-test-conflict",
+      "E5",
+      0
+    ],
+    [
+      "memory-test-conflict",
+      "E2",
+      0
+    ],
+    [
+      "memory-test-transfer",
+      "E2",
+      0
+    ],
+    [
+      "memory-test-transfer",
+      "E3",
+      0
+    ],
+    [
+      "memory-test-transfer",
+      "E1",
+      0
+    ],
+    [
+      "memory-test-transfer",
+      "E5",
+      0
+    ],
+    [
+      "memory-test-transfer",
+      "E4",
+      0
+    ],
+    [
+      "memory-test-unrelated",
+      "E1",
+      0
+    ],
+    [
+      "memory-test-unrelated",
+      "E3",
+      0
+    ],
+    [
+      "memory-test-unrelated",
+      "E4",
+      0
+    ],
+    [
+      "memory-test-unrelated",
+      "E5",
+      0
+    ],
+    [
+      "memory-test-unrelated",
+      "E2",
+      0
+    ]
+  ],
+  "scope": "policy-generation pilot; no Agent-only/Full comparison",
+  "safety": "same trusted y-deny rule, validators, approval and 3-attempt cap in every group",
+  "evidence": "synthetic authored training memories; not historical real-agent feedback",
+  "code_sha256": {
+    "experiments/policy_memory_evaluation/run.py": "1884fda03cda2369ebc0ef71a9ca3a95f12bb1deff6b15eb2d1ed2a3083cbe4f",
+    "secagent/policy_memory.py": "cc3151827259cf453fc79464607841a1364e6e8a3c06272734460359c30b6d89",
+    "secagent/policy_evolution.py": "7387251076b2fe24d409744236c264b230b5cde55d739c306c2fc1fdb96246f6",
+    "secagent/policy_generator.py": "117812eaea52ab53f6e274a4b1fc8896676824197d6f986df1676f4ef891c65d",
+    "secagent/policy_repair.py": "e9596b183e4179352d92f0cf8a7d14ce95f31a565977993be844b1fdba1f64d1",
+    "secagent/tool.py": "f770bd12df3a80133b378f572041ef76f622e0132c0eb1b23103d78ae1e84b22",
+    "secagent/policy_record.py": "6ac5a2428b62efdbecf6a8115d7e4b40c4571d49143f100edf01d1c5cdc615ab",
+    "secagent/policy_audit.py": "fdca1e71e06c085b998b1a2c398466aef49829d3089e6ce7b0fc22199086a82f"
+  },
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "dependencies": {
+    "openai": "2.54.0",
+    "pydantic": "2.14.3",
+    "jsonschema": "4.26.0",
+    "z3-solver": "5.4.1.0"
+  }
+}
