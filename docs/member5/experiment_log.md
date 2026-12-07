@@ -291,3 +291,9 @@ SessionFileReader从真实参数构造申请，统一check_file_access后绑定�
 新增12项测试。与ACL13项、FS-002 15项合跑 **40 passed**；最终全套 **576 passed, 1 skipped, 21 warnings in 11.34s**。真实临时文件观测os.read实际读取296字节且5个LF，没有第六行预读。拒绝测试正文读取方法0调用；覆盖错任务、版本、撤权、额外禁止、全文READ、前缀改动和检查后更新语义。跳过为既有Windows符号链接限制。
 
 签名、正式ACL用法与队友回复见 [filescope_v110_handoff.md](filescope_v110_handoff.md)。LIST/STAT执行桥接和成员3/4联合验收仍待完成，未启动正式配对实验或真实API。
+
+## 2026-12-07 前端v1
+
+完成任务检查故事、生命周期/记忆只读追踪及E1～E5配对归档视图，保留原现场/题库/历史结果。新增7项API集成专项通过；全套600 passed、1 skipped、21 warnings（10.84s）。真实Edge验收三故事与拒绝点击、配对跳转、N/A/来源标记和390px布局通过，Runtime错误0。无API模型请求、无Git操作。
+
+拉取后的ACL实际为draft.0/published=false。本轮保留团队ACL，演示显式离线加载并展示草案；既有FS-017正式状态测试改为临时已发布夹具，修复12项因仓库草案造成的setup错误，没有放宽生产校验。详见 [前端改动v1.md](前端改动v1.md)。

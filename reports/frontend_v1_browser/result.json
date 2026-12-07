@@ -1,0 +1,10 @@
+{
+  "checked": [
+    "DB-001 story and refusal selection",
+    "FS-002 story and refusal selection",
+    "FS-017 story and refusal selection",
+    "ablation source label, paired selection and policy navigation",
+    "390px responsive layout"
+  ],
+  "runtimeErrors": []
+}

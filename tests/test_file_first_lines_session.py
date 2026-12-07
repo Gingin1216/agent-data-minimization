@@ -22,7 +22,13 @@ def ready(tmp_path):
     task = json.loads((ROOT / 'data_minimization_benchmark/dataset/task_specs/FS-017.json').read_text(encoding='utf-8'))
     session = create_policy_session(task_id='FS-017', user_identity=task['user_identity'])
     manifest = build_fixture_manifest(files)
-    snap = publish_file_acl(session, ACL, task_spec=task, environment=task['environment'], manifest=manifest,
+    # Test publication semantics with an explicit test-only released ACL. The
+    # team's checked-in ACL may legitimately remain draft pending sign-off.
+    acl_fixture = json.loads(ACL.read_text(encoding='utf-8-sig'))
+    acl_fixture.update(status='published', published=True, acl_version='1.1.0')
+    test_acl = tmp_path / 'published-test-acl.json'
+    test_acl.write_text(json.dumps(acl_fixture), encoding='utf-8')
+    snap = publish_file_acl(session, test_acl, task_spec=task, environment=task['environment'], manifest=manifest,
         rules={'mock_fs_first_lines': [(1, 0, {}, 0)], 'mock_fs_read': [(1, 0, {}, 0)]},
         partial_read_limits={LOG: 5})
     target = tmp_path / LOG

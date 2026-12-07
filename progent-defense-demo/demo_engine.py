@@ -233,9 +233,9 @@ class DemoEngine:
             raise ValueError("Unknown database demonstration scope.")
         return DB_SQL.format(columns=", ".join(fields), department=department)
 
-    def run_database(self, fields, department):
+    def run_database(self, fields, department, *, session=None):
         sql = self.database_sql(fields, department)
-        session = self.build_db_session()
+        session = session if session is not None else self.build_db_session()
         statements = []
         adapter = ObservedSQLiteAdapter(self.db_config, statements)
         result = GuardedSQLiteExecutor(adapter).execute(session=session, sql=sql)

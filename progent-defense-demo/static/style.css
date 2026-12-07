@@ -202,3 +202,13 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6p
 @media (max-width: 520px) {
   .results-pair { grid-template-columns: 1fr; }
 }
+.presentation-toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:14px; padding:16px; margin:16px 0; }
+.presentation-card,.ablation-panel { padding:20px; margin:16px 0; }
+.presentation-card p,.ablation-panel p { margin:10px 0; }
+.story-layout { display:grid; grid-template-columns:minmax(200px,1fr) minmax(0,3fr); gap:16px; }
+.story-layout button { display:block; margin:12px 0; width:100%; text-align:left; padding:12px; background:#cbdeea; border:1px solid #7b9bb1; border-radius:8px; }
+.scope-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.presentation-card pre,.ablation-panel pre { max-height:420px; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; background:#f1f5fa; padding:12px; font-size:12px; }
+.presentation-card details,.ablation-panel details { padding:10px; border:1px solid #cbdeea; margin:8px 0; border-radius:8px; }
+.source-badge { padding:12px; background:#fbe4ee; border-left:4px solid #e0b3c2; }
+@media(max-width:800px) { .story-layout,.scope-grid { grid-template-columns:1fr; } .top-navigation { flex-wrap:wrap; } }
