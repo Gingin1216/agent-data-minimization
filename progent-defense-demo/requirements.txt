@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+docstring_parser
+jsonschema
+pydantic>=2,<3
+openai
+anthropic
+sqlglot>=30.31.0,<31
+z3-solver

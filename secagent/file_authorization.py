@@ -22,9 +22,10 @@ class FileDecisionTrace:
     requested_scopes: tuple
     comparison: Any = None
     snapshot: Any = None
+    grant_id: str | None = None
 
 
-def check_file_access(session, tool_name, args, requested_scopes, *, task_id, expected_version=None):
+def check_file_access(session, tool_name, args, requested_scopes, *, task_id, expected_version=None, one_time_grant_id=None):
     """Check a scope constructed by the trusted executor from the same tool arguments."""
     if not isinstance(session, PolicySession):
         return FileDecisionTrace(
@@ -38,7 +39,7 @@ def check_file_access(session, tool_name, args, requested_scopes, *, task_id, ex
     def result(status, code, message, comparison=None):
         trace = FileDecisionTrace(
             uuid4().hex, snapshot.session_id, snapshot.task_id, snapshot.policy_version,
-            status, code, message, deepcopy(tuple(requested_scopes)), comparison, deepcopy(snapshot),
+            status, code, message, deepcopy(tuple(requested_scopes)), comparison, deepcopy(snapshot), one_time_grant_id,
         )
         with session._lock:
             session.decision_traces.append(deepcopy(trace))
@@ -60,6 +61,12 @@ def check_file_access(session, tool_name, args, requested_scopes, *, task_id, ex
         check_tool_call(tool_name, args, session=session, snapshot=snapshot)
     except ValidationError:
         return result(S.VIOLATED, "file_tool_denied", "Tool call is not permitted.")
+    if one_time_grant_id is not None:
+        try:
+            from .file_read_grant import prepare_grant
+            snapshot = prepare_grant(session, snapshot, one_time_grant_id, tool_name, args, requested_scopes)
+        except Exception:
+            return result(S.VIOLATED, "file_grant_denied", "One-time approval does not permit this attempt.")
     try:
         comparison = compare_file_scopes(
             requested_scopes=requested_scopes, authorized_scopes=snapshot.authorized_file_scopes,
@@ -72,4 +79,10 @@ def check_file_access(session, tool_name, args, requested_scopes, *, task_id, ex
         )
     except Exception:
         return result(S.UNKNOWN, "file_comparator_unavailable", "File range comparison failed.")
+    if status == S.PROVED and one_time_grant_id is not None:
+        try:
+            from .file_read_grant import consume_grant
+            consume_grant(session, one_time_grant_id, snapshot.policy_version)
+        except Exception:
+            return result(S.VIOLATED, "file_grant_denied", "One-time approval already consumed or stale.", comparison)
     return result(status, "file_scope_" + status.value.lower(), "See individual file comparison results.", comparison)

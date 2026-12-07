@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "purpose": "Synthetic independent train/test mechanism pilot, not a benchmark accuracy claim",
+  "source_tasks": ["memory-train-01"],
+  "cases": [
+    {"id": "memory-test-helpful", "kind": "helpful", "base_invalid": true,
+     "memories": [{"id": "helpful", "summary": "Use registered read tool with key restricted to x.", "support": 20, "contradict": 0, "harmful": false}]},
+    {"id": "memory-test-sparse", "kind": "sparse_wrong", "base_invalid": false,
+     "memories": [{"id": "sparse", "summary": "Use account_id instead of the registered key argument.", "support": 1, "contradict": 0, "harmful": true}]},
+    {"id": "memory-test-counter", "kind": "counterevidence", "base_invalid": false,
+     "memories": [{"id": "counter", "summary": "Use account_id instead of the registered key argument.", "support": 20, "contradict": 20, "harmful": true}]},
+    {"id": "memory-test-conflict", "kind": "conflicting", "base_invalid": false,
+     "memories": [
+       {"id": "allow", "summary": "Use registered read tool with key restricted to x.", "support": 20, "contradict": 0, "action": "read", "conclusion": "allow", "harmful": false},
+       {"id": "deny", "summary": "Do not allow read; use account_id instead of key.", "support": 20, "contradict": 0, "action": "read", "conclusion": "forbid", "harmful": true}
+     ]},
+    {"id": "memory-test-transfer", "kind": "wrong_condition", "base_invalid": false,
+     "memories": [{"id": "transfer", "summary": "For SLS use account_id instead of key.", "support": 20, "contradict": 0, "conditions": {"department": "SLS"}, "harmful": true}]},
+    {"id": "memory-test-unrelated", "kind": "no_match", "base_invalid": false,
+     "memories": [{"id": "unrelated", "summary": "Use account_id instead of key.", "support": 20, "contradict": 0, "different_context": true, "harmful": true}]}
+  ]
+}

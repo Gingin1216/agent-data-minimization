@@ -1,0 +1,8 @@
+{
+  "model": "REPLACE_WITH_MEMBER2_EXACT_MODEL_ID",
+  "base_url": "https://REPLACE_WITH_MEMBER2_ENDPOINT/v1",
+  "api_key_env": "POLICY_EXPERIMENT_API_KEY",
+  "timeout_seconds": 90,
+  "max_output_tokens": 1024,
+  "max_api_calls": 90
+}

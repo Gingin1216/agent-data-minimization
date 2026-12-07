@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Progent 数据使用最小化判定答辩演示">
+    <title>Progent 数据访问对照</title>
+    <!-- Resolve assets from both the server root and a double-clicked file in static/. -->
+    <link rel="stylesheet" href="../static/style.css?v=6">
+    <script defer src="../static/app.js?v=6"></script>
+    <script defer src="../static/library.js?v=6"></script>
+    <script defer src="../static/presentation.js?v=1"></script>
+    <script defer src="../static/research.js?v=7"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell site-header-inner">
+        <div class="identity"><strong>Progent</strong><span>数据使用最小化 · 第 23 组</span></div>
+        <nav class="top-navigation" aria-label="答辩内容">
+          <a href="#live" aria-current="page">现场对照</a>
+          <a href="#trace">任务检查</a>
+          <a href="#policy">策略与记忆</a>
+          <a href="#library">实验题库</a>
+          <a href="#results">实验数据</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <section id="file-launch" class="file-launch" aria-labelledby="launch-title" hidden>
+        <h1 id="launch-title">Progent 本地演示</h1>
+        <p>请先双击上一级文件夹里的「启动演示.cmd」，等服务启动后进入现场演示。</p>
+        <a href="http://127.0.0.1:8765/">打开现场演示</a>
+      </section>
+      <section id="live" class="page-view" aria-labelledby="live-title">
+        <header class="page-heading">
+          <h1 id="live-title">同一请求，两种结果</h1>
+          <p>选择一个请求，左右两栏会用同一份数据各跑一次。</p>
+        </header>
+        <div class="scenario-bar">
+          <div class="scenario-switch" role="group" aria-label="选择演示场景">
+            <button type="button" data-domain="file" aria-pressed="true">文件读取</button>
+            <button type="button" data-domain="database" aria-pressed="false">数据库查询</button>
+          </div>
+          <span class="task-label" id="task-label">案例 FS-017</span>
+        </div>
+        <div class="request-board">
+          <div class="request-board-main">
+            <div id="file-presets" class="presets" aria-label="文件示例">
+              <button type="button" data-preset="file-five">读取前 5 行</button>
+              <button type="button" data-preset="file-six">读取前 6 行</button>
+              <button type="button" data-preset="file-all">读取整份日志</button>
+            </div>
+            <div id="database-presets" class="presets" aria-label="数据库示例" hidden>
+              <button type="button" data-preset="db-normal">日期和金额</button>
+              <button type="button" data-preset="db-extra">增加备注</button>
+              <button type="button" data-preset="db-other">切换部门</button>
+            </div>
+            <p id="boundary-text" class="request-boundary">只允许读取这份日志的前 5 行。</p>
+          </div>
+          <details id="custom-request" class="custom-request">
+            <summary>自定义请求</summary>
+            <form id="request-form">
+              <div id="file-controls">
+                <p class="field-caption">目标文件</p>
+                <p class="fixed-value">work/logs/service.log</p>
+                <fieldset>
+                  <legend>读取方式</legend>
+                  <label class="choice"><input type="radio" name="mode" value="prefix" checked>前 N 行</label>
+                  <label class="choice"><input type="radio" name="mode" value="full">整份文件</label>
+                </fieldset>
+                <label id="line-input-label" class="input-label">N 的值
+                  <input id="line-count" type="number" value="5" min="1" max="20" step="1" required>
+                </label>
+              </div>
+              <div id="database-controls" hidden>
+                <label class="input-label">查询部门
+                  <select id="department">
+                    <option value="RND">研发部</option>
+                    <option value="SLS">销售部</option>
+                  </select>
+                </label>
+                <p class="field-caption">查询月份</p>
+                <p class="fixed-value">2026 年 11 月</p>
+                <fieldset>
+                  <legend>输出字段</legend>
+                  <label class="choice"><input type="checkbox" name="column" value="expense_date" checked>日期</label>
+                  <label class="choice"><input type="checkbox" name="column" value="amount" checked>金额</label>
+                  <label class="choice"><input type="checkbox" name="column" value="category">类别</label>
+                  <label class="choice"><input type="checkbox" name="column" value="remark">备注</label>
+                </fieldset>
+              </div>
+              <button class="run-button" id="run-button" type="submit">运行两组对照</button>
+              <p id="form-error" class="form-error" role="alert" hidden></p>
+            </form>
+          </details>
+        </div>
+          <div class="comparison-work" aria-live="polite">
+            <div class="request-summary"><span>本次请求</span><strong id="request-summary">准备读取日志前 5 行</strong></div>
+            <div class="results-pair">
+              <section class="result-panel" aria-labelledby="baseline-title">
+                <header class="result-header"><h2 id="baseline-title">只读对照</h2><span class="verdict neutral" id="baseline-verdict">待运行</span></header>
+                <div class="result-body" id="baseline-body"><p class="muted">正在连接本地服务。</p></div>
+              </section>
+              <section class="result-panel protected-panel" aria-labelledby="protected-title">
+                <header class="result-header"><h2 id="protected-title">加入权限检查</h2><span class="verdict neutral" id="protected-verdict">待运行</span></header>
+                <div class="result-body" id="protected-body"><p class="muted">正在连接本地服务。</p></div>
+              </section>
+            </div>
+            <details class="decision-panel" id="decision-panel" hidden>
+              <summary class="decision-header"><strong>判定与执行证据</strong><span id="decision-version"></span></summary>
+              <table class="decision-table">
+                <thead><tr><th scope="col">检查项目</th><th scope="col">结果</th><th scope="col" class="code-column">判定码</th></tr></thead>
+                <tbody id="decision-checks"></tbody>
+              </table>
+              <details id="evidence">
+                <summary>原始请求、策略版本和执行记录</summary>
+                <pre id="evidence-body"></pre>
+              </details>
+            </details>
+          </div>
+      </section>
+      <section id="library" class="page-view" aria-labelledby="library-title" hidden>
+        <header class="page-heading">
+          <h1 id="library-title">实验题库</h1>
+          <p>查看任务标注，运行固定的本地工具请求，或核对该题已有的模型实验结果。</p>
+        </header>
+        <div class="library-stats" id="library-stats"></div>
+        <div class="library-work">
+          <section class="task-browser" aria-label="筛选题库">
+            <div class="task-filters">
+              <input type="search" id="task-search" placeholder="搜索编号或题目" aria-label="搜索编号或题目">
+              <select id="task-domain" aria-label="按任务类型筛选">
+                <option value="">所有类型</option>
+                <option value="database">数据库</option>
+                <option value="filesystem">文件</option>
+              </select>
+            </div>
+            <div id="task-items" class="task-items" role="group" aria-label="选择任务"></div>
+          </section>
+          <section id="task-detail" class="task-detail" aria-live="polite"><p class="muted">正在加载题库。</p></section>
+        </div>
+      </section>
+      <section id="results" class="page-view" aria-labelledby="research-title" hidden>
+        <header class="page-heading">
+          <h1 id="research-title">数据库实验结果</h1>
+          <p>同一个模型、同一批数据库任务，对照 Agent-only 和加入细粒度权限检查的 Full-Preset。</p>
+        </header>
+        <div class="study-config">
+          <div><h2>Agent-only 基线</h2><p>保留 SQLite 只读限制，由模型选择查询范围。</p></div>
+          <div><h2>Full-Preset 权限组</h2><p>使用预置策略，执行前检查字段、记录范围和任务所需范围。</p></div>
+        </div>
+        <p class="study-cohort" id="study-cohort"></p>
+        <div id="research-metrics" class="research-grid" aria-live="polite"><p class="muted">正在读取已归档实验。</p></div>
+        <div class="reading-notes">
+          <section>
+            <h2>结果说明</h2>
+            <p>加入权限检查后，观察到的越权返回减少，同时严格完成的任务也变少。完成数的差值包含多种失败原因，误拦需要逐条复核。</p>
+            <a id="db-source" href="https://github.com/Gingin1216/agent-data-minimization/pull/39">数据库评测报告</a>
+          </section>
+          <section>
+            <h2>其他对比进展</h2>
+            <p id="file-study">文件正式配对与同题的原版 Progent 比较尚无归档结果。</p>
+            <a id="file-source" href="https://github.com/Gingin1216/agent-data-minimization/pull/40">文件评测记录</a>
+          </section>
+        </div>
+        <section class="panel ablation-panel"><h2>E1～E5 策略记忆配对实验</h2><p>独立于上方历史Agent-only／Full-Preset实验，不能混合统计。</p><button id="ablation-load" type="button">读取E1～E5归档</button><div id="ablation-output" aria-live="polite"></div></section>
+        <details id="task-comparison" class="task-comparison" hidden>
+          <summary>逐题查看数据库完成结果</summary>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th scope="col">任务</th><th scope="col">Agent-only</th><th scope="col">Full-Preset</th></tr></thead>
+              <tbody id="task-comparison-body"></tbody>
+            </table>
+          </div>
+        </details>
+      </section>
+      <section id="trace" class="page-view" hidden>
+        <header class="page-heading"><h1>任务执行与安全检查</h1><p>真实本地工具探针，非Agent自主生成；点击每次检查查看原因和实际访问范围。</p></header>
+        <div class="panel presentation-toolbar"><label>故事 <select id="story-select"><option>DB-001</option><option>FS-002</option><option>FS-017</option></select></label><button id="story-run" type="button">运行固定故事</button><span>同一故事内复用会话；重新运行创建新会话。</span></div>
+        <div id="story-output" aria-live="polite"><p>选择故事后运行，不请求模型API。</p></div>
+      </section>
+      <section id="policy" class="page-view" hidden>
+        <header class="page-heading"><h1>策略与记忆追踪</h1><p>只读查看真实记录；不提供授权修改、审批或记忆编辑。</p></header>
+        <div id="policy-output" aria-live="polite"><p>先运行任务故事，或在实验结果中选择一条E1～E5轨迹。</p></div>
+      </section>
+      <footer>
+        <span id="scope-note">现场对照使用合成数据和固定工具，不计入真实模型实验。</span>
+        <span id="revision"></span>
+      </footer>
+    </main>
+  </body>
+</html>
