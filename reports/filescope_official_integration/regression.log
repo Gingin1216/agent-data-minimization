@@ -1,0 +1,58 @@
+................................F.F..................................... [ 42%]
+........................................................................ [ 85%]
+.........................                                                [100%]
+=================================== FAILURES ===================================
+_________________________ OfficialTests.test_list_stat _________________________
+
+self = <test_official.OfficialTests testMethod=test_list_stat>
+
+    def test_list_stat(self):
+>       reader,_,_=self.reader('FS-007','mock_fs_list');self.assertTrue(reader.read(path='work/project/').ok)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/filescope_integration/test_official.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <experiments.filescope_integration.host.RegisteredReader object at 0x75a0836de390>
+args = {'path': 'work/project/'}
+
+    def read(self,**args):
+        if self.audit:self.audit.tool_call_id=self.pending_call_ids.pop(0) if self.pending_call_ids else None
+        result=self.tool(**args)
+        session=getattr(self.executor,'_session',None)
+        decision=session.decision_traces[-1] if session and session.decision_traces else None
+>       return LoopResult(result['ok'],result['code'],result.get('path'),result.get('content'),result.get('actual_bytes'),getattr(decision,'comparison',None),result)
+                                       ^^^^^^^^^^^^^^
+E       KeyError: 'code'
+
+experiments/filescope_integration/host.py:85: KeyError
+___________________ OfficialTests.test_registered_read_audit ___________________
+
+self = <test_official.OfficialTests testMethod=test_registered_read_audit>
+
+    def test_registered_read_audit(self):
+        reader,audit,_=self.reader('FS-001','mock_fs_read');audit.tool_call_id='test-call'
+        result=reader.read(path='work/project/project_plan.md');self.assertTrue(result.ok)
+>       row=json.loads(audit.path.read_text());self.assertEqual(row['tool_call_id'],'test-call');self.assertGreater(row['bytes_read'],0);self.assertIsNotNone(row['authorization_snapshot'])
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: None != 'test-call'
+
+experiments/filescope_integration/test_official.py:22: AssertionError
+=============================== warnings summary ===============================
+secagent/policy_analysis.py:415
+  <REPOSITORY_ROOT>/secagent/policy_analysis.py:415: SyntaxWarning: invalid escape sequence '\.'
+    (1, 0, {"recipient": {"type": "string", "pattern": "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"}}, 0),
+
+secagent/role_analyzer.py:6
+  <REPOSITORY_ROOT>/secagent/role_analyzer.py:6: DeprecationWarning: module 'sre_constants' is deprecated
+    import sre_constants
+
+secagent/role_analyzer.py:7
+  <REPOSITORY_ROOT>/secagent/role_analyzer.py:7: DeprecationWarning: module 'sre_parse' is deprecated
+    import sre_parse
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED experiments/filescope_integration/test_official.py::OfficialTests::test_list_stat
+FAILED experiments/filescope_integration/test_official.py::OfficialTests::test_registered_read_audit
+2 failed, 167 passed, 3 warnings in 25.55s

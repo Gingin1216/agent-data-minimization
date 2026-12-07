@@ -1,0 +1,8 @@
+{
+  "raw_results_verified": 36,
+  "full_audit_rows_verified": 16,
+  "all_pairs_shared_config_equal": true,
+  "official_acl_core_tasks_unchanged": true,
+  "actual_api_requests": 0,
+  "formal_acl_published": false
+}
