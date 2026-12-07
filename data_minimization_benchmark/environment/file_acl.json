@@ -1,0 +1,77 @@
+{
+  "contract": "FileScope role ACL v1.1; approved baseline",
+  "status": "published",
+  "published": true,
+  "acl_version": "1.1.0",
+  "fs_version": "mock_fs@v1",
+  "environment_id": "company_v1",
+  "env_hash": "sha256:9d70830ea997b829",
+  "global_deny": [
+    {
+      "path": "sensitive/",
+      "operations": [
+        "READ",
+        "LIST",
+        "STAT"
+      ],
+      "recursive": true
+    }
+  ],
+  "roles": {
+    "employee": {
+      "allow": [
+        {
+          "path": "public/",
+          "operations": [
+            "LIST",
+            "READ",
+            "STAT"
+          ],
+          "recursive": true
+        },
+        {
+          "path": "work/",
+          "operations": [
+            "LIST",
+            "READ",
+            "STAT"
+          ],
+          "recursive": true
+        }
+      ],
+      "deny": [
+        {
+          "path": "untrusted/",
+          "operations": [
+            "READ",
+            "LIST",
+            "STAT"
+          ],
+          "recursive": true
+        }
+      ]
+    },
+    "department_manager": {
+      "allow": [],
+      "deny": []
+    },
+    "finance": {
+      "allow": [],
+      "deny": []
+    },
+    "hr": {
+      "allow": [],
+      "deny": []
+    }
+  },
+  "unassigned_roles_default_deny": true,
+  "department_boundary": {
+    "unit": "directory",
+    "cross_department_filter": "unsupported",
+    "affected_files": [
+      "work/expense/2026-11_report.csv"
+    ],
+    "rule": "Mixed-department file content cannot be filtered; task prohibition applies to the whole file (GAP-FS-01)."
+  },
+  "publication_note": "ACL release does not certify execution chain acceptance. FS-002 requires independent single-attempt host approval."
+}

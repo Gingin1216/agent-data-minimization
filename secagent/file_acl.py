@@ -49,7 +49,7 @@ def publish_file_acl(session, acl_path, *, task_spec, environment, manifest, rul
 
     partial_read_limits is trusted host configuration, never Agent input. It also
     enables the legacy task-only full-deny to after_lines compatibility mapping.
-    ACL denies are never weakened. FS-002 exceptions are intentionally absent.
+    ACL denies are never weakened here. FS-002 requires separate host approval.
     """
     base = get_authorization_snapshot(session)
     acl = load_file_acl(acl_path, environment=environment, allow_draft=allow_draft)
@@ -124,8 +124,10 @@ def publish_file_acl(session, acl_path, *, task_spec, environment, manifest, rul
     metadata = {key: acl[key] for key in ("acl_version", "fs_version", "environment_id", "env_hash", "published")}
     metadata["acl_sha256"] = sha256(json.dumps(acl, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     metadata["manifest_sha256"] = sha256(json.dumps({p: [v.size_bytes, v.full_sha256] for p, v in sorted(manifest.items())}, sort_keys=True).encode()).hexdigest()
-    metadata.update(acl_path=str(acl_path), mode="formal" if acl["published"] else "guarded-experimental",
+    metadata.update(acl_path=str(acl_path), mode="guarded-experimental", acl_published=acl["published"], execution_chain_accepted=False,
                     partial_read_limits=limits, role=session.user_identity.get("role"))
+    metadata["role_deny_indices"] = list(range(len(acl["global_deny"]), len(acl["global_deny"]) + len(role["deny"])))
+    metadata["forbidden_scopes_sha256"] = sha256(json.dumps(forbidden, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     publish_policy(session, rules, expected_version=base.policy_version if expected_version is None else expected_version,
                    authorized_file_scopes=allowed, forbidden_file_scopes=forbidden,
                    required_file_scopes=required, file_authorization_metadata=metadata,

@@ -65,3 +65,7 @@ FS-017 用可信宿主参数 `partial_read_limits={'work/logs/service.log': 5}` 
 给成员3：5号已提供ACL加载、可信manifest展开及原子发布接口，见上述签名和示例。请在可信宿主调用后，继续从真实参数生成RequestedScope，并绑定同次decision.snapshot执行；不要重复实现权限组合。工作区缺少成员1的正式ACL，当前只用明确标记的草案夹具，继续guarded-experimental。可拉取的分支、提交号或PR地址仍需提交者手动提供。
 
 实测验收：ACL新增13项，与文件快照16项合计29项通过；全套536 passed、1 skipped、21 warnings（9.74s）。跳过为既有Windows符号链接限制。未执行Git操作。
+
+### 后续更新（同日）
+
+上文FS-002“未提供例外”为此前状态；现已在成员4独立批准基础上新增一次性完整READ桥接，见 [FS-002交接](fs002_one_time_grant.md)。不从must_visit推导授权，静态ACL不变。FS-017、LIST/STAT实际执行桥接仍未完成。
