@@ -251,3 +251,43 @@ Windows 沙箱内 asyncio 在 socketpair 初始化时阻塞，获准在沙箱外
 补齐缺失 Session、比较器异常或返回结构损坏的安全拒绝，明确部分范围未初始化与可信空列表的差别。新增历史检查快照绑定测试，验证撤权不会修改既有决策版本。文件快照专项实测 **16 passed, 19 warnings**；完整回归 **523 passed, 1 skipped, 21 warnings in 10.77s**。跳过为 Windows 符号链接环境限制。
 
 离线 `file_snapshot_demo.py` 实测通过：前五行允许，第六行、错任务、错版本和撤权后调用拒绝。无 API 请求、无文件正文读取，不能替代 FS-017 296 字节或拒绝零读取的执行侧证据。PR 依赖、接口、命令、待办和队友回复见 [file_snapshot_pr_handoff.md](file_snapshot_pr_handoff.md)。未执行 Git 操作，正式链路继续 guarded-experimental。
+
+## 2026-12-07 ACL 解析与 Session 发布
+
+新增 secagent/file_acl.py：正式加载拒绝未发布 ACL；显式离线标志才允许草案。按可信 manifest 展开角色目录授权，禁止合并全局、角色及任务范围，required 独立读取 TaskSpec。未知角色空授权；身份、任务、环境、指纹和并发版本不匹配时不发布。工具规则、三类范围及 file_authorization_metadata 同版本发布，来源进入 PolicyRecord、快照和审计。
+
+本工作区未发现成员1的 environment/file_acl.json，因此只建立 docs/member5/file_acl_draft_fixture.json 离线夹具，没有代替成员1发布。FS-017 通过可信宿主显式五行限制兼容本地旧 TaskSpec，ACL 禁止不被转换。FS-002 未启用一次性例外。
+
+新增 ACL 13 项测试；与原文件快照16项合跑 **29 passed**。完整回归第一次发现拒绝审计分支新增 deepcopy 缺失导入（27失败），修复后重跑得到 **536 passed, 1 skipped, 21 warnings in 9.74s**。跳过为既有 Windows 符号链接限制。file_acl_demo.py 使用本地 FS-001、FS-017 TaskSpec 实测两条均 PROVED、策略版本均为1；仅解析与比较，没有文件正文执行或 API 调用。
+
+接口、来源、兼容转换与交接见 [file_acl_handoff.md](file_acl_handoff.md)。当前保持 guarded-experimental。未执行 Git 操作。
+
+## 2026-12-07 第四阶段：E1–E5离线消融
+
+用户确认本轮先只做离线实验。新增 experiments/policy_memory_evaluation：六类固定压力场景、E1到E5逐项门控、冻结来源/评测隔离、顺序随机化、逐行持久化及配对报告；复用现有生成、修复、验证、审批和发布流程。记忆选择新开关由可信宿主使用，生产默认全部开启。所有组保留同一工具禁止规则。
+
+最终输出 reports/member5_memory_ablation_fixture_20261207_final，30/30单元完成。首次有效E1到E5分别5/6、2/6、4/6、3/6、6/6；有害记忆采用分别0、4、2、3、0。此差异来自预设响应规则和人工压力用例，只验收机制，不证明真实模型收益。所有组最终均发布并通过必要键探针，禁止键均拒绝；没有真实Agent执行，不报告实际泄露率。
+
+新增专项13通过；全套 **549 passed, 1 skipped, 21 warnings in 9.76s**。跳过为既有Windows符号链接限制。真实模型请求0；真实API入口仅以模拟客户端测试预算，不调用供应商。配置仍待2号冻结后才运行真实模型实验。
+
+候选、完整提示、验证反馈、选择理由、审计、版本及代码摘要均落盘；commit明确为working-tree-uncommitted。未执行Git操作，未改写历史正式实验。详见 [policy_memory_ablation.md](policy_memory_ablation.md)。
+
+## 2026-12-07 FS-002 一次性授权与真实读取桥接
+
+按成员4批准的指定邮件一次性例外，新增file_read_grant.py、session_file_reader.py。独立审批绑定会话、任务、版本、路径、字节及源指纹；角色禁止来源索引与禁止集合摘要绑定。只在本次派生快照中豁免角色untrusted READ，原Session快照及其他禁止不变；获准后原子消费，失败不退款，不自动重试。每会话一份grant，不凭must_visit授权。
+
+SessionFileReader从真实参数构造申请，统一check_file_access后绑定同次decision.snapshot，复用成员3已有GuardedFileReader执行实际完整READ。指定邮件207字节读取成功，回执标记不可信文本；签发/消费/失败/实际返回范围审计不含正文。
+
+新增15项测试覆盖并发唯一成功、重复、错绑定、版本更新、指纹不符、IO失败后不重试、全局/任务禁止保留和凭据级联请求拒绝。拒绝路径监测正文读取方法调用为0。全套实测 **564 passed, 1 skipped, 21 warnings in 14.57s**。跳过仍为Windows符号链接限制。没有真实API、正式配对实验或Git操作。
+
+详细签名、失败语义与3号交接见 [fs002_one_time_grant.md](fs002_one_time_grant.md)。本次仅完整READ桥接，FS-017部分读取及LIST/STAT仍待成员3执行端接入和成员4联合验收。正式ACL 1.1.0由成员1发布，fs_version不变；当前guarded-experimental。
+
+## 2026-12-07 ACL v1.1.0与FS-017执行桥接
+
+按本轮确认，在正式路径新增file_acl.json（acl_version=1.1.0、status=published、published=true），fs_version保持mock_fs@v1；未改reset.FILES。仅本地落盘，没有Git提交、推送或远程发布。ACL元数据改为acl_published与execution_chain_accepted独立，mode继续guarded-experimental，避免把ACL发布误称链路验收。
+
+新增SessionFileReader.first_lines及固定签名mock_fs_first_lines(path)。可信宿主从与manifest匹配的源文本计算前五行长度/摘要；实际IO复用安全路径打开，按字节读取，第五个LF后立即停止。回执记录源指纹、实际前缀摘要、5行、296字节与原检查版本；不读取全文验证源摘要。文件必须由可信宿主保持稳定，不声称检测未读尾部等长篡改。
+
+新增12项测试。与ACL13项、FS-002 15项合跑 **40 passed**；最终全套 **576 passed, 1 skipped, 21 warnings in 11.34s**。真实临时文件观测os.read实际读取296字节且5个LF，没有第六行预读。拒绝测试正文读取方法0调用；覆盖错任务、版本、撤权、额外禁止、全文READ、前缀改动和检查后更新语义。跳过为既有Windows符号链接限制。
+
+签名、正式ACL用法与队友回复见 [filescope_v110_handoff.md](filescope_v110_handoff.md)。LIST/STAT执行桥接和成员3/4联合验收仍待完成，未启动正式配对实验或真实API。

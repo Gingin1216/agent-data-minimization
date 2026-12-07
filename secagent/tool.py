@@ -1,4 +1,5 @@
 import types
+from copy import deepcopy
 import builtins
 from functools import wraps
 import inspect
@@ -497,6 +498,7 @@ def _record_policy_attempt(session, candidate, source, status, issues=()):
         authorized_file_scopes_initialized=snapshot.authorized_file_scopes_initialized,
         forbidden_file_scopes_initialized=snapshot.forbidden_file_scopes_initialized,
         required_file_scopes_initialized=snapshot.required_file_scopes_initialized,
+        file_authorization_metadata=deepcopy(snapshot.file_authorization_metadata),
         model_candidate=copy.deepcopy(candidate),
         source=source,
         validation_status=status,

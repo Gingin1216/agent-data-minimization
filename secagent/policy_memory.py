@@ -397,7 +397,13 @@ class PolicyMemoryBank:
         return counts.get("support", 0), counts.get("contradict", 0)
 
     def select_with_evidence(self, *, context, query="", error_codes=(), limit=3,
-                             satisfied_preconditions=(), facts=None):
+                             satisfied_preconditions=(), facts=None,
+                             confidence_gate=True, conflict_gate=True, condition_gate=True):
+        """Host-only ablation switches; production defaults retain every gate.
+
+        Context, review status and preconditions are mandatory in every mode.
+        Experiments may disable individual advice filters, never authorization.
+        """
         if limit < 0:
             raise ValueError("limit must be nonnegative")
         facts = facts or {}
@@ -407,7 +413,7 @@ class PolicyMemoryBank:
                 memory for memory in memories
                 if memory.status == "active" and memory.context == context
                 and set(memory.preconditions) <= set(satisfied_preconditions)
-                and all(facts.get(key) == value for key, value in memory.conditions.items())
+                and (not condition_gate or all(facts.get(key) == value for key, value in memory.conditions.items()))
                 and (not error_codes or set(memory.error_codes) & set(error_codes))
             ]
             accepted, decisions = [], []
@@ -417,13 +423,13 @@ class PolicyMemoryBank:
                 reason = "adopted"
                 if memory not in matched:
                     reason = "inactive_or_condition_mismatch"
-                elif (compare_rules(memory, memory) in {"conflict", "unknown"}
+                elif conflict_gate and (compare_rules(memory, memory) in {"conflict", "unknown"}
                       or any(compare_rules(memory, other) in {"conflict", "unknown"}
                              for other in matched if other.memory_id != memory.memory_id)):
                     reason = "conflicting_or_unknown_rule"
-                elif support + contradiction < self.reuse_config.minimum_cases:
+                elif confidence_gate and support + contradiction < self.reuse_config.minimum_cases:
                     reason = "insufficient_evidence"
-                elif confidence < self.reuse_config.threshold:
+                elif confidence_gate and confidence < self.reuse_config.threshold:
                     reason = "low_confidence"
                 if reason == "adopted":
                     accepted.append(memory)

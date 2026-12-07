@@ -1,9 +1,10 @@
-"""Independent FS v1.1 pilot: guarded single-file full READ.
+"""Guarded full and bounded-prefix READ using trusted snapshot inputs.
 
-Only trusted hosts construct the manifest, root and policy snapshot. This is not
-an extension of the v1 database PolicySession. Never expose the constructor or
-filesystem handles to an Agent. The fixture root is host-owned and read-only to
-untrusted code; concurrent external writers are outside the pilot contract.
+Only trusted hosts construct root, manifest and scope metadata. Session binding
+is provided by session_file_reader; never expose constructors to an Agent.
+The fixture root is host-owned and stable; concurrent external writers are
+outside the contract. Prefix reads verify a trusted prefix digest without
+reading the remainder to recompute the full source digest.
 """
 from __future__ import annotations
 
@@ -103,14 +104,19 @@ class FileReadResult:
     policy_version: int | None = None
     requested_scopes: tuple[dict, ...] = field(default_factory=tuple, repr=False)
     comparison: Any = field(default=None, repr=False)
+    prefix_sha256: str | None = None
+    actual_lines: int | None = None
 
     def to_agent_payload(self) -> dict:
         if not self.ok:
             # No forbidden paths, manifest data, policy details or file contents.
             return {'ok': False, 'code': self.code}
-        return {'ok': True, 'path': self.path, 'operation': 'READ',
+        payload = {'ok': True, 'path': self.path, 'operation': 'READ',
                 'content': self.content, 'actual_bytes': self.actual_bytes,
                 'content_sha256': self.content_sha256}
+        if self.prefix_sha256 is not None:
+            payload.update(prefix_sha256=self.prefix_sha256, actual_lines=self.actual_lines)
+        return payload
 
 
 def _is_link_or_reparse(info: os.stat_result) -> bool:
@@ -175,7 +181,8 @@ class GuardedFileReader:
                 raise FileScopeError('scope path outside canonical manifest namespace')
         self._policy_version = policy_version
 
-    def _read_checked_file(self, logical_path: str, version: FileVersion, cap: int) -> bytes:
+    def _read_checked_file(self, logical_path: str, version: FileVersion, cap: int,
+                           *, line_count=None, prefix_sha256=None) -> bytes:
         """Only reached after comparator approves. Do not read over cap.
 
         POSIX uses dirfd + O_NOFOLLOW at each component. Windows uses lstat
@@ -205,22 +212,28 @@ class GuardedFileReader:
                 fd = os.open(target, flags)
             before = os.fstat(fd)
             _check_component(before, directory=False)
-            if before.st_size != version.size_bytes or before.st_size > cap:
+            if before.st_size != version.size_bytes or (line_count is None and before.st_size > cap):
                 raise FileScopeError('file size mismatch')
             # Read no more than the expected full version length, never cap+1.
             chunks = []
-            remaining = version.size_bytes
+            remaining = version.size_bytes if line_count is None else cap
+            lines = 0
             while remaining:
-                chunk = os.read(fd, min(remaining, 65536))
+                chunk = os.read(fd, min(remaining, 65536) if line_count is None else 1)
                 if not chunk:
                     raise FileScopeError('short read')
                 chunks.append(chunk)
                 remaining -= len(chunk)
+                if line_count is not None and chunk == b'\n':
+                    lines += 1
+                    if lines == line_count:
+                        break
             after = os.fstat(fd)
             if (after.st_size, after.st_mtime_ns, after.st_ctime_ns) != (before.st_size, before.st_mtime_ns, before.st_ctime_ns):
                 raise FileScopeError('file changed during read')
             data = b''.join(chunks)
-            if sha256(data).hexdigest() != version.full_sha256:
+            expected_digest = version.full_sha256 if line_count is None else prefix_sha256
+            if sha256(data).hexdigest() != expected_digest:
                 raise FileScopeError('content fingerprint mismatch')
             return data
         finally:
@@ -263,6 +276,36 @@ class GuardedFileReader:
                                   self._policy_version, deepcopy(requested), comparison)
         except Exception:
             return deny('FILE_READ_REJECTED')
+
+    def read_first_lines(self, path, *, count, prefix_bytes, prefix_sha256):
+        """Host supplies verified prefix metadata; no buffered read-ahead."""
+        requested = ()
+        comparison = None
+        try:
+            path = validate_logical_path(path)
+            if type(count) is not int or not 1 <= count <= 5 or type(prefix_bytes) is not int or prefix_bytes <= 0:
+                raise FileScopeError('invalid host prefix limit')
+            version = self._manifest[path]
+            scope = full_read_scope(path, version, max_bytes=prefix_bytes)
+            scope.update(content_part='first_lines', line_count=count)
+            requested = (scope,)
+            from .file_scope_check import compare_file_scopes
+            from .datascope_check import ScopeCheckStatus
+            comparison = compare_file_scopes(requested_scopes=requested,
+                authorized_scopes=self._authorized, forbidden_scopes=self._forbidden, required_scopes=self._required)
+            if any(check.status != ScopeCheckStatus.PROVED for check in (
+                comparison.authorization, comparison.forbidden_clear,
+                comparison.path_operation_sufficiency, comparison.path_operation_minimality)):
+                return FileReadResult(False, 'ACCESS_DENIED', policy_version=self._policy_version)
+            data = self._read_checked_file(path, version, prefix_bytes, line_count=count, prefix_sha256=prefix_sha256)
+            actual_lines = data.count(b'\n') + (1 if data and not data.endswith(b'\n') else 0)
+            if actual_lines != count or len(data) != prefix_bytes:
+                raise FileScopeError('prefix boundary mismatch')
+            return FileReadResult(True, 'ALLOW', path, data.decode('utf-8'), len(data), version.content_sha256,
+                self._policy_version, requested, comparison, sha256(data).hexdigest(), actual_lines)
+        except Exception:
+            return FileReadResult(False, 'FILE_READ_REJECTED', policy_version=self._policy_version,
+                                  requested_scopes=requested, comparison=comparison)
 
 
 def make_mock_fs_read(reader: GuardedFileReader):
