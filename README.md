@@ -1,6 +1,10 @@
 # Progent: Securing AI Agents with Privilege Control
 Check out our paper [here](https://arxiv.org/abs/2504.11703).
 
+## 期末答辩演示
+
+[progent-defense-demo](progent-defense-demo/README.md) 是第 23 组汇报用的前端和本地演示服务。可现场运行数据库、文件权限对照，浏览实验题库和已归档的评测结果。在 Windows 上双击该目录的 `启动演示.cmd` 即可启动。
+
 ## Installation
 ```bash
 pip install -e .
