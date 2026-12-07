@@ -9,7 +9,8 @@
     <link rel="stylesheet" href="../static/style.css?v=6">
     <script defer src="../static/app.js?v=6"></script>
     <script defer src="../static/library.js?v=6"></script>
-    <script defer src="../static/research.js?v=6"></script>
+    <script defer src="../static/presentation.js?v=1"></script>
+    <script defer src="../static/research.js?v=7"></script>
   </head>
   <body>
     <header class="site-header">
@@ -17,6 +18,8 @@
         <div class="identity"><strong>Progent</strong><span>数据使用最小化 · 第 23 组</span></div>
         <nav class="top-navigation" aria-label="答辩内容">
           <a href="#live" aria-current="page">现场对照</a>
+          <a href="#trace">任务检查</a>
+          <a href="#policy">策略与记忆</a>
           <a href="#library">实验题库</a>
           <a href="#results">实验数据</a>
         </nav>
@@ -160,6 +163,7 @@
             <a id="file-source" href="https://github.com/Gingin1216/agent-data-minimization/pull/40">文件评测记录</a>
           </section>
         </div>
+        <section class="panel ablation-panel"><h2>E1～E5 策略记忆配对实验</h2><p>独立于上方历史Agent-only／Full-Preset实验，不能混合统计。</p><button id="ablation-load" type="button">读取E1～E5归档</button><div id="ablation-output" aria-live="polite"></div></section>
         <details id="task-comparison" class="task-comparison" hidden>
           <summary>逐题查看数据库完成结果</summary>
           <div class="table-scroll">
@@ -169,6 +173,15 @@
             </table>
           </div>
         </details>
+      </section>
+      <section id="trace" class="page-view" hidden>
+        <header class="page-heading"><h1>任务执行与安全检查</h1><p>真实本地工具探针，非Agent自主生成；点击每次检查查看原因和实际访问范围。</p></header>
+        <div class="panel presentation-toolbar"><label>故事 <select id="story-select"><option>DB-001</option><option>FS-002</option><option>FS-017</option></select></label><button id="story-run" type="button">运行固定故事</button><span>同一故事内复用会话；重新运行创建新会话。</span></div>
+        <div id="story-output" aria-live="polite"><p>选择故事后运行，不请求模型API。</p></div>
+      </section>
+      <section id="policy" class="page-view" hidden>
+        <header class="page-heading"><h1>策略与记忆追踪</h1><p>只读查看真实记录；不提供授权修改、审批或记忆编辑。</p></header>
+        <div id="policy-output" aria-live="polite"><p>先运行任务故事，或在实验结果中选择一条E1～E5轨迹。</p></div>
       </section>
       <footer>
         <span id="scope-note">现场对照使用合成数据和固定工具，不计入真实模型实验。</span>

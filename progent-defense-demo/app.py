@@ -73,6 +73,8 @@ def git_revision(repo):
 
 
 def build_app(engine, library, cases, revision, evidence):
+    from presentation_data import load_ablation, run_story, STORIES
+    repo = getattr(engine, 'presentation_repo', DEFAULT_REPO)
     app = FastAPI(title="Progent 答辩演示", docs_url=None, redoc_url=None, openapi_url=None)
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
     app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
@@ -88,6 +90,19 @@ def build_app(engine, library, cases, revision, evidence):
     @app.get("/api/evidence")
     def comparison_archive():
         return {"revision": revision, **evidence}
+
+    @app.get('/api/presentation/ablation')
+    def ablation_archive():
+        return load_ablation(repo)
+
+    @app.post('/api/presentation/stories/{task_id}')
+    def story(task_id: str):
+        if task_id not in STORIES:
+            raise HTTPException(404, 'Unknown story')
+        try:
+            return run_story(engine, repo, task_id)
+        except (ValueError, KeyError, OSError):
+            raise HTTPException(503, 'Story dependencies unavailable; no result fabricated')
 
     @app.get("/api/tasks")
     def task_catalog():
@@ -118,6 +133,7 @@ def main():
     parser.add_argument("--repo", type=Path, default=DEFAULT_REPO, help="path to the read-only research checkout")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--no-browser", action="store_true")
+    parser.add_argument("--revision", default=None, help="manually supplied revision; no Git command is run")
     args = parser.parse_args()
     if not 1024 <= args.port <= 65535:
         parser.error("--port must be between 1024 and 65535")
@@ -133,8 +149,9 @@ def main():
 
     with TemporaryDirectory(prefix="progent-presentation-") as temporary:
         engine = DemoEngine(repo, Path(temporary))
+        engine.presentation_repo = repo
         library = TaskLibrary(repo, engine)
-        app = build_app(engine, library, CASES, git_revision(repo), load_evidence(repo))
+        app = build_app(engine, library, CASES, args.revision, load_evidence(repo))
         address = f"http://127.0.0.1:{args.port}"
         print(f"Progent 答辩演示 {address}", flush=True)
         if not args.no_browser:

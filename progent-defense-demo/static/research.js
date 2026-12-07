@@ -113,13 +113,15 @@
 
   function navigate() {
     const candidate = location.hash.slice(1);
-    const id = ["library", "results"].includes(candidate) ? candidate : "live";
+    const id = ["library", "results", "trace", "policy"].includes(candidate) ? candidate : "live";
     for (const section of sections) section.hidden = section.id !== id;
     for (const link of links) {
       if (link.hash === "#" + id) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
     }
     const notes = {
+      trace: "固定工具故事；不是真实Agent自主重试。",
+      policy: "只读审计和记忆记录；策略发布不等于任务完成。",
       results: "对比图使用已归档的数据库实验记录。",
       library: "本地工具请求与历史模型评分分开显示。文件工具使用演示授权。",
       live: "现场对照使用合成数据和固定工具，不计入真实模型实验。文件场景采用演示授权。",
