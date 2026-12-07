@@ -10,8 +10,8 @@ self = <test_official.OfficialTests testMethod=test_list_stat>
 >       reader,_,_=self.reader('FS-007','mock_fs_list');self.assertTrue(reader.read(path='work/project/').ok)
                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-experiments/filescope_integration/test_official.py:35: 
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/filescope_integration/test_official.py:35:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 self = <experiments.filescope_integration.host.RegisteredReader object at 0x75a0836de390>
 args = {'path': 'work/project/'}
