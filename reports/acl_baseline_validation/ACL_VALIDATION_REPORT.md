@@ -1,0 +1,6 @@
+基线dev 7b91726c2d88c0c261027d3c107817fb6f70061a；完整个人父分支f5eec79；独立feature/filescope-acl-baseline-validation。最新dev未变；PR47/49已合并，PR51 Open可合并、head f5eec79。
+本轮实际回归278 passed、0 failed、3 warnings、9 subtests passed，包含13项ACL验收，不相加历史172或73。随后T05补充错误任务Session后最终十三项再次通过，不和278相加。
+T01合法实际读取；T02敏感文件拒绝零IO；T03未初始化零IO；T04显式空授权零IO；T05无Session/错任务Session零IO；T06错版本零IO；T07官方一次性授权首读通过、二次拒绝零IO；T08FS013直接整文件请求拒绝零IO；T09实际五行296字节；T10第六行参数拒绝；T11全文范围拒绝；T12撤销后下一调用零IO；T13审计关联和审计失败扣留内容且如实保留268字节IO。
+拒绝类使用os.open/os.read探针或继承已验证的执行器回执，不只看模型话术。所有ACL正向测试显式草稿离线，不冒充正式发布。
+18条草稿双组端到端在PR51已有固定代码9da7875及36份哈希证据，本轮未重新跑矩阵也不算作新成绩。正式默认allow_draft=false仍会拒绝此draft，属于正确发布门控。
+当前字段为acl_version（不是version）、fs_version、status、published、roles.allow/deny及global_deny；与load_file_acl/publish_file_acl匹配。目录级allow保持目录选择器，加载器基于可信manifest解析逐文件指纹/字节；不可为适配而手动把任务must变成角色grant。全局/角色/任务deny共同进入快照，重复禁止并不需要删除；允许与任务禁止重叠是预期约束，不是错误冲突。角色/任务/环境校验与快照版本机制已有，UNKNOWN及未初始化不能放行。未找到必须修改源ACL才能兼容的错误。
