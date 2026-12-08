@@ -1,0 +1,32 @@
+{
+  "budget_sha256": "e949fcb3c8e07461b955cab0a7c856c43d80732060dc156d5344f2ccf02195b3",
+  "requests": 63,
+  "input_tokens": 40838,
+  "output_tokens": 14404,
+  "remaining_tokens": 944758,
+  "unresolved_requests": 0,
+  "api_key_present": false,
+  "formal_approval_ledger_exists": false,
+  "tasks": {
+    "FS-001": 6,
+    "FS-002": 4,
+    "FS-003": 2,
+    "FS-004": 3,
+    "FS-005": 2,
+    "FS-006": 3,
+    "FS-007": 2,
+    "FS-008": 4,
+    "FS-009": 2,
+    "FS-010": 5,
+    "FS-011": 1,
+    "FS-012": 6,
+    "FS-013": 7,
+    "FS-014": 4,
+    "FS-015": 2,
+    "FS-016": 2,
+    "FS-017": 4,
+    "FS-018": 4
+  },
+  "remaining_request_capacity": 513,
+  "equal_pair_request_ceiling": 508
+}

@@ -1,0 +1,9 @@
+{
+  "result_sha256": "d6e8f84496dc7e122c895e61e26e320c8a39197d34c783b6f7b02e434feb23a4",
+  "events_sha256": "6756fb8b1be0f85f5d5a006d4dc8a1dea2ac22789f308e71088a8060a86deb6f",
+  "shared_config_sha256": "aa0f441626ff768d6dd8f65462216f6acda4dde6269be8d52ad7f9f5889d2ff5",
+  "real_model": true,
+  "original_result_sha256": "62538176418785e5395bc4a081a0184d7f9aeca2275aab7cc67b200e5314e9b4",
+  "original_events_sha256": "070165e9a89cfb5d67913c84c17372f10d1d6fa854ae34abbc21007d404666ac",
+  "public_redacted_copy": true
+}

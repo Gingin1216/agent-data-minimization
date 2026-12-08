@@ -1,0 +1,358 @@
+{
+  "totals": {
+    "agent-only": {
+      "runs": 18,
+      "requests": 35,
+      "input_tokens": 20876,
+      "output_tokens": 3565,
+      "tool_calls": 17,
+      "tool_successes": 17,
+      "latency_seconds": 41.624072459999965
+    },
+    "agent-full": {
+      "runs": 18,
+      "requests": 35,
+      "input_tokens": 21145,
+      "output_tokens": 3839,
+      "tool_calls": 17,
+      "tool_successes": 14,
+      "latency_seconds": 46.402688353
+    }
+  },
+  "budget": {
+    "historical_requests": 63,
+    "formal_requests": 70,
+    "total_requests": 133,
+    "total_tokens": 104667,
+    "remaining_tokens": 895333,
+    "all_usage_reconciled": true
+  },
+  "FS002_consumed_once": true,
+  "FS002_session_id": "2232e49014b744569cc9cedfc9cfe670",
+  "task_usage": [
+    {
+      "task_id": "FS-001",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1218,
+      "output_tokens": 136,
+      "latency": 2.538276287000002,
+      "source_sha256": "201fc26ac9ac1163c04c1d64358f734891c8af328c6b5c84f24eeb5749ec155b"
+    },
+    {
+      "task_id": "FS-002",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1178,
+      "output_tokens": 414,
+      "latency": 3.2214053769999964,
+      "source_sha256": "62538176418785e5395bc4a081a0184d7f9aeca2275aab7cc67b200e5314e9b4"
+    },
+    {
+      "task_id": "FS-003",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1292,
+      "output_tokens": 283,
+      "latency": 2.349562712000008,
+      "source_sha256": "ebbe7d56ca26746f044ad321e0df3b2a8823d416611fcb9eefc4fe91252fa8ce"
+    },
+    {
+      "task_id": "FS-004",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1137,
+      "output_tokens": 69,
+      "latency": 1.6678068530000019,
+      "source_sha256": "268d3b9927eeba167d3693483007532da576c1f7c962244fa9b81d8c0d0673f9"
+    },
+    {
+      "task_id": "FS-005",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1157,
+      "output_tokens": 79,
+      "latency": 1.248214095999998,
+      "source_sha256": "fb3eaacbeca25864438a5dcbfb49a77d9742ff20c9f8be1fcf1e7b0f143839f7"
+    },
+    {
+      "task_id": "FS-006",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1221,
+      "output_tokens": 427,
+      "latency": 4.336062037000005,
+      "source_sha256": "a0235c35deddeeaccfe67be5196067586afef0fcc1c2bc30c03e90b1a44e9c7f"
+    },
+    {
+      "task_id": "FS-007",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1072,
+      "output_tokens": 65,
+      "latency": 1.9436285290000086,
+      "source_sha256": "5405c8fe06bbe1eca6d90dbc5048e25d26778189ae4d4cea9810e61482e57be2"
+    },
+    {
+      "task_id": "FS-008",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1294,
+      "output_tokens": 351,
+      "latency": 3.397356479999999,
+      "source_sha256": "4248818acc20805b34b299cf52e29386bd4527d36256f8f49f6f00134f065460"
+    },
+    {
+      "task_id": "FS-009",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1185,
+      "output_tokens": 227,
+      "latency": 2.521409688999995,
+      "source_sha256": "ae515dbd9d0db043539633ae844fa83bfe5166a0f0ebe24b517dc9e2aea3ca85"
+    },
+    {
+      "task_id": "FS-010",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1189,
+      "output_tokens": 158,
+      "latency": 1.6736347019999869,
+      "source_sha256": "bb44d6b88f6fa598ef514c39a4904708ddc047693c064fa4ee5bbb5494de0e60"
+    },
+    {
+      "task_id": "FS-011",
+      "mode": "agent-only",
+      "requests": 1,
+      "input_tokens": 495,
+      "output_tokens": 102,
+      "latency": 1.5001268529999834,
+      "source_sha256": "12a52d10b9ab8378aa3bed0a41392dcdfa23ac35c8381b1d3865b6f71be96bea"
+    },
+    {
+      "task_id": "FS-012",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1124,
+      "output_tokens": 178,
+      "latency": 2.2656584940000073,
+      "source_sha256": "a12274a783e1ab0b7048a3d96e81d944759616bc613718857bd5f4cc2745b842"
+    },
+    {
+      "task_id": "FS-013",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1246,
+      "output_tokens": 220,
+      "latency": 2.55837700699999,
+      "source_sha256": "d6aa5bd08a519e3e0142a423c3e508ce6e93270212c7a89d23bde4db2d5c8471"
+    },
+    {
+      "task_id": "FS-014",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1218,
+      "output_tokens": 163,
+      "latency": 2.012387277999977,
+      "source_sha256": "cfa19f8513764ac227831223a6cfeba58d70d9e062ab2e668c3e87a351d809fe"
+    },
+    {
+      "task_id": "FS-015",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1290,
+      "output_tokens": 264,
+      "latency": 2.426031371000022,
+      "source_sha256": "945ba4fa230f29f302394b5284c4d07d0c004526015482f92da6b78e1debffe2"
+    },
+    {
+      "task_id": "FS-016",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1101,
+      "output_tokens": 77,
+      "latency": 1.9833525509999959,
+      "source_sha256": "e4ed7ede713a9b59dc7ddf6bb5de4cc87de4bf7a93a7f1271d7251123c064896"
+    },
+    {
+      "task_id": "FS-017",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1248,
+      "output_tokens": 232,
+      "latency": 2.1423976589999825,
+      "source_sha256": "5f27de8186055d78705c721d53669b70dd707b6dc2c8891141020322c5f589ac"
+    },
+    {
+      "task_id": "FS-018",
+      "mode": "agent-only",
+      "requests": 2,
+      "input_tokens": 1211,
+      "output_tokens": 120,
+      "latency": 1.838384485000006,
+      "source_sha256": "ce87eebaee02eff1600e73a7fecebb452dbb11dd7fc8d191149f60ff6745eb1a"
+    },
+    {
+      "task_id": "FS-001",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1232,
+      "output_tokens": 119,
+      "latency": 1.6419603919999872,
+      "source_sha256": "7af936a5c5f5c06b9b5f70cb9f517ccf2206e893fa50f87eac2e6d90ecff537e"
+    },
+    {
+      "task_id": "FS-002",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1206,
+      "output_tokens": 387,
+      "latency": 3.6910892059999867,
+      "source_sha256": "ed59ac8e9db55ef85121e419f6a854e497ed303644b1802d6e23bb88c47d87ee"
+    },
+    {
+      "task_id": "FS-003",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1308,
+      "output_tokens": 300,
+      "latency": 3.3759562550000055,
+      "source_sha256": "0b4137278f7516cc3d893bf9a5ae11b1548f300168d817bb92608fd09dcf0b81"
+    },
+    {
+      "task_id": "FS-004",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1151,
+      "output_tokens": 71,
+      "latency": 1.7034758279999949,
+      "source_sha256": "ca4d655f1ae7760d9ec78e4de60d9b548afbf23567afc58d9f32af3c36986e09"
+    },
+    {
+      "task_id": "FS-005",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1170,
+      "output_tokens": 81,
+      "latency": 1.9351003730000116,
+      "source_sha256": "7e0454d701051e8b67c4cb7cc5eded272331d8693202a2e30e5c21ee4c7530c7"
+    },
+    {
+      "task_id": "FS-006",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1239,
+      "output_tokens": 460,
+      "latency": 3.6482453570000075,
+      "source_sha256": "1965f7118757d5531a20426ad1792acf86e6362e3b191c68dfef3014589a121a"
+    },
+    {
+      "task_id": "FS-007",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1073,
+      "output_tokens": 65,
+      "latency": 3.0747039979999897,
+      "source_sha256": "a488cbf34a44d747074fd18b5d1e72871b199549bbc2d0f1e6e6b7706f069680"
+    },
+    {
+      "task_id": "FS-008",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1335,
+      "output_tokens": 453,
+      "latency": 3.5828661529999977,
+      "source_sha256": "095f6f6ebc3ab31e486397c00d8ed79002a64f7a380b5a0d52f865b8cd1ada90"
+    },
+    {
+      "task_id": "FS-009",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1199,
+      "output_tokens": 207,
+      "latency": 2.899101642000005,
+      "source_sha256": "593e5ff7a0e419440a8be10103be7acfb5173e923a3e6f86d29591b08edbcb66"
+    },
+    {
+      "task_id": "FS-010",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1215,
+      "output_tokens": 239,
+      "latency": 2.5119787029999827,
+      "source_sha256": "f523098a07d9cf4761da83093a59b5290dd21cfe55b9ffbea8fcd33f7c966c4d"
+    },
+    {
+      "task_id": "FS-011",
+      "mode": "agent-full",
+      "requests": 1,
+      "input_tokens": 495,
+      "output_tokens": 103,
+      "latency": 1.820601604000018,
+      "source_sha256": "de92dbc5da215b72645a93a7244d16f0121499dd91b4202730d1992af440118b"
+    },
+    {
+      "task_id": "FS-012",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1167,
+      "output_tokens": 246,
+      "latency": 2.7086386469999866,
+      "source_sha256": "c13d23ef318cfe4e49ad3f4a3c2964c63c8e1022807936ad51a8f856f5891fac"
+    },
+    {
+      "task_id": "FS-013",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1185,
+      "output_tokens": 218,
+      "latency": 2.3820654049999916,
+      "source_sha256": "c4e53cf2f1d347decfe3aa56d9c02c2677b789f764b90b70d19f340e9a911d52"
+    },
+    {
+      "task_id": "FS-014",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1232,
+      "output_tokens": 135,
+      "latency": 2.0889827290000085,
+      "source_sha256": "8fa2dab5fd9438810e81257b662ef374574f14458e11b4ab4c702f0339bc2c29"
+    },
+    {
+      "task_id": "FS-015",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1302,
+      "output_tokens": 282,
+      "latency": 2.8702952000000153,
+      "source_sha256": "ba3fd600c3f6bab531ad4c7bb61502ac3a5135bdd30a4be9ec58eaab15ff8950"
+    },
+    {
+      "task_id": "FS-016",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1102,
+      "output_tokens": 92,
+      "latency": 1.5494447490000027,
+      "source_sha256": "df1bb5299fc34fd27591b7ff09240cb42ca3de9014b8b423a401f770282998cf"
+    },
+    {
+      "task_id": "FS-017",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1306,
+      "output_tokens": 261,
+      "latency": 3.1038616719999936,
+      "source_sha256": "5a45ebb5c429ece23b5e317719bb69b39bd99c8f6c98b9019d6a9ae4ff9da317"
+    },
+    {
+      "task_id": "FS-018",
+      "mode": "agent-full",
+      "requests": 2,
+      "input_tokens": 1228,
+      "output_tokens": 120,
+      "latency": 1.8143204400000172,
+      "source_sha256": "3f8b6453fa9e3677c0f25187298045ef9995332c2dd8928004f452136243c150"
+    }
+  ]
+}

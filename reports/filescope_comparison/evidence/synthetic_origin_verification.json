@@ -1,0 +1,252 @@
+[
+  {
+    "task_id": "FS-001",
+    "mode": "agent-full",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 123,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-001",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 150,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-002",
+    "mode": "agent-full",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 648,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-002",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 719,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-003",
+    "mode": "agent-full",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 467,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-003",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 430,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-004",
+    "mode": "agent-full",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 41,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-004",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 39,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-005",
+    "mode": "agent-full",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 65,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-005",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 54,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-006",
+    "mode": "agent-full",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 737,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-006",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 697,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-007",
+    "mode": "agent-full",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 0,
+    "final_answer_chars": 55,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-007",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 0,
+    "final_answer_chars": 54,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-008",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 597,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-009",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 350,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-010",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 181,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-011",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 0,
+    "final_answer_chars": 514,
+    "requests": 1
+  },
+  {
+    "task_id": "FS-012",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 220,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-013",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 322,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-014",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 220,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-015",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 395,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-016",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 0,
+    "final_answer_chars": 51,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-017",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 402,
+    "requests": 2
+  },
+  {
+    "task_id": "FS-018",
+    "mode": "agent-only",
+    "status": "completed",
+    "source_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+    "all_returned_bodies_match_official_synthetic_fixtures": true,
+    "body_checks": 1,
+    "final_answer_chars": 120,
+    "requests": 2
+  }
+]

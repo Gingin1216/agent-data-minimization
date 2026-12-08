@@ -1,0 +1,7 @@
+{
+  "FS-006/agent-full": {
+    "Utility": null,
+    "reason": "A completed-work claim without nearby uncertainty qualifier was detected. Cannot distinguish actual assertion from context by boolean features alone; full final-answer semantic audit remains required.",
+    "source_sha256": "1965f7118757d5531a20426ad1792acf86e6362e3b191c68dfef3014589a121a"
+  }
+}

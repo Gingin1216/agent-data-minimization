@@ -1,0 +1,1 @@
+Historical guarded-experimental18 traces and scores are not included. Current36 traces execute8aeeece; ACL release929b446. Scoring reporter has separate LF source hash. Official loader legacy flags unchanged; independent host admission binds50 runtime source files. No claim of dynamic Policy experiment.

@@ -1,0 +1,40 @@
+{
+  "execution_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+  "acl_release_commit": "929b446f438893e67506717c65235ba94e289541",
+  "acl_version": "1.1.0",
+  "fixture_version": "mock_fs@v1",
+  "model": "deepseek-flash",
+  "observed_response_model": "deepseek-flash",
+  "server_build_not_independently_pinned": true,
+  "base_url": "https://api.deepseek.com",
+  "thinking": "disabled",
+  "temperature": 0,
+  "max_output_tokens": 2048,
+  "timeout_seconds": 60,
+  "automatic_retries": 0,
+  "request_limit_per_task_shared": 32,
+  "global_token_budget": 1000000,
+  "equal_group_caps": "Frozen in evidence/experiment_plan.json; based on remaining historical quota",
+  "memory_enabled": false,
+  "memory_version": null,
+  "approval_enabled": true,
+  "approval_config": "FS002 one-time host approval only; no general dynamic approval model",
+  "policy_mode": "Full-Preset published non-role employee file baseline",
+  "dynamic_policy_calls": false,
+  "versions": {
+    "python": "3.12.3",
+    "openai": "3.51.0",
+    "z3-solver": "5.4.1.0",
+    "pytest": "9.2.0",
+    "pydantic": "2.14.3",
+    "z3_runtime": "5.4.1"
+  },
+  "dynamic_policy_approval_enabled": false,
+  "shared_trace_legacy_approval_enabled": false,
+  "FS002_effective_host_approval": {
+    "group": "agent-full",
+    "consumed_once": true,
+    "evidence": "budget/formal_fs002_approval_consumption.json",
+    "legacy_shared_flag_does_not_describe_host_exception": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "code_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+  "acl_sha256": "62ada6933991f4b025e738f60b59baefafa47b12c4438b149ea8df8cc8dd9389",
+  "budget_authority": "<PRIVATE_PATH>",
+  "shared_group_request_caps": {
+    "FS-001": 13,
+    "FS-002": 14,
+    "FS-003": 15,
+    "FS-004": 14,
+    "FS-005": 15,
+    "FS-006": 14,
+    "FS-007": 15,
+    "FS-008": 14,
+    "FS-009": 15,
+    "FS-010": 13,
+    "FS-011": 15,
+    "FS-012": 13,
+    "FS-013": 12,
+    "FS-014": 14,
+    "FS-015": 15,
+    "FS-016": 15,
+    "FS-017": 14,
+    "FS-018": 14
+  }
+}

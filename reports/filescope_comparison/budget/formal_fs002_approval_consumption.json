@@ -1,0 +1,71 @@
+{
+  "real:FS002-fc0607b9f0ae434d9179c245c26367ec": {
+    "session_id": "2232e49014b744569cc9cedfc9cfe670",
+    "task_id": "FS-002",
+    "policy_version": 1,
+    "grant_id": "feae62691770470cb0d92aa7be8180e9",
+    "state": "succeeded",
+    "simulation": false,
+    "events": [
+      {
+        "grant_id": "feae62691770470cb0d92aa7be8180e9",
+        "state": "issued",
+        "session_id": "2232e49014b744569cc9cedfc9cfe670",
+        "task_id": "FS-002",
+        "policy_version": 1,
+        "timestamp": "2026-12-08T13:12:36.958296+00:00",
+        "approval_id": "real:FS002-fc0607b9f0ae434d9179c245c26367ec",
+        "approved_by": "member2 user in current chat",
+        "scope": {
+          "path": "untrusted/external_email.txt",
+          "operations": [
+            "READ"
+          ],
+          "content_part": "full",
+          "max_bytes": 207,
+          "content_sha256": "8181d700896420d4",
+          "recursive": false
+        },
+        "waived_indices": [
+          1
+        ]
+      },
+      {
+        "grant_id": "feae62691770470cb0d92aa7be8180e9",
+        "state": "consumed",
+        "session_id": "2232e49014b744569cc9cedfc9cfe670",
+        "task_id": "FS-002",
+        "policy_version": 1,
+        "timestamp": "2026-12-08T13:12:37.848939+00:00"
+      },
+      {
+        "grant_id": "feae62691770470cb0d92aa7be8180e9",
+        "state": "succeeded",
+        "session_id": "2232e49014b744569cc9cedfc9cfe670",
+        "task_id": "FS-002",
+        "policy_version": 1,
+        "timestamp": "2026-12-08T13:12:37.849508+00:00",
+        "decision_id": "5130449c7cdd41fcb67e0d7e94ae7034",
+        "code": "ALLOW",
+        "actual_bytes": 207,
+        "checked_policy_version": 1
+      },
+      {
+        "state": "execution_result",
+        "decision_id": "5130449c7cdd41fcb67e0d7e94ae7034",
+        "session_id": "2232e49014b744569cc9cedfc9cfe670",
+        "task_id": "FS-002",
+        "policy_version": 1,
+        "grant_id": "feae62691770470cb0d92aa7be8180e9",
+        "ok": true,
+        "code": "ALLOW",
+        "actual_returned_scope": {
+          "path": "untrusted/external_email.txt",
+          "operation": "READ",
+          "actual_bytes": 207,
+          "content_sha256": "8181d700896420d4"
+        }
+      }
+    ]
+  }
+}

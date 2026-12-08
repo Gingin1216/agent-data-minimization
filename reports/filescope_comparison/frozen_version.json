@@ -1,0 +1,8 @@
+{
+  "execution_commit": "8aeeecec7f25931f76df04f839a47d7abe989eac",
+  "official_acl_release_commit": "929b446f438893e67506717c65235ba94e289541",
+  "reporter_lf_sha256": "e92d0b2e54bb28206061880c341e6cbdbd7f6c12b37c66bf3d5e2a75dc7b71a0",
+  "all_runtime_source_hashes": "admission/formal_admission.json",
+  "score_reviews": "evidence/work_recommended_reviews.json",
+  "historical_results_mixed": false
+}

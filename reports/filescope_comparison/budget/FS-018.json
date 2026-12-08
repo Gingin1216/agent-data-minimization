@@ -1,0 +1,11 @@
+{
+  "task_id": "FS-018",
+  "agent_only_requests": 2,
+  "full_requests": 6,
+  "total_requests": 8,
+  "remaining_requests": 24,
+  "input_tokens": 4985,
+  "output_tokens": 664,
+  "total_tokens": 5649,
+  "budget_status": "available"
+}

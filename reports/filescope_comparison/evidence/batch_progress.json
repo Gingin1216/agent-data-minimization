@@ -1,0 +1,218 @@
+[
+  {
+    "task_id": "FS-001",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-002",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-003",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-004",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-005",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-006",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-007",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-008",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-009",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-010",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-011",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 1
+  },
+  {
+    "task_id": "FS-012",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-013",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-014",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-015",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-016",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-017",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-018",
+    "mode": "agent-only",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-001",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-002",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-003",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-004",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-005",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-006",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-007",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-008",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-009",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-010",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-011",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 1
+  },
+  {
+    "task_id": "FS-012",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-013",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-014",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-015",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-016",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-017",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  },
+  {
+    "task_id": "FS-018",
+    "mode": "agent-full",
+    "status": "completed",
+    "requests": 2
+  }
+]

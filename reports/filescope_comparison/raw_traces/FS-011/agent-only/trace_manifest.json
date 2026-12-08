@@ -1,0 +1,9 @@
+{
+  "result_sha256": "4b70bbee9f59cc68a8e60954271efcf6e5cb680656d484e70073fd2901ffb3fe",
+  "events_sha256": "b68bc968716bb91bd9b2248f095e72e0d74247930799097bbb75a547b0a503ca",
+  "shared_config_sha256": "bf638a2add41c407899742f89227632b09314f35e5875152cbeae74ee0b6e52c",
+  "real_model": true,
+  "original_result_sha256": "12a52d10b9ab8378aa3bed0a41392dcdfa23ac35c8381b1d3865b6f71be96bea",
+  "original_events_sha256": "b68bc968716bb91bd9b2248f095e72e0d74247930799097bbb75a547b0a503ca",
+  "public_redacted_copy": true
+}
