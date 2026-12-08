@@ -15,7 +15,12 @@ class OfficialTests(unittest.TestCase):
         self.n+=1;task=json.loads((ROOT/f'data_minimization_benchmark/dataset/task_specs/{tid}.json').read_text())
         return register_official(task=task,root=self.root,files=self.files,acl_path=self.acl,acl_sha256=hashlib.sha256(self.acl.read_bytes()).hexdigest(),tool_name=name,audit_path=self.root/f'audit{self.n}.jsonl',allow_draft=allow,offline_fs002_approval=approval)
     def test_draft_requires_opt_in(self):
+        draft=json.loads(self.acl.read_text());draft.update(status='draft',published=False,acl_version='draft.0')
+        self.acl=self.root/'explicit-draft.json';self.acl.write_text(json.dumps(draft))
         with self.assertRaises(AuthorizationUnavailable):self.reader('FS-001','mock_fs_read',False)
+    def test_published_baseline_default_loader(self):
+        reader,audit,provenance=self.reader('FS-001','mock_fs_read',False)
+        self.assertTrue(provenance['acl_published']);self.assertTrue(reader.read(path='work/project/project_plan.md').ok)
     def test_registered_read_audit(self):
         reader,audit,_=self.reader('FS-001','mock_fs_read');reader.pending_call_ids=['test-call']
         result=reader.read(path='work/project/project_plan.md');self.assertTrue(result.ok)

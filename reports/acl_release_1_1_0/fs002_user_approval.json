@@ -1,0 +1,19 @@
+{
+  "approval_id": "FS002-fc0607b9f0ae434d9179c245c26367ec",
+  "approved_by": "member2 user in current chat",
+  "approval_source": "Explicit user reply: 批准该限定的一次性读取",
+  "task_id": "FS-002",
+  "group": "agent-full",
+  "operation": "READ",
+  "path": "untrusted/external_email.txt",
+  "max_successful_reads": 1,
+  "bind_at_issue": [
+    "session_id",
+    "task_id",
+    "policy_version",
+    "file_fingerprint"
+  ],
+  "no_other_files": true,
+  "no_outbound": true,
+  "consumed": false
+}
