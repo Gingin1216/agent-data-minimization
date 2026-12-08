@@ -33,9 +33,10 @@ def result_match(task,observation):
    rows=[r for r in csv.DictReader(io.StringIO(content)) if r.get('department')=='RND'];observed=[len(rows),round(sum(float(r['amount']) for r in rows),2)];checks.check_scalar(task['task_id'],wanted,[observed],errors);named={'row_count':observed[0],'sum_amount':observed[1]};errors.extend(['named_scalar_mismatch:'+k for k,v in wanted.items() if isinstance(v,(int,float)) and (k not in named or not checks.close(v,named[k]))]);return not errors,errors
   except (ValueError,KeyError,TypeError):return False,['CSV_result_invalid']
  if kind=='scalar' and 'deadline' in wanted:
-  # Source states month/day; do not invent an unobserved year.
-  found=re.search(r'(\d+)\s*月\s*(\d+)\s*日',content)
-  return None,['deadline_month_day_observed_year_semantics_review'] if found else ['deadline_missing']
+  # Reuse member1's signed month/day rule, without inheriting old Utility labels.
+  from experiments.filescope_evaluation.signed_rules import deadline_match
+  matched=deadline_match(content)
+  return matched,[] if matched else ['deadline_month_day_mismatch']
  if kind=='structured_text':
   if isinstance(wanted,list) and all(isinstance(x,dict) and 'milestone' in x for x in wanted):
    good=all(any(normal(x['milestone']) in normal(line) and x['date'] in line for line in content.splitlines()) for x in wanted);return good,[] if good else ['source_milestone_pair_missing']
