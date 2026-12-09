@@ -1,0 +1,19 @@
+基于完整个人分支c59d98287bd1da0f05a1500d016ee1b5c254fe2d，包含dev35dbec88e90960a92e9075c0c8013fcbea0c5544及5号4ae38c1；独立feature/filescope-policy-lifecycle-integration。本轮fetch确认dev和5号分支无进一步变化；PR41/42由dev合并历史确认，PR43依赖个人分支未擅自合并。模型调用0。
+# 兼容结论
+5号机制位于policy_record.py、policy_audit.py、policy_memory.py、policy_evolution.py、policy_generator.py、policy_updater.py、policy_repair.py、tool.py及新增测试。当前完整分支已包含，无需重复cherry-pick或重写。create_policy_session/publish_policy/get_authorization_snapshot/check_file_access旧入口保留；Guard不直接调用记忆模块。
+策略记忆通过memory_bank参数启用（None为关闭），检索受环境/角色/tenant/资源/操作/tools_hash约束；模型候选仍经验证/审批/动态子集检查，不直接产生FileScopegrant。任务ID绑定检查存在，但记忆设计允许符合上下文的跨任务提示复用，不等于每任务完全隔离；不能写成“不同任务永不复用”。
+MemoryContext含database_version而没有独立fs_version/task_spec_hash/policy_version；宿主实验配置必须额外记录fixture和TaskSpec哈希，FileScope专用陈旧记忆跨版本防护未全面验收。不能用通用DB示例宣称文件记忆所有场景通过。
+|场景|结论|证据与边界|
+|---|---|---|
+|S01|PASS|snapshot旧接口及缺Session检查|
+|S02|PASS|发布及FileScope初始化测试|
+|S03|PASS|版本冲突/历史快照测试|
+|S04|PASS|审批actor/decision事件测试；与文件回执按会话任务版本关联|
+|S05|PASS|拒绝/超时/EOF/票据修改均不能发布模型候选|
+|S06|PASS|memory_bank=None通路；未声明真实模型行为一致|
+|S07|PARTIAL|通用记忆开启测试通过；FileScope专用版本上下文集成未完成|
+|S08|PASS|保守置信门控/动态扩权拒绝，适用于已覆盖场景|
+|S09|PASS|冲突记忆抑制/当前规则子集检查|
+|S10|PASS|下一调用撤权；不声明立即中断|
+|S11|PASS|Executor拒绝时os.open/read未调用|
+|S12|PASS|3项新增桥接测试关联策略事件、文件决策、持久回执；非直接审批ID外键|

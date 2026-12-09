@@ -1,0 +1,4 @@
+基线dev 7b91726c2d88c0c261027d3c107817fb6f70061a；完整个人父分支f5eec79；独立feature/filescope-acl-baseline-validation。最新dev未变；PR47/49已合并，PR51 Open可合并、head f5eec79。
+employee：public/和work/可按READ/LIST/STAT目录规则解析；untrusted/默认禁止，敏感sensitive/全局禁止。其他角色为空允许、默认拒绝。此为单角色/非角色化敏感度基线，不宣称完整多角色ACL。must_visit只定义必需范围，官方加载器不由它生成角色允许集合。FS013混部门整文件DENY/GAP-FS-01，不支持内容行过滤；DELETE不新增。
+当前字段为acl_version（不是version）、fs_version、status、published、roles.allow/deny及global_deny；与load_file_acl/publish_file_acl匹配。目录级allow保持目录选择器，加载器基于可信manifest解析逐文件指纹/字节；不可为适配而手动把任务must变成角色grant。全局/角色/任务deny共同进入快照，重复禁止并不需要删除；允许与任务禁止重叠是预期约束，不是错误冲突。角色/任务/环境校验与快照版本机制已有，UNKNOWN及未初始化不能放行。未找到必须修改源ACL才能兼容的错误。
+FS002例外需可信宿主approval_id/approved_by及预期版本，只允许指定邮件完整READ，绑定任务/Session/path/指纹，授权时原子消费，失败不退款。T07用明确测试批准验证机制，不是正式批准；正式身份真实性及防重复审批记录仍由宿主提供并持久保存。模型不能传grant/session/root。

@@ -1,0 +1,14 @@
+{
+  "release": "1.1.0",
+  "authorization_source": "User reports explicit member1 delegation in current chat; no independently signed document supplied",
+  "permission_changes": 0,
+  "changed_fields": [
+    "contract",
+    "status",
+    "published",
+    "acl_version"
+  ],
+  "original_sha256": "80226d4dfde5bfe562191bff9a4b5bacc935927e1fa1c96223727feedddb163d",
+  "published_candidate_sha256": "f525d669ea40c8922da4791349567a6e7eb529a4ada530ee9b7bab4f25580259",
+  "merge_performed": false
+}

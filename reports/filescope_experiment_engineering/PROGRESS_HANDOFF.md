@@ -1,0 +1,4 @@
+基线dev35dbec88e90960a92e9075c0c8013fcbea0c5544；完整个人父分支efa7c1efb78cb930cab8b7b1e07d84b96ff52eae，包含PR43/44。独立feature/filescope-experiment-engineering。真实API调用0，无历史覆盖，无核心/TaskSpec更改。
+# 持续进度
+新增cli.py/test_cli.py；仅修改个人host桥接取comparison，不修改5号核心。实际CLI18AO完成、18Full因ACL阻塞；15项最终CLI通过，受影响119项通过。此前624/634等历史测试不冒充本轮。
+待后续：正式ACL输入→Full完整离线链路→审计/预算/配置冻结→另行真实执行。真实模型实现故意未在本轮CLI开放，本CLI仅模拟协议，不能通过删除模拟标志声称真实接入。FS004自动匹配null等语义审核保留。正式授权仍不得根据must_visit生成。

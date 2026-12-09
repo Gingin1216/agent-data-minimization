@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "git_commit",
+    "branch",
+    "policy_version",
+    "session_version",
+    "memory_enabled",
+    "memory_version",
+    "approval_enabled",
+    "approval_config",
+    "fixture_version",
+    "task_spec_version",
+    "agent_config",
+    "comparator_config",
+    "guard_config",
+    "tool_schema"
+  ],
+  "properties": {
+    "git_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "branch": {
+      "type": "string"
+    },
+    "policy_version": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "session_version": {
+      "type": [
+        "string",
+        "integer",
+        "null"
+      ],
+      "description": "无独立Session版本机制时null，不把policy_version重复冒充独立版本"
+    },
+    "memory_enabled": {
+      "type": "boolean"
+    },
+    "memory_version": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    },
+    "approval_enabled": {
+      "type": "boolean"
+    },
+    "approval_config": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    },
+    "fixture_version": {
+      "const": "mock_fs@v1"
+    },
+    "task_spec_version": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    },
+    "agent_config": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    },
+    "comparator_config": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    },
+    "guard_config": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    },
+    "tool_schema": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

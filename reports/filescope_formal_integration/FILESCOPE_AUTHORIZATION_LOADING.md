@@ -1,0 +1,4 @@
+# 授权加载适配
+host.load_authorization仅接受可信宿主固定SHA256配置，校验published/source/version/mock_fs@v1、12fixture完整manifest、角色allowed/forbidden/tool_rules。required来自TaskSpec，角色allowed绝不来自must_visit；FS013清空允许范围保持整体DENY。FS017只规范既有前缀/后缀任务规则，不删除其他禁止范围。
+本次定义的是待团队对齐的加载配置接口，不是新正式ACL规则。目前无正式已发布配置，加载器必须拒绝。测试仅用明确标记synthetic-unit-test-only的空授权，不能作为正式Full。
+发布复用create_policy_session/publish_policy；撤销复用publish_policy(...authorized_file_scopes=[]);下一次调用生效，无TTL/即时中断声明。来源与fixture版本在宿主provenance及审计中关联，不擅自新增核心字段。

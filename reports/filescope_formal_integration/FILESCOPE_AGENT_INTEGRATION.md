@@ -1,0 +1,7 @@
+# Agent接入适配
+register_full构建PolicyBoundFileExecutor并注册make_tool闭包；RegisteredReader适配既有loop.read/asdict协议。run_registered_agent复用既有模型/工具循环，注入request，不提供任何直接API入口；调用方负责预算和配置。模型tool_call_id排队关联持久审计。READ/LIST/STAT/first_lines工具名称固定在可信宿主，DELETE不支持。
+这仅为新增可调用接入模块，旧run.py未覆盖；生产CLI、Agent-only执行器、双组配置公平性和完整18对模拟Agent验收尚未完成。不能称正式Agent全面迁移完成。
+
+## 最新增量（覆盖前文实施状态）
+BaselineExecutor现已实现，复用受限物理IO辅助函数但不调用项目Gate；已有测试验证无Gate及路径逃逸拒绝。run_registered_agent适配原Agent循环。固定模拟Agent已实际执行：AO16项工具协议PASS、FS012 DELETE未实现、FS013无单文件探针BLOCKED；Full18项因正式ACL缺失BLOCKED。均不是Utility成绩。详细36行见mock_protocol_v1/offline_36_readiness.json。较早offline_36_readiness.json保留为实现前准入清单，不是最新执行结果。
+完整回归634 passed、1 skipped、9 subtests passed、3 warnings；覆盖新增10项及既有套件，不和较早41项相加。

@@ -1,0 +1,24 @@
+{
+  "dev_base": "7b91726c2d88c0c261027d3c107817fb6f70061a",
+  "source_acl": "data_minimization_benchmark/environment/file_acl.json",
+  "source_sha256": "80226d4dfde5bfe562191bff9a4b5bacc935927e1fa1c96223727feedddb163d",
+  "source_sha256_lf": "80226d4dfde5bfe562191bff9a4b5bacc935927e1fa1c96223727feedddb163d",
+  "candidate_sha256": "80226d4dfde5bfe562191bff9a4b5bacc935927e1fa1c96223727feedddb163d",
+  "candidate_revision": "draft.0-review-20261208",
+  "acl_version": "draft.0",
+  "proposed_release_version": "1.1.0",
+  "published": false,
+  "fixture_version": "mock_fs@v1",
+  "permission_semantic_changes": [],
+  "approval_record": null,
+  "release_performed": false,
+  "tests": {
+    "regression_passed": 278,
+    "subtests_passed": 9,
+    "failed": 0,
+    "final_acceptance_passed": 13,
+    "counts_overlap": true
+  },
+  "policy_versions": "per-session runtime; no invented global policy version",
+  "model_requests": 0
+}

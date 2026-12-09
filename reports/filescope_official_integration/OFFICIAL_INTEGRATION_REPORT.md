@@ -1,0 +1,5 @@
+# 官方权限链整合（草稿离线）
+基于dev 7b91726c2d88c0c261027d3c107817fb6f70061a，在独立分支feature/filescope-official-chain-integration本地合入最新dev与个人PR43/44/45代码，无冲突，不等于合并GitHub PR。
+新增official.py复用publish_file_acl及SessionFileReader/PolicyBoundFileExecutor；cli.py已切换官方加载器，prepare.py也已迁移。旧私有load_authorization仅保留兼容测试，不再是新CLI正式输入路径。固定ACL源SHA，验证失败关闭；allow_draft仅显式离线启用，不改published。官方工具规则由可信宿主按注册工具提供，不授予额外文件范围。
+READ和前缀走SessionFileReader，LIST/STAT走PolicyBoundFileExecutor；同一Session，Comparator和Guard不重写。Grant/root/task/line_count均不暴露给模型。Session桥和元数据桥结果统一旧Agent协议。FS002仅在草稿测试旗标下签发标为offline-protocol-fixture-only的一次性批准；正式使用仍需真实可信审批上下文。
+DurableAudit持久关联tool_call_id、decision_id、task/session/policy_version、snapshot和IO回执；审计失败扣留内容并保留非零actual_bytes。未知IO不填0，LIST/STAT零正文并非零元数据曝光。当前无TTL即时中断声明。

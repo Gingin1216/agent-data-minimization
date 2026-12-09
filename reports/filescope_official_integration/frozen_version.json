@@ -1,0 +1,14 @@
+{
+  "code_commit": "9da787599b5e84d8646b27bd8cfe61797f75342c",
+  "dev_base": "7b91726c2d88c0c261027d3c107817fb6f70061a",
+  "branch": "feature/filescope-official-chain-integration",
+  "acl_sha256": "80226d4dfde5bfe562191bff9a4b5bacc935927e1fa1c96223727feedddb163d",
+  "acl_status": "draft",
+  "acl_published": false,
+  "fixture_version": "mock_fs@v1",
+  "model_kind": "fixed_mock",
+  "memory_enabled": false,
+  "approval_config": "offline_FS002_test_approval_only",
+  "actual_api_requests": 0,
+  "formal_readiness": false
+}
