@@ -1,0 +1,5 @@
+基线dev35dbec88e90960a92e9075c0c8013fcbea0c5544；完整个人父分支efa7c1efb78cb930cab8b7b1e07d84b96ff52eae，包含PR43/44。独立feature/filescope-experiment-engineering。真实API调用0，无历史覆盖，无核心/TaskSpec更改。
+# 预算与轨迹
+复用现有Budget，不重复实现计数。绝对budget-root作为持久权威，换工作目录/重启子进程仍累计。两组按task_id共享32次；失败请求计入；缺可靠usage停止后续；100万全局上限。测试覆盖16AO+16Full后拒绝第33次、另一任务独立、未知usage阻止下一请求、Token上限、真实API账本禁止写入、已有输出拒绝覆盖且不额外扣费。
+本轮专用simulation_only账本34次模拟请求，模拟输入3400/输出340；真实API请求/Token均未消耗，不能和真实FileScope预算相加。失败模拟明确usage0仅用于确定性测试，不支持真实网络失败以0结算。
+每条result与events有SHA256；JSONL逐事件fsync，异常保存已成功IO；config含父git_commit、源文件hash、branch、policy/session版本、fixture/TaskSpec/模型/tool/memory/approval配置。memory=false，approval为静态可信发布；不存在独立session_version时null。

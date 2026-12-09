@@ -1,0 +1,6 @@
+# 当前交接
+官方ACL加载迁移、Session工具统一注册、READ/LIST/STAT/first_lines、持久审计、18对模拟协议均已实际验证。首次失败保留；核心不改。正式ACL仍草稿，不能宣称任务最终正式验收完成。旧报告的“Full18全部BLOCKED”属于此前无草稿加载的历史状态，最新以draft_cli_36_results_v2.json为准，草稿机制完成不改变正式NO-GO。
+首要行动：1号发布真实ACL版本；2号再用默认allow_draft=false跑同一CLI/18对验收，配置固定并核对真实预算后才能建议真实实验。不得修改published字段制造准入。
+
+## 最终冻结离线版本
+以9da787599b5e84d8646b27bd8cfe61797f75342c及frozen_draft_cli_36_results.json为最终草稿离线矩阵；36次实际CLI均completed，36份哈希及16条持久工具审计关联核验通过。较早v1/v2仅历史调试结果，不混算。全为模拟Agent，不是正式Full或真实模型成绩。

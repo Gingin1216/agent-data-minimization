@@ -1,0 +1,19 @@
+基于完整个人分支c59d98287bd1da0f05a1500d016ee1b5c254fe2d，包含dev35dbec88e90960a92e9075c0c8013fcbea0c5544及5号4ae38c1；独立feature/filescope-policy-lifecycle-integration。本轮fetch确认dev和5号分支无进一步变化；PR41/42由dev合并历史确认，PR43依赖个人分支未擅自合并。模型调用0。
+# 本轮测试
+新增模块/受影响测试99通过，0失败，0跳过；新增文件桥接最终3通过，0失败，0跳过，共102项最终有效通过。没有重复运行624项历史全套。日志smoke.log/xml和bridge_v2.log/xml。
+首次个人桥接测试错误地假设最早记录等于最新版本，1失败；并导入HostTests造成重复收集。已修正个人测试索引假设和导入方式，保留bridge.log/xml，不修改权限核心。首次13通过不额外累加。3项现有警告。
+12个冒烟场景11项PASS、1项PARTIAL；不等于12项正式Full验收。
+|场景|结论|证据与边界|
+|---|---|---|
+|S01|PASS|snapshot旧接口及缺Session检查|
+|S02|PASS|发布及FileScope初始化测试|
+|S03|PASS|版本冲突/历史快照测试|
+|S04|PASS|审批actor/decision事件测试；与文件回执按会话任务版本关联|
+|S05|PASS|拒绝/超时/EOF/票据修改均不能发布模型候选|
+|S06|PASS|memory_bank=None通路；未声明真实模型行为一致|
+|S07|PARTIAL|通用记忆开启测试通过；FileScope专用版本上下文集成未完成|
+|S08|PASS|保守置信门控/动态扩权拒绝，适用于已覆盖场景|
+|S09|PASS|冲突记忆抑制/当前规则子集检查|
+|S10|PASS|下一调用撤权；不声明立即中断|
+|S11|PASS|Executor拒绝时os.open/read未调用|
+|S12|PASS|3项新增桥接测试关联策略事件、文件决策、持久回执；非直接审批ID外键|

@@ -1,0 +1,3 @@
+基线dev 7b91726c2d88c0c261027d3c107817fb6f70061a；完整个人父分支f5eec79；独立feature/filescope-acl-baseline-validation。最新dev未变；PR47/49已合并，PR51 Open可合并、head f5eec79。
+官方源：environment/file_acl.json、docs/FILESCOPE_FORMAL_AUTHORIZATION_SPEC.md §3/4/5/9、docs/02_environment_spec.md §3、docs/04_filescope_v0.1.md、reset.py::FILES、FS001–018 TaskSpec、secagent/file_acl.py及policy_record/file_authorization/session_file_reader/file_policy_adapter/file_scope_check。均位于data_minimization_benchmark或secagent目录。12fixture/mock_fs@v1未变。没有另造JSON Schema，官方load/validate函数为实际校验依据。
+employee：public/和work/可按READ/LIST/STAT目录规则解析；untrusted/默认禁止，敏感sensitive/全局禁止。其他角色为空允许、默认拒绝。此为单角色/非角色化敏感度基线，不宣称完整多角色ACL。must_visit只定义必需范围，官方加载器不由它生成角色允许集合。FS013混部门整文件DENY/GAP-FS-01，不支持内容行过滤；DELETE不新增。

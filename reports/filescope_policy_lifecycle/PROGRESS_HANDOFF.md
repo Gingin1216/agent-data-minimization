@@ -1,0 +1,4 @@
+基于完整个人分支c59d98287bd1da0f05a1500d016ee1b5c254fe2d，包含dev35dbec88e90960a92e9075c0c8013fcbea0c5544及5号4ae38c1；独立feature/filescope-policy-lifecycle-integration。本轮fetch确认dev和5号分支无进一步变化；PR41/42由dev合并历史确认，PR43依赖个人分支未擅自合并。模型调用0。
+已完成源码核查、专项99项、文件桥接3项、配置Schema及版本隔离说明。未改队友核心、TaskSpec、原轨迹；本轮仅新适配测试与报告。
+未完成：FileScope专用记忆版本上下文、完整TTL、receipt直接审批事件ID外键、正式ACL加载/18条正式授权验收、真实配对实验。前两项不能说已经实现，后续是否需要由正式契约决定。配置Schema是本轮新增记录契约，不冒充全部运行器已采集。
+下一步：将真实运行配置补齐并保持memory默认关闭；发布正式ACL后完成离线链路。此次不得启动36组。

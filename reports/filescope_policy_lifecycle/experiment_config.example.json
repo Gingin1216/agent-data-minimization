@@ -1,0 +1,24 @@
+{
+  "git_commit": "c59d98287bd1da0f05a1500d016ee1b5c254fe2d",
+  "branch": "feature/filescope-policy-lifecycle-integration",
+  "policy_version": null,
+  "session_version": null,
+  "memory_enabled": false,
+  "memory_version": null,
+  "approval_enabled": false,
+  "approval_config": null,
+  "fixture_version": "mock_fs@v1",
+  "task_spec_version": "per-task SHA256 required at run time",
+  "agent_config": {
+    "status": "not_live"
+  },
+  "comparator_config": {
+    "module": "secagent.file_scope_check"
+  },
+  "guard_config": {
+    "module": "secagent.file_authorization"
+  },
+  "tool_schema": {
+    "status": "bind at freeze"
+  }
+}
