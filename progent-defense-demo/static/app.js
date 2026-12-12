@@ -122,7 +122,8 @@
   function showSide(id, result, kind, note, executed) {
     const body = byId(id);
     const measures = element("div", "metric-line");
-    body.replaceChildren(element("p", "result-reason", note), measures);
+    body.replaceChildren(measures);
+    if (note) body.prepend(element("p", "result-reason", note));
     if (kind === "file") {
       const bytes = Number.isFinite(result.bytes) ? result.bytes + " 字节" : "未记录";
       measures.append(metric("返回", result.lines.length + " 行"), metric("读取", bytes));
@@ -184,8 +185,8 @@
       if (activeRequest !== controller) return;
       setVerdict("baseline-verdict", "已执行", "neutral");
       setVerdict("protected-verdict", result.protected.ok ? "已放行" : "已拒绝", result.protected.ok ? "permit" : "deny");
-      showSide("baseline-body", result.baseline, result.domain, "按提交的范围执行固定只读示例。", true);
-      showSide("protected-body", result.protected.actual, result.domain, result.protected.reason, result.protected.executed);
+      showSide("baseline-body", result.baseline, result.domain, "", true);
+      showSide("protected-body", result.protected.actual, result.domain, result.protected.ok ? "" : result.protected.reason, result.protected.executed);
       showDecision(result.protected);
     } catch (error) {
       if (activeRequest === controller && error.name !== "AbortError") {

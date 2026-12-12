@@ -137,6 +137,7 @@ pre { max-height: 230px; overflow: auto; margin-bottom: 0; font: 12px/1.6 Consol
 .study-config > div { border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 6px; padding: 11px 13px; background: var(--blue-lite); }
 .study-config > div:last-child { border-color: var(--green-line); border-left-color: var(--green); background: var(--green-lite); }
 .study-config p, .reading-notes p { color: var(--muted); font-size: 13px; line-height: 1.65; margin: 4px 0; }
+.research-selector { margin-bottom: 13px; }
 .study-cohort { color: var(--muted); font-size: 13px; margin-block: 12px; min-height: 16px; }
 .research-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .metric-card { border: 1px solid var(--line); border-radius: 7px; background: var(--paper); padding: 13px; }
@@ -178,6 +179,7 @@ pre { max-height: 230px; overflow: auto; margin-bottom: 0; font: 12px/1.6 Consol
 .task-result code { display: block; padding: 7px; background: var(--back); overflow-wrap: anywhere; }
 .task-result h3 { margin: 0; font-size: 15px; }
 .task-result .table-scroll { margin-top: 10px; }
+footer:has(#revision:empty) { display: none; }
 footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-block: 15px 21px; color: var(--muted); font-size: 12px; line-height: 1.6; border-top: 1px solid var(--line); padding-top: 8px; }
 
 @media (max-width: 960px) {

@@ -31,8 +31,8 @@
       const second = archiveNames[task.archive.guarded] || task.archive.guarded;
       return "Agent-only " + first + " · Full-Preset " + second;
     }
-    if (task.archive.signed) return "已有真实运行，评分已签收";
-    return task.archive.candidate ? "已有真实补测，评分待签收" : "已有真实运行，结果待确认";
+    if (task.archive.signed) return "早期文件实验 · 已签收";
+    return "早期文件实验 · 待确认";
   }
 
   function tableView(columns, rows) {
@@ -122,7 +122,7 @@
       button.addEventListener("click", () => runTask(task, probe, output));
       probes.append(button);
     }
-    output.append(node("p", "muted", task.probes.length ? "选择上面的固定请求即可测试工具。该结果与模型评分独立。" : "本题有任务规格，可根据上面的归档状态查看进展。"));
+    if (!task.probes.length) output.append(node("p", "muted", "本题暂无本地示例。"));
     panel.replaceChildren(node("h2", "", task.id + " " + task.title), node("p", "", task.question),
                           annotations, probes, output);
   }

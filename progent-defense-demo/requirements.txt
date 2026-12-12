@@ -4,6 +4,5 @@ docstring_parser
 jsonschema
 pydantic>=2,<3
 openai
-anthropic
 sqlglot>=30.31.0,<31
 z3-solver
