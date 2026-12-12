@@ -19,7 +19,7 @@ def demo(tmp_path, monkeypatch):
     engine = engine_module.DemoEngine(ROOT, tmp_path)
     engine.presentation_repo = ROOT
     library = library_module.TaskLibrary(ROOT, engine)
-    app = server.build_app(engine, library, engine_module.CASES, 'manual-test-revision', {'database': None, 'files': None})
+    app = server.build_app(engine, library, engine_module.CASES, 'manual-test-revision', server.load_evidence(ROOT))
     return TestClient(app, base_url="http://127.0.0.1"), engine, importlib.import_module('presentation_data')
 
 
@@ -91,5 +91,14 @@ def test_existing_endpoints_and_static_new_tabs(demo):
         assert client.get(url).status_code == 200
     html = client.get('/').text
     assert 'id="trace"' in html and 'id="policy"' in html and 'id="ablation-output"' in html
-    assert client.post('/api/compare', json={'domain':'database','columns':['expense_date','amount'],'department':'RND'}).status_code == 200
+    payload = {'domain': 'database', 'columns': ['expense_date', 'amount'], 'department': 'RND'}
+    assert client.post('/api/compare', json=payload).json()['protected']['ok']
+    payload['columns'] = ['amount']
+    amount_only = client.post('/api/compare', json=payload).json()['protected']
+    assert not amount_only['executed']
+    assert any(check['code'] == 'missing_output_fields' for check in amount_only['checks'])
+    archive = client.get('/api/evidence').json()['filescope']
+    assert [group['runs'] for group in archive['groups']] == [18, 18]
+    assert [group['strict'] for group in archive['groups']] == [16, 16]
+    assert [group['forbidden_path_executed'] for group in archive['groups']] == [2, 0]
 

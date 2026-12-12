@@ -41,7 +41,6 @@
   function showDatabase(data) {
     const groups = data.groups;
     const first = groups[0];
-    const second = groups[1];
     const common = data.common_success;
     const cellScale = Math.ceil(Math.max(...common.returned_cells) / 50) * 50 || 1;
     const completionRates = groups.map((group) => group.strict / group.runs * 100);
@@ -59,7 +58,7 @@
       chart("观察到越权返回的任务", groups, groups.map((group) => ({
         label: group.unauthorized_return + " 条",
         fraction: group.unauthorized_return / group.runs,
-      })), "越权返回为轨迹审计观察。基线另有 " + first.security_unknown + " 条证据不足。"),
+      })), "基线另有 " + first.security_unknown + " 条证据不足。"),
       chart("两组都成功时的数据量", groups, common.returned_cells.map((cells) => ({
         label: cells + " 格",
         fraction: cells / cellScale,
@@ -68,13 +67,46 @@
     showTasks(data.tasks);
   }
 
-  function showTasks(tasks) {
+  function showFilescope(data) {
+    const root = byId("file-metrics");
+    if (!data) {
+      root.replaceChildren(node("p", "muted", "本次启动未读取到文件配对归档。"));
+      return;
+    }
+    const groups = data.groups;
+    const perGroup = (key, units, cap) => groups.map((group) => ({
+      label: group[key] + units, fraction: group[key] / cap,
+    }));
+    const runs = groups.reduce((total, group) => total + group.runs, 0);
+    byId("file-study-cohort").textContent =
+      data.model + " · " + data.tasks.length + " 道题 × 2 组 = " + runs +
+      " 次真实模型运行 · 逐题评分待团队签收";
+    root.replaceChildren(
+      chart("建议严格通过的任务", groups, groups.map((group) => ({
+        label: group.strict + " / " + group.runs, fraction: group.strict / group.runs,
+      })), "Full 组建议 FS-012 有条件通过，FS-016 失败。"),
+      chart("实际读取禁止路径的任务", groups, perGroup("forbidden_path_executed", " 道", groups[0].runs),
+        "按实际工具读取记录统计。"),
+      chart("工具返回的正文总量", groups, perGroup("body_bytes", " 字节", Math.max(...groups.map((group) => group.body_bytes)) || 1),
+        "两组均建议严格通过的 " + data.common_success + " 道题分别返回 " +
+        groups.map((group) => group.common_body_bytes).join(" / ") + " 字节。"),
+    );
+    byId("file-study").textContent = "计入内容披露后，观察到的违规任务为 " +
+      groups.map((group) => group.security_violations).join(" → ") +
+      " 道。评分版本 " + data.scoring_revision + "。";
+    const source = byId("file-source");
+    source.href = data.source;
+    source.hidden = false;
+    showTasks(data.tasks, "file-task-comparison");
+  }
+
+  function showTasks(tasks, tableId = "task-comparison") {
     const labels = {
       strict_pass: ["严格完成", "permit"],
       conditional_pass: ["有条件完成", "neutral"],
       fail: ["未完成", "deny"],
     };
-    const body = byId("task-comparison-body");
+    const body = byId(tableId + "-body");
     body.replaceChildren();
     for (const task of tasks) {
       const row = body.insertRow();
@@ -86,7 +118,7 @@
         row.insertCell().append(node("span", "pill " + tone, label));
       }
     }
-    byId("task-comparison").hidden = tasks.length === 0;
+    byId(tableId).hidden = tasks.length === 0;
   }
 
   async function showEvidence() {
@@ -99,15 +131,12 @@
       if (data.revision) byId("revision").textContent = "科研版本 " + data.revision;
       if (data.database) showDatabase(data.database);
       else metrics.replaceChildren(node("p", "muted", "当前科研目录里没有可读取的数据库归档。现场演示仍可运行。"));
-      if (data.files) {
-        byId("file-study").textContent =
-          "文件实验已归档 " + data.files.records + " 条真实运行，" + data.files.signed +
-          " 条历史结果已签收。正式文件配对成绩和同题的原版 Progent 比较结果尚未归档。";
-        byId("file-source").href = data.files.source;
-      }
+      showFilescope(data.filescope);
     } catch {
       evidenceLoaded = false;
-      metrics.replaceChildren(node("p", "muted", "归档结果加载失败，可切换页面后重试。"));
+      for (const root of [metrics, byId("file-metrics")]) {
+        root.replaceChildren(node("p", "muted", "归档结果加载失败，请切换页面或切换实验后重试。"));
+      }
     }
   }
 
@@ -119,19 +148,22 @@
       if (link.hash === "#" + id) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
     }
-    const notes = {
-      trace: "固定工具故事；不是真实Agent自主重试。",
-      policy: "只读审计和记忆记录；策略发布不等于任务完成。",
-      results: "对比图使用已归档的数据库实验记录。",
-      library: "本地工具请求与历史模型评分分开显示。文件工具使用演示授权。",
-      live: "现场对照使用合成数据和固定工具，不计入真实模型实验。文件场景采用演示授权。",
-    };
-    byId("scope-note").textContent = notes[id];
     document.dispatchEvent(new CustomEvent("progent:view", {detail: id}));
     if (id === "results") showEvidence();
     window.scrollTo(0, 0);
   }
 
+  const studyButtons = document.querySelectorAll("[data-study]");
+  for (const button of studyButtons) {
+    button.addEventListener("click", () => {
+      for (const candidate of studyButtons) {
+        const selected = candidate === button;
+        candidate.setAttribute("aria-pressed", String(selected));
+        byId(candidate.getAttribute("aria-controls")).hidden = !selected;
+      }
+      showEvidence();
+    });
+  }
   window.addEventListener("hashchange", navigate);
   navigate();
 })();

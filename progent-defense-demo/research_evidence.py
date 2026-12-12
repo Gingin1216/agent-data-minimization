@@ -2,6 +2,7 @@
 
 from csv import DictReader
 import json
+from pathlib import Path
 
 
 GITHUB = "https://github.com/Gingin1216/agent-data-minimization"
@@ -69,4 +70,8 @@ def load_evidence(repo):
         files = file_evidence(reports / "filescope_followup_delivery_20261205")
     except (OSError, KeyError, ValueError):
         files = None
-    return {"database": database, "files": files}
+    try:
+        filescope = json.loads(Path(__file__).with_name("filescope_results.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        filescope = None
+    return {"database": database, "files": files, "filescope": filescope}
