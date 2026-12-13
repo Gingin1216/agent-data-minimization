@@ -70,7 +70,8 @@ def main():
     key=os.getenv('DEEPSEEK_API_KEY') or getpass.getpass('DeepSeek API Key (hidden; 12 cells / up to 24 requests, Enter to run): ')
     if not key.strip():
         raise SystemExit('No key')
-    client=OpenAI(api_key=key.strip(), **CONFIG)
+    client=OpenAI(api_key=key.strip(), base_url=CONFIG['base_url'],
+                  timeout=CONFIG['timeout'], max_retries=CONFIG['max_retries'])
     out.mkdir(parents=True,exist_ok=False)
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in HERE.iterdir() if p.suffix in ('.py','.json')}
     (out/'manifest.json').write_text(json.dumps(dict(hashes=hashes,config=CONFIG,cap=24,output_limit=768,
