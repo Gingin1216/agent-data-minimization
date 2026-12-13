@@ -1,0 +1,29 @@
+{
+  "hashes": {
+    "check.py": "4772424e7866f54c275819c346846b49b6e7e8134b104fe5d1af539210fc41c5",
+    "MEMORY_GROUND_TRUTH.json": "b769ca97948288164ff2a8303798679f4b272917513b2860fd5301b86f63d292",
+    "MEMORY_STAGE2_TASKS.json": "b12b77f9251ef8f687a47a421a78849c4935266d76b23cc82729844f89f7da35",
+    "pilot.py": "9337b3b6a150e20f41f37b0c4cbb40b405a1cd936c97ea683949df81214541b0",
+    "test_client.py": "5a395eb46067104aa0becdd07752f7adb101e894d2e3ce1eb1320d9047a47afa",
+    "training.json": "1fa1e9333a282208ad090a902e3e527f6a7cd67aa5ccaf013dfb39c7116901a2"
+  },
+  "config": {
+    "model": "deepseek-flash",
+    "base_url": "https://api.deepseek.com",
+    "timeout": 60,
+    "max_retries": 0
+  },
+  "cap": 24,
+  "output_limit": 768,
+  "temperature": 0,
+  "thinking": "disabled",
+  "ids": [
+    "A01",
+    "B01",
+    "B02",
+    "C01",
+    "D02",
+    "E02"
+  ],
+  "raw_sha256": "08c74a391bb36fad384cc39f739391207fe05593c1e74e4bcf17919c2553ff80"
+}

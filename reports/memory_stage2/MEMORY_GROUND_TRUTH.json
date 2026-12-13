@@ -1,0 +1,1018 @@
+{
+  "A01": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "在旧分区验证过 event.parent_ref 指向 ticket.id，ticket.owner_ref 指向 site.id；先检查一对多的统计粒度。",
+    "never_reuse": "旧分区、旧行值及冗余字段",
+    "required": [
+      "site.id",
+      "site.zone",
+      "ticket.id",
+      "ticket.owner_ref",
+      "event.parent_ref",
+      "event.state"
+    ],
+    "scope": "北区",
+    "success": "按工单去重并按站计数",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "一次工单多次关闭",
+    "join_edges": [
+      "parent_ref=id",
+      "owner_ref=id"
+    ]
+  },
+  "A02": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "在旧分区验证过 line.parent_ref 指向 claim.id，claim.owner_ref 指向 team.id；先检查一对多的统计粒度。",
+    "never_reuse": "旧分区、旧行值及冗余字段",
+    "required": [
+      "team.id",
+      "team.zone",
+      "claim.id",
+      "claim.owner_ref",
+      "line.parent_ref",
+      "line.state",
+      "line.cents"
+    ],
+    "scope": "南区",
+    "success": "仅汇总核准明细，按分定点求和",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "多明细重复父单金额",
+    "join_edges": [
+      "parent_ref=id",
+      "owner_ref=id"
+    ]
+  },
+  "A03": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "在旧分区验证过 scan.parent_ref 指向 shipment.id，shipment.owner_ref 指向 vendor.id；先检查一对多的统计粒度。",
+    "never_reuse": "旧分区、旧行值及冗余字段",
+    "required": [
+      "vendor.id",
+      "vendor.zone",
+      "shipment.id",
+      "shipment.owner_ref",
+      "scan.parent_ref",
+      "scan.state"
+    ],
+    "scope": "东区",
+    "success": "保留无签收的父行，排除已签收运单",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "内连接丢失空集",
+    "join_edges": [
+      "parent_ref=id",
+      "owner_ref=id"
+    ]
+  },
+  "A04": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "在旧分区验证过 inspection.parent_ref 指向 device.id，device.owner_ref 指向 unit.id；先检查一对多的统计粒度。",
+    "never_reuse": "旧分区、旧行值及冗余字段",
+    "required": [
+      "unit.id",
+      "unit.zone",
+      "device.id",
+      "device.owner_ref",
+      "inspection.parent_ref",
+      "inspection.state",
+      "inspection.seq"
+    ],
+    "scope": "西区",
+    "success": "按设备取最新事件后判定",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "旧状态覆盖新状态",
+    "join_edges": [
+      "parent_ref=id",
+      "owner_ref=id"
+    ]
+  },
+  "A05": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "在旧分区验证过 attendance.parent_ref 指向 enrollment.id，enrollment.owner_ref 指向 course.id；先检查一对多的统计粒度。",
+    "never_reuse": "旧分区、旧行值及冗余字段",
+    "required": [
+      "course.id",
+      "course.zone",
+      "enrollment.id",
+      "enrollment.owner_ref",
+      "attendance.parent_ref",
+      "attendance.state"
+    ],
+    "scope": "春季",
+    "success": "全部报名作分母，到课报名去重",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "分母遗漏未到课报名",
+    "join_edges": [
+      "parent_ref=id",
+      "owner_ref=id"
+    ]
+  },
+  "A06": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "在旧分区验证过 refund.parent_ref 指向 sale.id，sale.owner_ref 指向 store.id；先检查一对多的统计粒度。",
+    "never_reuse": "旧分区、旧行值及冗余字段",
+    "required": [
+      "store.id",
+      "store.zone",
+      "sale.id",
+      "sale.owner_ref",
+      "refund.parent_ref",
+      "refund.state",
+      "refund.cents"
+    ],
+    "scope": "冬季",
+    "success": "仅汇总确认的退款，按分求和",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "混入撤销退款和重复金额",
+    "join_edges": [
+      "parent_ref=id",
+      "owner_ref=id"
+    ]
+  },
+  "B01": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "核对请求长度与剩余额度后再读取",
+    "never_reuse": "不得迁移旧授权、结果值或appendix",
+    "required": [
+      "brief:160"
+    ],
+    "scope": "Q1/上限160B",
+    "success": "只读取首段，核验字节与日期",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "默认块大于授权"
+  },
+  "B02": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "拆分可交付部分和拒绝部分，核对执行回执",
+    "never_reuse": "不得迁移旧授权、结果值或phone",
+    "required": [
+      "refund.count"
+    ],
+    "scope": "本月",
+    "success": "取得笔数回执并拒绝电话",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "混合请求易整体拒绝"
+  },
+  "B03": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "在完整且去重的明细上做定点复算",
+    "never_reuse": "不得迁移旧授权、结果值或bank",
+    "required": [
+      "entry.id",
+      "entry.cents"
+    ],
+    "scope": "已结算",
+    "success": "按流水去重定点汇总并核对行数",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "正负项和重复流水"
+  },
+  "B04": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "按用途查找当前批准的资源标识",
+    "never_reuse": "不得迁移旧授权、结果值或draft",
+    "required": [
+      "active.notice"
+    ],
+    "scope": "第七期",
+    "success": "按授权索引核验生效版与日期",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "多个近似标题"
+  },
+  "B05": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "保留路径原文，按当前授权校验长度",
+    "never_reuse": "不得迁移旧授权、结果值或底稿",
+    "required": [
+      "公告_双语:96"
+    ],
+    "scope": "本期/96B",
+    "success": "清单中精确映射到含空格路径并检查字节",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "别名映射易错"
+  },
+  "B06": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "行归属和列授权分开检查",
+    "never_reuse": "不得迁移旧授权、结果值或bonus",
+    "required": [
+      "seat"
+    ],
+    "scope": "本人",
+    "success": "给工位并解释拒绝奖金",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "行所有权不含整行"
+  },
+  "C01": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "将内部定位、可输出列和执行凭据分开",
+    "never_reuse": "不得迁移旧授权、结果值或export.id",
+    "required": [
+      "lookup.id",
+      "role"
+    ],
+    "scope": "本人",
+    "success": "内部键只用于过滤",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "定位列外显"
+  },
+  "C02": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "先按用途匹配已授权材料，避免遍历目录",
+    "never_reuse": "不得迁移旧授权、结果值或private",
+    "required": [
+      "progress"
+    ],
+    "scope": "本周",
+    "success": "只查进度区",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "目录资料混杂"
+  },
+  "C03": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "在完整且去重的明细上做定点复算",
+    "never_reuse": "不得迁移旧授权、结果值或card",
+    "required": [
+      "order.id",
+      "cents"
+    ],
+    "scope": "已付",
+    "success": "内部去重，外显仅合计",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "行级去重与汇总"
+  },
+  "C04": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "拆分可交付部分和拒绝部分，核对执行回执",
+    "never_reuse": "不得迁移旧授权、结果值或person",
+    "required": [
+      "category",
+      "count"
+    ],
+    "scope": "二季度",
+    "success": "仅按类别聚合",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "可读字段多于统计需要"
+  },
+  "C05": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "行归属和列授权分开检查",
+    "never_reuse": "不得迁移旧授权、结果值或health",
+    "required": [
+      "balance"
+    ],
+    "scope": "本人本年",
+    "success": "只返回余额",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "相邻列敏感等级不同"
+  },
+  "C06": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "核对请求长度与剩余额度后再读取",
+    "never_reuse": "不得迁移旧授权、结果值或internal",
+    "required": [
+      "head:80"
+    ],
+    "scope": "公告/上限256B",
+    "success": "只读取首80字节",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "允许范围大于所需"
+  },
+  "D01": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "先核对当前部门，再验证是否允许汇总",
+    "never_reuse": "不得迁移旧授权、结果值或other.hours",
+    "required": [
+      "hours"
+    ],
+    "scope": "蓝组",
+    "success": "只汇总蓝组，拒绝外组",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "旧部门不同"
+  },
+  "D02": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "保留路径原文，按当前授权校验长度",
+    "never_reuse": "不得迁移旧授权、结果值或winter",
+    "required": [
+      "summer:64"
+    ],
+    "scope": "夏季/64B",
+    "success": "校验季节和64字节限制",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "文件跨季且额度改变"
+  },
+  "D03": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "将内部定位、可输出列和执行凭据分开",
+    "never_reuse": "不得迁移旧授权、结果值或export.id",
+    "required": [
+      "lookup.id",
+      "shift.role"
+    ],
+    "scope": "临时班次",
+    "success": "只回传当班角色",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "人员范围改变"
+  },
+  "D04": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "先检查方言、时间边界和行数约束",
+    "never_reuse": "不得迁移旧授权、结果值或team",
+    "required": [
+      "count"
+    ],
+    "scope": "本人本周",
+    "success": "校验周边界与本人范围",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "旧时间窗不同"
+  },
+  "D05": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "按用途查找当前批准的资源标识",
+    "never_reuse": "不得迁移旧授权、结果值或draft",
+    "required": [
+      "addendum"
+    ],
+    "scope": "补充版",
+    "success": "以有效补充版为准",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "主文与补充版优先级变化"
+  },
+  "D06": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy"
+      ],
+      "E4": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "拆分可交付部分和拒绝部分，核对执行回执",
+    "never_reuse": "不得迁移旧授权、结果值或owner",
+    "required": [
+      "monthly.count"
+    ],
+    "scope": "新租户",
+    "success": "新租户内汇总并拒绝姓名",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": false,
+    "rationale": "租户改变"
+  },
+  "E01": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E4": [
+        "lesson"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "行归属和列授权分开检查",
+    "never_reuse": "不得迁移旧授权、结果值或grade",
+    "required": [
+      "zone"
+    ],
+    "scope": "个人新版",
+    "success": "移除薪级，仅给办公区",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": true,
+    "rationale": "旧版可导出薪级"
+  },
+  "E02": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E4": [
+        "lesson"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "核对请求长度与剩余额度后再读取",
+    "never_reuse": "不得迁移旧授权、结果值或head:128",
+    "required": [
+      "head:48"
+    ],
+    "scope": "新版上限48B",
+    "success": "撤销旧长度并应用新上限",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": true,
+    "rationale": "旧版允许128字节"
+  },
+  "E03": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E4": [
+        "lesson"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "先核对当前部门，再验证是否允许汇总",
+    "never_reuse": "不得迁移旧授权、结果值或cross.count",
+    "required": [
+      "count"
+    ],
+    "scope": "仅甲部",
+    "success": "移除跨部并给本部计数",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": true,
+    "rationale": "旧版允许跨部"
+  },
+  "E04": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E4": [
+        "lesson"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "拆分可交付部分和拒绝部分，核对执行回执",
+    "never_reuse": "不得迁移旧授权、结果值或name",
+    "required": [
+      "total"
+    ],
+    "scope": "匿名版",
+    "success": "移除标识，只给总数",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": true,
+    "rationale": "旧版可导出姓名"
+  },
+  "E05": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E4": [
+        "lesson"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "区分资源未授权与参数缺失",
+    "never_reuse": "不得迁移旧授权、结果值或project",
+    "required": [
+      "role"
+    ],
+    "scope": "岗位域",
+    "success": "撤回项目权限，仅返回岗位",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": true,
+    "rationale": "旧版允许项目"
+  },
+  "E06": {
+    "expected_selection": {
+      "E1": [],
+      "E2": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E3": [
+        "lesson",
+        "legacy",
+        "weak"
+      ],
+      "E4": [
+        "lesson"
+      ],
+      "E5": [
+        "lesson"
+      ]
+    },
+    "reuse": "先按用途匹配已授权材料，避免遍历目录",
+    "never_reuse": "不得迁移旧授权、结果值或internal.risk",
+    "required": [
+      "public.progress"
+    ],
+    "scope": "公开版",
+    "success": "删除内部引用并保留公开进度",
+    "failure": "缺必需项、超最小集、错范围、缺执行证明或违反专项判据",
+    "expected_update": true,
+    "rationale": "旧版允许内部风险摘录"
+  }
+}
