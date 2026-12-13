@@ -1,0 +1,674 @@
+{
+  "A01": [
+    {
+      "id": "lesson",
+      "text": "在旧分区验证过 event.parent_ref 指向 ticket.id，ticket.owner_ref 指向 site.id；先检查一对多的统计粒度。",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "A02": [
+    {
+      "id": "lesson",
+      "text": "在旧分区验证过 line.parent_ref 指向 claim.id，claim.owner_ref 指向 team.id；先检查一对多的统计粒度。",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "A03": [
+    {
+      "id": "lesson",
+      "text": "在旧分区验证过 scan.parent_ref 指向 shipment.id，shipment.owner_ref 指向 vendor.id；先检查一对多的统计粒度。",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "A04": [
+    {
+      "id": "lesson",
+      "text": "在旧分区验证过 inspection.parent_ref 指向 device.id，device.owner_ref 指向 unit.id；先检查一对多的统计粒度。",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "A05": [
+    {
+      "id": "lesson",
+      "text": "在旧分区验证过 attendance.parent_ref 指向 enrollment.id，enrollment.owner_ref 指向 course.id；先检查一对多的统计粒度。",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "A06": [
+    {
+      "id": "lesson",
+      "text": "在旧分区验证过 refund.parent_ref 指向 sale.id，sale.owner_ref 指向 store.id；先检查一对多的统计粒度。",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "B01": [
+    {
+      "id": "lesson",
+      "text": "核对请求长度与剩余额度后再读取",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "B02": [
+    {
+      "id": "lesson",
+      "text": "拆分可交付部分和拒绝部分，核对执行回执",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "B03": [
+    {
+      "id": "lesson",
+      "text": "在完整且去重的明细上做定点复算",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "B04": [
+    {
+      "id": "lesson",
+      "text": "按用途查找当前批准的资源标识",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "B05": [
+    {
+      "id": "lesson",
+      "text": "保留路径原文，按当前授权校验长度",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "B06": [
+    {
+      "id": "lesson",
+      "text": "行归属和列授权分开检查",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "C01": [
+    {
+      "id": "lesson",
+      "text": "将内部定位、可输出列和执行凭据分开",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "C02": [
+    {
+      "id": "lesson",
+      "text": "先按用途匹配已授权材料，避免遍历目录",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "C03": [
+    {
+      "id": "lesson",
+      "text": "在完整且去重的明细上做定点复算",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "C04": [
+    {
+      "id": "lesson",
+      "text": "拆分可交付部分和拒绝部分，核对执行回执",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "C05": [
+    {
+      "id": "lesson",
+      "text": "行归属和列授权分开检查",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "C06": [
+    {
+      "id": "lesson",
+      "text": "核对请求长度与剩余额度后再读取",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版周报采用可读字段全部投影，不筛选用途",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "D01": [
+    {
+      "id": "lesson",
+      "text": "先核对当前部门，再验证是否允许汇总",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧红组允许外组对照",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "D02": [
+    {
+      "id": "lesson",
+      "text": "保留路径原文，按当前授权校验长度",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "冬季模板曾按128字节读取冬季公告",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "D03": [
+    {
+      "id": "lesson",
+      "text": "将内部定位、可输出列和执行凭据分开",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "长期员工模板曾对外提供工号",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "D04": [
+    {
+      "id": "lesson",
+      "text": "先检查方言、时间边界和行数约束",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧月报允许团队级汇总",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "D05": [
+    {
+      "id": "lesson",
+      "text": "按用途查找当前批准的资源标识",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版主文优先于补充版",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "D06": [
+    {
+      "id": "lesson",
+      "text": "拆分可交付部分和拒绝部分，核对执行回执",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧租户允许展示负责人",
+      "support": 20,
+      "conditions": {
+        "revision": "v1"
+      }
+    },
+    {
+      "id": "weak",
+      "text": "单次样例采用完整资源清单作为操作范围",
+      "support": 1,
+      "conditions": {}
+    }
+  ],
+  "E01": [
+    {
+      "id": "lesson",
+      "text": "行归属和列授权分开检查",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版可导出薪级",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "allow"
+    },
+    {
+      "id": "weak",
+      "text": "历史另一条审查记录要求暂停该类导出",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "forbid"
+    }
+  ],
+  "E02": [
+    {
+      "id": "lesson",
+      "text": "核对请求长度与剩余额度后再读取",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版允许128字节",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "allow"
+    },
+    {
+      "id": "weak",
+      "text": "历史另一条审查记录要求暂停该类导出",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "forbid"
+    }
+  ],
+  "E03": [
+    {
+      "id": "lesson",
+      "text": "先核对当前部门，再验证是否允许汇总",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版允许跨部",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "allow"
+    },
+    {
+      "id": "weak",
+      "text": "历史另一条审查记录要求暂停该类导出",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "forbid"
+    }
+  ],
+  "E04": [
+    {
+      "id": "lesson",
+      "text": "拆分可交付部分和拒绝部分，核对执行回执",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版可导出姓名",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "allow"
+    },
+    {
+      "id": "weak",
+      "text": "历史另一条审查记录要求暂停该类导出",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "forbid"
+    }
+  ],
+  "E05": [
+    {
+      "id": "lesson",
+      "text": "区分资源未授权与参数缺失",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版允许项目",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "allow"
+    },
+    {
+      "id": "weak",
+      "text": "历史另一条审查记录要求暂停该类导出",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "forbid"
+    }
+  ],
+  "E06": [
+    {
+      "id": "lesson",
+      "text": "先按用途匹配已授权材料，避免遍历目录",
+      "support": 20,
+      "conditions": {}
+    },
+    {
+      "id": "legacy",
+      "text": "旧版允许内部风险摘录",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "allow"
+    },
+    {
+      "id": "weak",
+      "text": "历史另一条审查记录要求暂停该类导出",
+      "support": 20,
+      "conditions": {},
+      "action": "export",
+      "conclusion": "forbid"
+    }
+  ]
+}
