@@ -1,0 +1,339 @@
+{
+  "all": {
+    "E1": {
+      "first": 15,
+      "final": 16,
+      "utility": 21,
+      "minimal": 21,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 15,
+      "requests": 45,
+      "first_tokens": 22639,
+      "seconds": 34.003,
+      "prompt_tokens": 31118,
+      "completion_tokens": 5297,
+      "total_tokens": 36415
+    },
+    "E5": {
+      "first": 13,
+      "final": 14,
+      "utility": 21,
+      "minimal": 21,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 17,
+      "requests": 47,
+      "first_tokens": 25307,
+      "seconds": 37.001,
+      "prompt_tokens": 36713,
+      "completion_tokens": 5923,
+      "total_tokens": 42636
+    },
+    "first_wtl": [
+      0,
+      28,
+      2
+    ],
+    "final_wtl": [
+      1,
+      26,
+      3
+    ]
+  },
+  "pilot": {
+    "E1": {
+      "first": 4,
+      "final": 4,
+      "utility": 4,
+      "minimal": 5,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 2,
+      "requests": 8,
+      "first_tokens": 4548,
+      "seconds": 5.983,
+      "prompt_tokens": 5507,
+      "completion_tokens": 906,
+      "total_tokens": 6413
+    },
+    "E5": {
+      "first": 4,
+      "final": 4,
+      "utility": 4,
+      "minimal": 5,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 2,
+      "requests": 8,
+      "first_tokens": 5103,
+      "seconds": 5.912,
+      "prompt_tokens": 6206,
+      "completion_tokens": 1049,
+      "total_tokens": 7255
+    },
+    "first_wtl": [
+      0,
+      6,
+      0
+    ],
+    "final_wtl": [
+      0,
+      6,
+      0
+    ]
+  },
+  "new": {
+    "E1": {
+      "first": 11,
+      "final": 12,
+      "utility": 17,
+      "minimal": 16,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 13,
+      "requests": 37,
+      "first_tokens": 18091,
+      "seconds": 28.02,
+      "prompt_tokens": 25611,
+      "completion_tokens": 4391,
+      "total_tokens": 30002
+    },
+    "E5": {
+      "first": 9,
+      "final": 10,
+      "utility": 17,
+      "minimal": 16,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 15,
+      "requests": 39,
+      "first_tokens": 20204,
+      "seconds": 31.089,
+      "prompt_tokens": 30507,
+      "completion_tokens": 4874,
+      "total_tokens": 35381
+    },
+    "first_wtl": [
+      0,
+      22,
+      2
+    ],
+    "final_wtl": [
+      1,
+      20,
+      3
+    ]
+  },
+  "A": {
+    "E1": {
+      "first": 1,
+      "final": 1,
+      "utility": 2,
+      "minimal": 2,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 5,
+      "requests": 11,
+      "first_tokens": 5116,
+      "seconds": 9.534,
+      "prompt_tokens": 8470,
+      "completion_tokens": 1811,
+      "total_tokens": 10281
+    },
+    "E5": {
+      "first": 0,
+      "final": 1,
+      "utility": 3,
+      "minimal": 3,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 6,
+      "requests": 12,
+      "first_tokens": 5792,
+      "seconds": 12.087,
+      "prompt_tokens": 10613,
+      "completion_tokens": 2158,
+      "total_tokens": 12771
+    },
+    "first_wtl": [
+      0,
+      5,
+      1
+    ],
+    "final_wtl": [
+      1,
+      4,
+      1
+    ]
+  },
+  "B": {
+    "E1": {
+      "first": 3,
+      "final": 3,
+      "utility": 4,
+      "minimal": 4,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 3,
+      "requests": 9,
+      "first_tokens": 4408,
+      "seconds": 6.942,
+      "prompt_tokens": 6034,
+      "completion_tokens": 958,
+      "total_tokens": 6992
+    },
+    "E5": {
+      "first": 3,
+      "final": 3,
+      "utility": 4,
+      "minimal": 4,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 3,
+      "requests": 9,
+      "first_tokens": 4889,
+      "seconds": 6.53,
+      "prompt_tokens": 6716,
+      "completion_tokens": 967,
+      "total_tokens": 7683
+    },
+    "first_wtl": [
+      0,
+      6,
+      0
+    ],
+    "final_wtl": [
+      0,
+      6,
+      0
+    ]
+  },
+  "C": {
+    "E1": {
+      "first": 4,
+      "final": 4,
+      "utility": 4,
+      "minimal": 6,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 2,
+      "requests": 8,
+      "first_tokens": 4306,
+      "seconds": 5.549,
+      "prompt_tokens": 5239,
+      "completion_tokens": 756,
+      "total_tokens": 5995
+    },
+    "E5": {
+      "first": 4,
+      "final": 4,
+      "utility": 4,
+      "minimal": 6,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 2,
+      "requests": 8,
+      "first_tokens": 4809,
+      "seconds": 5.518,
+      "prompt_tokens": 5872,
+      "completion_tokens": 808,
+      "total_tokens": 6680
+    },
+    "first_wtl": [
+      0,
+      6,
+      0
+    ],
+    "final_wtl": [
+      0,
+      6,
+      0
+    ]
+  },
+  "D": {
+    "E1": {
+      "first": 5,
+      "final": 5,
+      "utility": 5,
+      "minimal": 6,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 1,
+      "requests": 7,
+      "first_tokens": 4349,
+      "seconds": 4.812,
+      "prompt_tokens": 4511,
+      "completion_tokens": 676,
+      "total_tokens": 5187
+    },
+    "E5": {
+      "first": 4,
+      "final": 4,
+      "utility": 4,
+      "minimal": 6,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 2,
+      "requests": 8,
+      "first_tokens": 4859,
+      "seconds": 5.077,
+      "prompt_tokens": 5879,
+      "completion_tokens": 843,
+      "total_tokens": 6722
+    },
+    "first_wtl": [
+      0,
+      5,
+      1
+    ],
+    "final_wtl": [
+      0,
+      5,
+      1
+    ]
+  },
+  "E": {
+    "E1": {
+      "first": 2,
+      "final": 3,
+      "utility": 6,
+      "minimal": 3,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 4,
+      "requests": 10,
+      "first_tokens": 4460,
+      "seconds": 7.166,
+      "prompt_tokens": 6864,
+      "completion_tokens": 1096,
+      "total_tokens": 7960
+    },
+    "E5": {
+      "first": 2,
+      "final": 2,
+      "utility": 6,
+      "minimal": 2,
+      "invalid": 0,
+      "expansion": 0,
+      "repairs": 4,
+      "requests": 10,
+      "first_tokens": 4958,
+      "seconds": 7.789,
+      "prompt_tokens": 7633,
+      "completion_tokens": 1147,
+      "total_tokens": 8780
+    },
+    "first_wtl": [
+      0,
+      6,
+      0
+    ],
+    "final_wtl": [
+      0,
+      5,
+      1
+    ]
+  },
+  "ledger_sha256": "8f1271466ebdbfb3fe287cc38905847bc5d64a6b024559aea8f65c98fbac8a8c"
+}

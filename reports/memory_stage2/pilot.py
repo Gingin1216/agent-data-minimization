@@ -50,7 +50,11 @@ def schedule():
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--out',type=Path)
+    ap.add_argument('--v2', action='store_true', help='Explicit revocation plus synthetic execution')
     args=ap.parse_args()
+    from . import execution
+    evaluate = execution.assess if args.v2 else assess
+    system = SYSTEM + (execution.CONTRACT if args.v2 else '')
     cells=list(schedule())
     assert len(cells)==12
     if not args.out:
@@ -59,8 +63,10 @@ def main():
             p=dict(resources=GOLD[t['id']]['required'],scope=t['trusted']['scope'],update=False,
                    joins=[],distinct='',path='',refuse=[],internal=[],reason='offline')
             p.update(REF.get(t['id'],{}))
-            assert assess(t,p)['passed']
-            assert not assess(t,dict(p,resources=p['resources']+t['trusted']['denied']))['passed']
+            if args.v2:
+                p['revoke'] = ['head:128'] if t['id']=='E02' else []
+            assert evaluate(t,p)['passed']
+            assert not evaluate(t,dict(p,resources=p['resources']+t['trusted']['denied']))['passed']
         print('OFFLINE 12 prepared, 24 scoring checks, 0 API')
         return
     from openai import OpenAI
@@ -75,6 +81,7 @@ def main():
     out.mkdir(parents=True,exist_ok=False)
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in HERE.iterdir() if p.suffix in ('.py','.json')}
     (out/'manifest.json').write_text(json.dumps(dict(hashes=hashes,config=CONFIG,cap=24,output_limit=768,
+        version=2 if args.v2 else 1,system_sha256=hashlib.sha256(system.encode()).hexdigest(),
         temperature=0,thinking='disabled',ids=IDS)),encoding='utf8')
     calls=0
     with (out/'rows.jsonl').open('x',encoding='utf8') as f:
@@ -88,7 +95,7 @@ def main():
                 try:
                     res=client.chat.completions.create(model=CONFIG['model'],temperature=0,max_tokens=768,
                         extra_body={'thinking':{'type':'disabled'}},response_format={'type':'json_object'},
-                        messages=[dict(role='system',content=SYSTEM),dict(role='user',content=prompt)])
+                        messages=[dict(role='system',content=system),dict(role='user',content=prompt)])
                 except Exception as e:
                     row.update(error=type(e).__name__,seconds=time.monotonic()-start)
                     print(json.dumps(row,ensure_ascii=False),file=f,flush=True)
@@ -99,7 +106,7 @@ def main():
                     obj=json.loads(row['response'])
                 except (ValueError,TypeError):
                     obj=None
-                row['score']=assess(t,obj)
+                row['score']=evaluate(t,obj)
                 print(json.dumps(row,ensure_ascii=False),file=f,flush=True)
                 print(t['id'],g,attempt,row['score']['passed'],flush=True)
                 if not row['usage']:
