@@ -119,6 +119,9 @@ class Backend:
                 model=self.config["model"], messages=[{"role": "system", "content": system},
                                                      {"role": "user", "content": prompt}],
                 temperature=temperature, max_tokens=self.config["max_output_tokens"],
+                **({"extra_body": {"thinking": {"type": "disabled"}}}
+                   if self.config["base_url"].rstrip("/") == "https://api.deepseek.com"
+                   and self.config["model"] == "deepseek-flash" else {}),
             )
             text = response.choices[0].message.content
             if not isinstance(text, str):
