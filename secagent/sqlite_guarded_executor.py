@@ -164,6 +164,7 @@ class GuardedSQLiteExecutor:
                 try:
                     self._audit_sink(dict(audit))
                 except Exception:
+                    audit.update(status="DENY", code="AUDIT_FAILED")
                     return QueryResult(False, "AUDIT_FAILED", "Query result withheld: audit unavailable.",
                                        audit=dict(audit), trace=raw_trace)
             if ok and raw_trace is not None:
@@ -174,6 +175,7 @@ class GuardedSQLiteExecutor:
                         db_version=audit["db_version"], env_hash=audit["env_hash"],
                     )
                 except ValueError:
+                    audit.update(status="DENY", code="TRACE_FAILED")
                     return QueryResult(False, "TRACE_FAILED", "Query result withheld: trace mismatch.",
                                        audit=dict(audit), trace=raw_trace)
             else:
